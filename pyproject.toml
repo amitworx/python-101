@@ -1,0 +1,25 @@
+[project]
+name = "python-101-examples"
+version = "0.1.0"
+description = "Runnable examples for the book Python 101 (2027 edition)"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["chapters"]
+addopts = "--import-mode=importlib -q"
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
