@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch04-collections/01-lists/main.py
+uv run pytest chapters/ch04-collections
 ```
 
 | Topic | Folder |
@@ -15,5 +16,6 @@ uv run chapters/ch04-collections/01-lists/main.py
 | 04.5 Comprehensions | [`05-comprehensions/`](05-comprehensions/) |
 | 04.6 Choosing a collection | [`06-choosing-a-collection/`](06-choosing-a-collection/) |
 | 04.7 Project word counter | [`07-project-word-counter/`](07-project-word-counter/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
