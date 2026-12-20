@@ -1,0 +1,15 @@
+# Chapter 1.3: a REPL session to type along with.
+# Start the REPL with:  uv run python
+# Lines starting with >>> are what you type. The line under each is Python's answer.
+
+>>> 7 * 6
+42
+>>> "na" * 4 + " Batman"
+'nananana Batman'
+>>> name = "Amit"
+>>> f"Hello, {name}!"
+'Hello, Amit!'
+>>> len(name)
+4
+>>> help(len)        # press q to leave the help screen
+>>> exit()           # or press Ctrl+Z then Enter on Windows, Ctrl+D on macOS/Linux

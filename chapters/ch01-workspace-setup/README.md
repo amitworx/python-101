@@ -3,7 +3,8 @@
 Code for this chapter, one folder per topic. Run any example from the repo root, for example:
 
 ```bash
-uv run chapters/ch01-workspace-setup/01-why-python/main.py
+uv run chapters/ch01-workspace-setup/05-project-greeting-script/main.py
+uv run pytest chapters/ch01-workspace-setup
 ```
 
 | Topic | Folder |
@@ -13,5 +14,6 @@ uv run chapters/ch01-workspace-setup/01-why-python/main.py
 | 01.3 Editor and repl | [`03-editor-and-repl/`](03-editor-and-repl/) |
 | 01.4 Virtual environments | [`04-virtual-environments/`](04-virtual-environments/) |
 | 01.5 Project greeting script | [`05-project-greeting-script/`](05-project-greeting-script/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
