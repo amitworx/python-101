@@ -3,7 +3,8 @@
 Code for this chapter, one folder per topic. Run any example from the repo root, for example:
 
 ```bash
-uv run chapters/ch02-values-and-types/01-numbers/main.py
+uv run chapters/ch02-values-and-types/06-project-bill-splitter/main.py
+uv run pytest chapters/ch02-values-and-types
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch02-values-and-types/01-numbers/main.py
 | 02.4 Variables as name tags | [`04-variables-as-name-tags/`](04-variables-as-name-tags/) |
 | 02.5 Type hints | [`05-type-hints/`](05-type-hints/) |
 | 02.6 Project bill splitter | [`06-project-bill-splitter/`](06-project-bill-splitter/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
