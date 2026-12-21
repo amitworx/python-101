@@ -33,7 +33,7 @@ def test_with_a_mock():
 def test_patch_urlopen():
     """Option 3: patch — replace a name inside a module for the length of the test."""
     body = io.BytesIO(json.dumps(SAMPLE).encode())
-    with patch("main.urllib.request.urlopen") as fake_urlopen:
+    with patch.object(main.urllib.request, "urlopen") as fake_urlopen:
         fake_urlopen.return_value.__enter__.return_value = body
         assert current_temperature(1, 2) == 31.5
     assert fake_urlopen.call_args.kwargs["timeout"] == 10
