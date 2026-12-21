@@ -1,0 +1,7 @@
+# app log
+09:00:01 INFO server started
+09:00:05 INFO user asha logged in
+09:01:17 ERROR payment gateway timed out
+09:02:44 WARNING slow query (2.3s)
+09:03:10 ERROR could not send email to ravi@example.com
+09:04:00 INFO user asha logged out
