@@ -1,0 +1,20 @@
+From: billing@cloudnest.example
+Subject: Your CloudNest invoice CN-88213
+
+Hello Asha,
+
+Thanks for hosting with CloudNest. Here is your invoice for December 2026.
+
+Invoice number: CN-88213
+Invoice date: 1 December 2026 (payment due 15 December 2026)
+Our GSTIN: 27AAFCC5678K1Z2
+
+- Managed VPS, 4 GB plan, 1 month: Rs. 1,499.00
+- Daily backups add-on, 1 month: Rs. 299.00
+- Domain renewal (.in), 1 year: Rs. 799.00
+
+Subtotal: Rs. 2,597.00
+IGST @ 18%: Rs. 467.46
+Amount due: Rs. 3,064.46
+
+Pay online at cloudnest.example/pay.
