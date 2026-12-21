@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch07-errors-and-debugging/01-reading-tracebacks/main.py
+uv run pytest chapters/ch07-errors-and-debugging
 ```
 
 | Topic | Folder |
@@ -15,5 +16,6 @@ uv run chapters/ch07-errors-and-debugging/01-reading-tracebacks/main.py
 | 07.5 Debugging | [`05-debugging/`](05-debugging/) |
 | 07.6 Logging | [`06-logging/`](06-logging/) |
 | 07.7 Project input validator | [`07-project-input-validator/`](07-project-input-validator/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
