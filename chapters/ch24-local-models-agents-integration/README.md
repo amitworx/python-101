@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch24-local-models-agents-integration/01-ollama-local-models/main.py
+uv run pytest chapters/ch24-local-models-agents-integration
 ```
 
 | Topic | Folder |
@@ -15,5 +16,6 @@ uv run chapters/ch24-local-models-agents-integration/01-ollama-local-models/main
 | 24.5 Serving with fastapi | [`05-serving-with-fastapi/`](05-serving-with-fastapi/) |
 | 24.6 Safety and prompt injection | [`06-safety-and-prompt-injection/`](06-safety-and-prompt-injection/) |
 | 24.7 Capstone document assistant | [`07-capstone-document-assistant/`](07-capstone-document-assistant/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._

@@ -82,7 +82,6 @@ def test_persistent_errors_become_review_errors() -> None:
 
 def test_the_fake_complains_about_unexpected_requests() -> None:
     fake = FakeClaude([])
-    with pytest.raises(
-        ReviewError
-    ):  # the SDK wraps the AssertionError as a connection error
+    # the SDK wraps the fake's AssertionError as a connection error
+    with pytest.raises(ReviewError):
         summarise(fake.client(), "Fine.", "Speaker")
