@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch14-tooling/01-src-layout-and-pyproject/main.py
+uv run pytest chapters/ch14-tooling
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch14-tooling/01-src-layout-and-pyproject/main.py
 | 14.4 Publishing to pypi | [`04-publishing-to-pypi/`](04-publishing-to-pypi/) |
 | 14.5 Github actions | [`05-github-actions/`](05-github-actions/) |
 | 14.6 Project package todo | [`06-project-package-todo/`](06-project-package-todo/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._

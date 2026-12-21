@@ -1,0 +1,41 @@
+[project]
+name = "py101-todo"
+version = "1.0.0"
+description = "A tiny command-line to-do list: the packaging project from Python 101, Chapter 14"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Amit Sharma" }]
+requires-python = ">=3.14"
+dependencies = []
+keywords = ["todo", "cli", "example"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Source = "https://github.com/amitworx/python-101/tree/main/chapters/ch14-tooling/06-project-package-todo"
+
+[project.scripts]
+todo = "py101_todo.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11,<1.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=2.5"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

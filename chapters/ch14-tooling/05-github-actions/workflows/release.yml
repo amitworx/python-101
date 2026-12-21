@@ -1,0 +1,20 @@
+# .github/workflows/release.yml — publish to PyPI when you create a GitHub release.
+# Uses PyPI "trusted publishing": no API token is stored anywhere.
+name: Release
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write # lets GitHub prove to PyPI who is publishing
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv build
+      - run: uv publish

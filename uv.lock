@@ -6,6 +6,12 @@ resolution-markers = [
     "python_full_version < '3.15'",
 ]
 
+[manifest]
+members = [
+    "py101-todo",
+    "python-101-examples",
+]
+
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
@@ -378,6 +384,27 @@ wheels = [
 ]
 
 [[package]]
+name = "py101-todo"
+version = "1.0.0"
+source = { editable = "chapters/ch14-tooling/06-project-package-todo" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "mypy", specifier = ">=2.5" },
+    { name = "pytest", specifier = ">=8" },
+    { name = "ruff", specifier = ">=0.8" },
+]
+
+[[package]]
 name = "pydantic"
 version = "2.14.4"
 source = { registry = "https://pypi.org/simple" }
@@ -521,6 +548,7 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "mypy" },
+    { name = "py101-todo" },
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "ruff" },
@@ -536,6 +564,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "mypy", specifier = ">=2.5.0" },
+    { name = "py101-todo", editable = "chapters/ch14-tooling/06-project-package-todo" },
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "ruff", specifier = ">=0.8" },
