@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch23-embeddings-and-rag/01-embeddings/main.py
+uv run pytest chapters/ch23-embeddings-and-rag
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch23-embeddings-and-rag/01-embeddings/main.py
 | 23.4 Rag end to end | [`04-rag-end-to-end/`](04-rag-end-to-end/) |
 | 23.5 Evaluating answers | [`05-evaluating-answers/`](05-evaluating-answers/) |
 | 23.6 Project chat with pdf | [`06-project-chat-with-pdf/`](06-project-chat-with-pdf/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
