@@ -1,11 +1,15 @@
 import doctest
+import sys
 
 import main as emi_module
 import pytest
 from main import emi
 
 
-def test_docstring_examples_pass():
+def test_docstring_examples_pass(monkeypatch):
+    # Many topic folders have a main.py; make sure "main" means this one while
+    # doctest looks up where each function came from.
+    monkeypatch.setitem(sys.modules, "main", emi_module)
     result = doctest.testmod(emi_module)
     assert result.attempted == 2
     assert result.failed == 0
