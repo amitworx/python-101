@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch17-data-handling/01-numpy/main.py
+uv run pytest chapters/ch17-data-handling
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch17-data-handling/01-numpy/main.py
 | 17.4 Plotting | [`04-plotting/`](04-plotting/) |
 | 17.5 Sqlite | [`05-sqlite/`](05-sqlite/) |
 | 17.6 Project dataset analysis | [`06-project-dataset-analysis/`](06-project-dataset-analysis/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._

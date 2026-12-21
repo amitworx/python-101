@@ -1,0 +1,2426 @@
+order_id,order_date,customer_id,category,product,quantity,unit_price,status
+O00989,2026-09-14,C0021,Electronics,Wireless Mouse,3,799,delivered
+O01706,2026-11-20,C0031,Clothing,Running Shoes,1,2999,delivered
+O00544,2026-10-10,C0295,Electronics,USB-C Hub,4,1899,cancelled
+O01065,2026-09-16,C0094,Books,Data Science Basics,3,699,delivered
+O00845,2026-10-08,C0255,Home,Steel Bottle,1,549,delivered
+O00319,2026-04-10,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01625,2026-09-07,C0174,Electronics,Headphones,1,2499,delivered
+O02358,2026-10-21,C0004,Books,Data Science Basics,2,699,delivered
+O02137,2026-08-15,C0078,Electronics,Wireless Mouse,2,799,delivered
+O00096,2026-09-24,C0001,Electronics,Headphones,1,2499,delivered
+O00619,2026-11-13,C0065,Electronics,Wireless Mouse,2,799,delivered
+O02130,2026-11-16,C0001,Clothing,Cotton Kurta,2,999,cancelled
+O01875,2026-08-12,C0083,Books,Python 101,1,,delivered
+O01554,2026-11-26,C0017,Clothing,Running Shoes,2,2999,delivered
+O00468,2026-11-22,C0109,Books,Data Science Basics,2,699,delivered
+O01095,2026-08-25,C0232,Books,Data Science Basics,1,699,delivered
+O01653,2026-06-09,C0236,Home,Cushion Cover,1,349,delivered
+O02028,2026-07-24,C0031,Books,Python 101,1,499,delivered
+O01610,2026-07-08,C0004,Clothing,Running Shoes,1,2999,delivered
+O01271,2026-10-04,C0002,Books,Data Science Basics,1,699,cancelled
+O00126,2026-12-17,C0221,Clothing,Cap,1,299,returned
+O02304,2026-12-18,C0002,Electronics,USB-C Hub,3,1899,delivered
+O00630,19/12/2026,C0008,Home,Cushion Cover,1,349,delivered
+O00181,26/11/2026,C0293,Clothing,Running Shoes,1,2999,delivered
+O00819,2026-11-30,C0004,Clothing,Running Shoes,2,2999,delivered
+O00481,2026-01-31,C0001,Home,Steel Bottle,1,549,delivered
+O00103,2026-02-12,C0001,Home,Steel Bottle,1,549,delivered
+O00451,2026-07-21,C0001,Home,Cushion Cover,2,349,delivered
+O01486,2026-02-22,C0011,Electronics,Wireless Mouse,1,799,delivered
+O01418,2026-10-12,C0299,Books,Python 101,1,499,delivered
+O00834,2026-01-08,C0200,Books,Python 101,1,499,delivered
+O00984,2026-04-18,C0001,Books,Data Science Basics,1,699,delivered
+O01961,2026-11-13,C0186,Clothing,Running Shoes,1,2999,delivered
+O00264,2026-07-22,C0117,Clothing,Running Shoes,1,2999,delivered
+O01645,2026-08-21,C0003,Clothing,Cap,2,299,delivered
+O01069,2026-10-20,C0008,Books,Notebook A5,2,149,delivered
+O02272,2026-11-10,C0169,Electronics,USB-C Hub,2,"1,899",cancelled
+O00278,2026-06-06,C0297,Clothing,Running Shoes,1,"2,999",cancelled
+O00596,2026-09-23,C0203,Books,Data Science Basics,1,699,delivered
+O00422,2026-11-11,C0002,Clothing,Cap,1,299,delivered
+O01015,2026-06-19,C0001,Electronics,USB-C Hub,2,1899,delivered
+O02392,2026-03-01,C0002,Electronics,Headphones,3,"2,499",delivered
+O00653,2026-02-09,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02229,2026-09-24,C0222,Books,Data Science Basics,1,699,delivered
+O00404,2026-12-03,C0001,Books,Notebook A5,3,149,delivered
+O00247,05/08/2026,C0267,Electronics,USB-C Hub,3,"1,899",delivered
+O00809,19/09/2026,C0001,Home,Cushion Cover,1,349,delivered
+O02061,2026-01-08,C0250,Home,Desk Lamp,4,"1,299",delivered
+O01400,2026-07-26,C0284,Electronics,USB-C Hub,1,1899,delivered
+O01795,2026-06-01,C0003,Home,Cushion Cover,3,349,delivered
+O01439,21/09/2026,C0181,Books,Data Science Basics,2,699,delivered
+O02270,05/08/2026,C0237,Books,Data Science Basics,1,699,delivered
+O00292,01/11/2026,C0027,Clothing,Cotton Kurta,2,999,delivered
+O00332,2026-12-01,C0271,Clothing,Running Shoes,3,2999,delivered
+O01325,03/11/2026,C0054,Books,Notebook A5,1,149,delivered
+O02117,2026-10-04,C0001,Books,Notebook A5,1,149,delivered
+O01362,2026-04-06,C0001,Books,Python 101,2,499,delivered
+O00749,2026-05-31,C0107,Books,Notebook A5,2,149,delivered
+O01297,2026-05-02,C0229,Home,Steel Bottle,2,549,cancelled
+O01049,2026-12-16,C0256,Clothing,Cap,1,299,delivered
+O01955,2026-07-31,C0060,Clothing,Cotton Kurta,3,999,delivered
+O01429,2026-11-26,C0131,Home,Desk Lamp,3,1299,delivered
+O01088,2026-05-01,C0066,Electronics,USB-C Hub,1,1899,delivered
+O02107,2026-04-24,C0212,Electronics,Wireless Mouse,1,799,delivered
+O02222,2026-01-25,C0027,Electronics,Wireless Mouse,1,799,delivered
+O00930,2026-11-16,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01401,2026-06-04,C0158,Electronics,Wireless Mouse,1,799,delivered
+O01167,2026-12-15,C0001,Books,Python 101,1,499,delivered
+O01260,2026-01-14,C0003,Home,Desk Lamp,1,1299,delivered
+O02206,2026-12-08,C0262,Electronics,Headphones,1,2499,delivered
+O01456,01/10/2026,C0001,Books,Notebook A5,1,149,delivered
+O00002,2026-05-16,C0001,Clothing,Cotton Kurta,3,999,delivered
+O01784,2026-03-25,C0001,Books,Notebook A5,1,149,delivered
+O01568,2026-11-27,C0001,Electronics,Headphones,1,2499,delivered
+O01459,2026-02-28,C0262,Clothing,Running Shoes,1,2999,delivered
+O02083,2026-06-03,C0214,Electronics,USB-C Hub,1,1899,delivered
+O01288,30/04/2026,C0027,Clothing,Cotton Kurta,1,999,delivered
+O00201,12/02/2026,C0283,Electronics,Headphones,1,2499,delivered
+O02121,2026-12-18,C0100,Electronics,USB-C Hub,2,1899,delivered
+O00979,2026-07-21,C0267,Books,Data Science Basics,2,699,delivered
+O02050,2026-12-17,C0001,Electronics,USB-C Hub,1,1899,delivered
+O02178,2026-10-20,C0162,Clothing,Running Shoes,1,2999,delivered
+O02279,13/10/2026,C0002,Books,Python 101,1,499,returned
+O00863,2026-04-05,C0001,Electronics,Wireless Mouse,1,799,cancelled
+O01584,2026-05-08,C0058,Home,Desk Lamp,1,1299,delivered
+O00243,2026-10-17,C0001,Home,Cushion Cover,1,349,delivered
+O00506,2026-01-07,C0090,Home,Steel Bottle,1,549,delivered
+O00038,2026-02-28,C0107,Home,Cushion Cover,1,349,delivered
+O00758,2026-12-04,C0208,Books,Notebook A5,1,149,delivered
+O01676,2026-09-22,C0004,Home,Cushion Cover,1,349,delivered
+O02069,2026-03-14,C0001,Clothing,Running Shoes,1,2999,delivered
+O00949,2026-10-01,C0021,Books,Notebook A5,2,149,delivered
+O00926,2026-02-28,C0004,Home,Cushion Cover,1,349,delivered
+O02199,2026-10-10,C0082,Electronics,USB-C Hub,2,1899,delivered
+O00172,2026-12-22,C0135,Clothing,Running Shoes,1,2999,delivered
+O01269,2026-02-09,C0001,Books,Data Science Basics,1,699,delivered
+O01968,2026-08-25,C0011,Electronics,USB-C Hub,1,1899,cancelled
+O00916,2026-11-01,C0284,Books,Data Science Basics,3,699,delivered
+O00014,2026-04-08,C0210,Electronics,Wireless Mouse,1,799,delivered
+O00270,2026-03-12,C0032,Books,Python 101,1,499,delivered
+O01025,2026-05-21,C0222,Electronics,Headphones,2,2499,delivered
+O01100,2026-11-20,C0008,Home,Desk Lamp,2,1299,delivered
+O00883,2026-08-15,C0182,Books,Python 101,1,499,cancelled
+O00706,2026-09-18,C0156,Books,Python 101,1,499,delivered
+O00598,2026-06-09,C0001,Home,Cushion Cover,1,349,delivered
+O00504,2026-03-11,C0002,Clothing,Running Shoes,1,2999,delivered
+O02142,2026-07-03,C0018,Home,Desk Lamp,1,1299,delivered
+O02165,2026-11-03,C0037,Electronics,Wireless Mouse,2,799,delivered
+O01176,2026-10-25,C0183,Home,Cushion Cover,2,349,delivered
+O01040,2026-10-26,C0284,Electronics,Wireless Mouse,1,799,delivered
+O02343,2026-10-11,C0138,Home,Desk Lamp,1,1299,delivered
+O02082,2026-05-04,C0001,Home,Desk Lamp,1,"1,299",delivered
+O02093,25/04/2026,C0116,Electronics,Wireless Mouse,1,799,delivered
+O00182,2026-11-13,C0122,Clothing,Running Shoes,3,2999,delivered
+O01785,27/01/2026,C0001,Home,Steel Bottle,1,549,delivered
+O01571,2026-10-15,C0063,Home,Steel Bottle,1,549,returned
+O00548,24/10/2026,C0002,Clothing,Cotton Kurta,1,999,delivered
+O00661,2026-03-20,C0001,Books,Data Science Basics,4,699,delivered
+O00551,2026-04-14,C0008,Clothing,Running Shoes,2,2999,delivered
+O00168,2026-10-02,C0142,Home,Steel Bottle,1,549,delivered
+O00934,2026-11-07,C0002,Electronics,Headphones,1,2499,delivered
+O00373,2026-08-15,C0005,Electronics,USB-C Hub,2,1899,delivered
+O01074,2026-05-19,C0281,Clothing,Cap,1,299,cancelled
+O01826,2026-11-20,C0084,Home,Cushion Cover,1,349,delivered
+O01096,2026-12-29,C0011,Books,Data Science Basics,1,699,delivered
+O00050,2026-12-24,C0021,Books,Notebook A5,3,149,cancelled
+O01402,2026-04-04,C0121,Books,Python 101,1,499,delivered
+O01622,2026-11-21,C0150,Books,Data Science Basics,1,699,delivered
+O01996,03/11/2026,C0144,Clothing,Cotton Kurta,2,999,delivered
+O02075,2026-10-30,C0001,Books,Data Science Basics,2,699,delivered
+O01596,2026-10-26,C0272,Home,Desk Lamp,1,"1,299",cancelled
+O01264,2026-08-08,C0001,Home,Steel Bottle,2,549,delivered
+O01002,2026-04-23,C0001,Books,Notebook A5,1,149,delivered
+O00324,2026-10-13,C0240,Home,Steel Bottle,2,549,returned
+O00205,2026-01-28,C0175,Clothing,Cap,1,299,delivered
+O00167,2026-12-17,C0104,Books,Data Science Basics,1,699,delivered
+O00227,2026-08-01,C0090,Books,Data Science Basics,1,699,delivered
+O00082,2026-03-23,C0109,Books,Python 101,1,499,delivered
+O00513,2026-03-19,C0002,Books,Python 101,1,499,delivered
+O00304,2026-09-28,C0100,Home,Steel Bottle,1,549,delivered
+O01668,2026-07-05,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00387,2026-11-19,C0010,Books,Python 101,1,499,delivered
+O00846,2026-11-24,C0164,Books,Data Science Basics,2,699,delivered
+O01094,2026-04-09,C0038,Books,Python 101,1,499,delivered
+O01804,2026-05-27,C0156,Electronics,Wireless Mouse,2,799,delivered
+O01147,2026-06-28,C0001,Electronics,Wireless Mouse,2,799,delivered
+O01454,26/07/2026,C0079,Home,Steel Bottle,1,549,cancelled
+O01611,2026-07-21,C0001,Electronics,Headphones,1,2499,delivered
+O01384,2026-02-05,C0001,Home,Steel Bottle,2,549,returned
+O00368,2026-03-23,C0152,Books,Python 101,1,499,delivered
+O01358,2026-10-23,C0088,Home,Desk Lamp,1,1299,delivered
+O00088,2026-08-20,C0028,Books,Data Science Basics,1,699,delivered
+O02271,2026-02-13,C0008,Books,Data Science Basics,1,699,delivered
+O01731,2026-11-06,C0001,Home,Cushion Cover,3,349,delivered
+O00027,2026-10-04,C0001,Home,Desk Lamp,3,"1,299",delivered
+O02317,2026-08-02,C0001,Clothing,Running Shoes,2,2999,delivered
+O00861,2026-06-10,C0003,Clothing,Cotton Kurta,2,999,delivered
+O00190,2026-11-03,C0006,Books,Data Science Basics,4,699,delivered
+O00120,2026-01-07,C0289,Books,Python 101,2,499,delivered
+O01248,2026-03-29,C0001,Electronics,Headphones,2,2499,delivered
+O01159,2026-06-01,C0001,Electronics,Headphones,3,2499,delivered
+O01155,2026-11-28,C0147,Electronics,Headphones,2,2499,delivered
+O01925,27/02/2026,C0005,Clothing,Cap,2,299,delivered
+O01853,2026-09-28,C0061,Home,Cushion Cover,1,349,delivered
+O01723,2026-04-06,C0184,Electronics,USB-C Hub,1,1899,cancelled
+O01549,2026-09-13,C0004,Clothing,Cotton Kurta,1,999,delivered
+O01397,2026-01-20,C0001,Books,Python 101,2,499,delivered
+O01594,2026-12-26,C0007,Books,Notebook A5,2,149,delivered
+O01117,2026-03-11,C0001,Home,Steel Bottle,2,549,delivered
+O00578,2026-09-19,C0243,Clothing,Cap,1,299,delivered
+O00067,2026-04-14,C0141,Books,Python 101,1,499,cancelled
+O00279,2026-03-17,C0002,Clothing,Cap,1,299,delivered
+O00409,2026-11-25,C0251,Home,Cushion Cover,2,349,delivered
+O01383,23/12/2026,C0088,Clothing,Cotton Kurta,1,999,delivered
+O01086,2026-11-10,C0012,Clothing,Cap,1,299,delivered
+O02283,2026-10-22,C0001,Clothing,Cotton Kurta,3,999,delivered
+O01841,2026-03-12,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01477,2026-12-29,C0293,Clothing,Cotton Kurta,1,999,cancelled
+O00389,2026-10-25,C0106,Books,Python 101,1,499,delivered
+O01038,2026-10-11,C0006,Electronics,USB-C Hub,1,"1,899",delivered
+O00024,2026-02-11,C0093,Electronics,Wireless Mouse,1,799,delivered
+O02019,2026-10-16,C0040,Clothing,Cotton Kurta,1,999,delivered
+O02176,25/09/2026,C0109,Electronics,USB-C Hub,1,"1,899",delivered
+O00040,2026-11-18,C0141,Electronics,Headphones,3,2499,delivered
+O01556,2026-06-07,C0001,Home,Desk Lamp,1,1299,returned
+O00879,2026-10-24,C0113,Electronics,USB-C Hub,1,"1,899",cancelled
+O01858,2026-08-11,C0045,Home,Cushion Cover,1,349,delivered
+O02318,2026-11-24,C0256,Books,Notebook A5,1,149,delivered
+O02278,2026-08-31,C0244,Clothing,Running Shoes,1,2999,delivered
+O00631,2026-01-08,C0296,Electronics,Wireless Mouse,1,799,delivered
+O02364,13/11/2026,C0118,Clothing,Cotton Kurta,1,999,delivered
+O01890,2026-08-29,C0041,Books,Data Science Basics,1,699,delivered
+O00429,2026-09-10,C0002,Clothing,Cotton Kurta,1,999,delivered
+O02312,2026-05-01,C0116,Home,Desk Lamp,1,1299,delivered
+O01630,2026-11-29,C0038,Books,Data Science Basics,2,699,delivered
+O00149,2026-03-19,C0064,Clothing,Running Shoes,1,2999,delivered
+O00170,25/10/2026,C0225,Home,Cushion Cover,1,349,delivered
+O00288,16/03/2026,C0223,Electronics,Wireless Mouse,1,799,delivered
+O02078,2026-10-23,C0057,Books,Data Science Basics,1,699,delivered
+O01920,2026-07-10,C0065,Home,Steel Bottle,1,549,delivered
+O00139,2026-09-19,C0072,Electronics,Wireless Mouse,1,799,delivered
+O01722,2026-11-13,C0004,Electronics,Wireless Mouse,2,799,delivered
+O01032,2026-07-10,C0231,Home,Desk Lamp,1,1299,delivered
+O01793,2026-12-05,C0249,Home,Steel Bottle,1,549,delivered
+O01425,2026-10-12,C0006,Clothing,Cotton Kurta,1,999,delivered
+O02055,2026-10-08,C0099,Electronics,Headphones,1,2499,delivered
+O00975,2026-10-05,C0255,Electronics,Wireless Mouse,1,799,delivered
+O01963,2026-08-03,C0001,Electronics,Wireless Mouse,3,799,cancelled
+O01716,2026-10-01,C0218,Electronics,USB-C Hub,2,1899,delivered
+O00642,2026-11-26,C0001,Clothing,Running Shoes,1,2999,delivered
+O00257,2026-11-29,C0006,Electronics,USB-C Hub,1,1899,delivered
+O01408,2026-02-20,C0197,Clothing,Cotton Kurta,2,999,delivered
+O00892,2026-04-13,C0099,Clothing,Running Shoes,1,2999,delivered
+O01773,2026-08-15,C0002,Clothing,Cotton Kurta,1,999,delivered
+O00416,2026-05-21,C0014,Home,Desk Lamp,1,"1,299",delivered
+O00328,2026-06-30,C0087,Clothing,Running Shoes,1,2999,delivered
+O01929,2026-10-14,C0024,Electronics,USB-C Hub,1,1899,delivered
+O00614,2026-05-10,C0258,Clothing,Cotton Kurta,1,999,delivered
+O01803,2026-05-16,C0292,Books,Data Science Basics,1,699,delivered
+O01770,2026-10-28,C0202,Home,Desk Lamp,1,1299,delivered
+O00157,2026-10-29,C0014,Clothing,Cap,2,299,delivered
+O02186,2026-12-21,C0290,Books,Notebook A5,1,149,delivered
+O00723,2026-10-29,C0118,Books,Python 101,1,499,delivered
+O02218,2026-07-22,C0158,Electronics,Headphones,1,2499,delivered
+O00550,2026-09-17,C0001,Home,Steel Bottle,4,549,delivered
+O01667,2026-11-21,C0001,Home,Desk Lamp,1,1299,cancelled
+O02031,2026-11-27,C0001,Home,Cushion Cover,1,349,delivered
+O01838,2026-07-14,C0213,Home,Desk Lamp,3,"1,299",delivered
+O00633,2026-10-02,C0002,Books,Notebook A5,1,149,returned
+O02331,2026-04-10,C0067,Clothing,Running Shoes,1,2999,delivered
+O01822,2026-10-19,C0014,Books,Data Science Basics,1,699,delivered
+O01019,2026-05-11,C0119,Home,Steel Bottle,1,549,delivered
+O01656,2026-05-14,C0001,Electronics,Headphones,2,2499,cancelled
+O00187,2026-01-15,C0001,Clothing,Running Shoes,1,2999,delivered
+O00395,10/10/2026,C0003,Books,Python 101,1,499,delivered
+O00479,18/11/2026,C0044,Electronics,USB-C Hub,2,1899,cancelled
+O01517,2026-06-07,C0209,Clothing,Cotton Kurta,1,999,delivered
+O00574,2026-06-01,C0001,Books,Data Science Basics,1,699,delivered
+O00101,2026-11-06,C0001,Books,Data Science Basics,2,699,delivered
+O01375,2026-10-18,C0113,Books,Data Science Basics,2,699,delivered
+O02226,2026-10-13,C0005,Electronics,USB-C Hub,1,1899,delivered
+O01605,2026-03-23,C0001,Home,Desk Lamp,1,1299,returned
+O00778,2026-09-21,C0123,Clothing,Cotton Kurta,2,999,delivered
+O00645,2026-02-14,C0284,Electronics,Headphones,2,2499,delivered
+O00036,2026-08-28,C0130,Clothing,Cap,1,299,delivered
+O01758,2026-10-29,C0238,Books,Python 101,1,499,delivered
+O02161,23/01/2026,C0143,Clothing,Cotton Kurta,1,999,delivered
+O00747,14/06/2026,C0194,Clothing,Cap,1,299,delivered
+O01496,2026-07-13,C0130,Electronics,Headphones,1,2499,delivered
+O01013,2026-05-27,C0217,Books,Data Science Basics,1,699,returned
+O00171,2026-06-01,C0146,Clothing,Running Shoes,2,2999,delivered
+O01659,2026-09-05,C0018,Clothing,Running Shoes,1,2999,delivered
+O01071,2026-01-24,C0127,Electronics,Wireless Mouse,1,799,delivered
+O00084,2026-11-11,C0003,Home,Desk Lamp,1,1299,delivered
+O00954,29/11/2026,C0065,Electronics,Headphones,4,2499,delivered
+O02003,2026-02-22,C0009,Books,Notebook A5,1,149,delivered
+O01205,2026-10-02,C0136,Home,Cushion Cover,1,349,delivered
+O00925,2026-10-31,C0001,Home,Cushion Cover,2,349,cancelled
+O01776,14/02/2026,C0123,Books,Notebook A5,2,149,delivered
+O00277,2026-02-09,C0007,Home,Steel Bottle,1,549,delivered
+O00123,2026-05-18,C0245,Clothing,Running Shoes,2,2999,delivered
+O00981,2026-04-24,C0215,Electronics,Headphones,3,2499,delivered
+O00980,11/10/2026,C0001,Books,Notebook A5,1,149,delivered
+O01381,2026-04-16,C0001,Clothing,Cap,2,299,delivered
+O00169,2026-06-30,C0176,Clothing,Cotton Kurta,3,999,delivered
+O00022,2026-11-09,C0174,Home,Cushion Cover,2,349,delivered
+O01072,2026-09-09,C0001,Electronics,Headphones,-1,2499,delivered
+O00646,2026-01-06,C0001,Clothing,Running Shoes,1,2999,cancelled
+O01615,2026-08-27,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00880,2026-10-28,C0185,Books,Python 101,1,499,delivered
+O02062,27/11/2026,C0202,Clothing,Cap,2,299,returned
+O00401,2026-08-04,C0180,Clothing,Cap,2,299,delivered
+O00252,2026-11-30,C0074,Electronics,USB-C Hub,1,1899,delivered
+O01347,2026-11-24,C0001,Electronics,USB-C Hub,2,1899,delivered
+O01079,15/09/2026,C0001,Clothing,Cap,2,299,delivered
+O00577,2026-07-02,C0244,Home,Cushion Cover,1,349,delivered
+O01683,2026-12-18,C0251,Home,Steel Bottle,2,549,delivered
+O01324,14/03/2026,C0002,Home,Steel Bottle,1,549,delivered
+O00160,2026-04-20,C0005,Electronics,USB-C Hub,1,1899,delivered
+O01116,2026-12-06,C0001,Home,Steel Bottle,2,549,delivered
+O01215,2026-05-02,C0001,Home,Desk Lamp,1,"1,299",delivered
+O02310,2026-01-22,C0072,Books,Notebook A5,2,149,delivered
+O01411,12/05/2026,C0001,Clothing,Cap,1,299,delivered
+O01790,2026-04-04,C0001,Home,Steel Bottle,2,549,delivered
+O00609,2026-10-16,C0003,Electronics,Wireless Mouse,1,799,delivered
+O00337,2026-01-04,C0002,Clothing,Cotton Kurta,1,999,delivered
+O01101,2026-09-13,C0227,Electronics,Headphones,2,2499,delivered
+O01631,2026-08-16,C0001,Electronics,Headphones,1,"2,499",delivered
+O00711,2026-12-24,C0240,Electronics,Headphones,2,2499,delivered
+O00489,2026-10-19,C0001,Books,Data Science Basics,1,699,returned
+O00241,24/12/2026,C0299,Clothing,Cotton Kurta,2,999,delivered
+O01213,2026-10-31,C0297,Books,Python 101,2,499,delivered
+O01896,27/07/2026,C0001,Clothing,Cap,1,299,delivered
+O01352,30/04/2026,C0225,Home,Steel Bottle,1,549,delivered
+O02044,2026-01-28,C0135,Electronics,Wireless Mouse,1,799,delivered
+O02029,2026-12-09,C0126,Clothing,Cap,1,299,delivered
+O01314,2026-10-12,C0001,Home,Steel Bottle,3,549,delivered
+O02388,2026-11-10,C0004,Home,Cushion Cover,2,349,delivered
+O01493,2026-11-30,C0107,Home,Steel Bottle,2,549,delivered
+O02125,2026-08-02,C0217,Books,Python 101,1,499,delivered
+O00828,2026-04-19,C0212,Clothing,Cap,1,299,delivered
+O00693,2026-05-25,C0002,Electronics,Headphones,1,2499,delivered
+O00831,2026-06-06,C0184,Electronics,USB-C Hub,2,1899,delivered
+O00994,2026-03-04,C0283,Electronics,USB-C Hub,1,1899,delivered
+O01913,2026-07-23,C0007,Home,Steel Bottle,2,549,delivered
+O01762,2026-01-16,C0033,Clothing,Running Shoes,2,2999,delivered
+O02384,2026-06-24,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01371,2026-03-13,C0001,Home,Cushion Cover,2,349,delivered
+O02251,2026-11-15,C0199,Clothing,Cap,2,299,delivered
+O01009,2026-10-22,C0206,Home,Cushion Cover,1,349,delivered
+O01452,2026-07-07,C0002,Electronics,Headphones,1,2499,returned
+O00676,2026-07-18,C0234,Books,Notebook A5,3,149,cancelled
+O01835,2026-11-01,C0001,Home,Cushion Cover,1,349,delivered
+O00360,2026-06-14,C0001,Books,Data Science Basics,2,699,delivered
+O02056,2026-03-12,C0016,Home,Desk Lamp,1,1299,delivered
+O02015,14/10/2026,C0203,Clothing,Cotton Kurta,1,999,delivered
+O00297,2026-03-28,C0240,Electronics,USB-C Hub,2,1899,delivered
+O00438,2026-09-27,C0199,Books,Data Science Basics,1,699,delivered
+O02338,2026-03-20,C0268,Home,Cushion Cover,1,349,cancelled
+O00810,2026-01-06,C0004,Books,Data Science Basics,1,699,delivered
+O01286,2026-10-13,C0001,Clothing,Running Shoes,1,2999,delivered
+O00116,02/08/2026,C0269,Electronics,USB-C Hub,2,1899,delivered
+O00964,2026-02-01,C0002,Books,Notebook A5,4,149,delivered
+O00732,2026-01-24,C0046,Clothing,Running Shoes,1,2999,delivered
+O00505,2026-03-15,C0076,Clothing,Running Shoes,1,2999,delivered
+O00570,2026-11-05,C0001,Clothing,Cap,4,299,delivered
+O01939,2026-11-26,C0219,Clothing,Cap,1,299,delivered
+O01393,2026-04-11,C0090,Home,Steel Bottle,1,549,cancelled
+O00500,2026-01-29,C0249,Electronics,USB-C Hub,1,1899,delivered
+O00392,2026-11-11,C0267,Clothing,Cap,1,299,delivered
+O00582,2026-10-29,C0001,Electronics,Headphones,1,2499,delivered
+O02215,2026-08-06,C0183,Books,Notebook A5,1,149,delivered
+O00838,2026-11-17,C0260,Books,Notebook A5,3,149,delivered
+O00236,25/06/2026,C0059,Electronics,Wireless Mouse,3,799,delivered
+O00102,04/06/2026,C0005,Home,Cushion Cover,1,349,delivered
+O01811,2026-10-01,C0290,Books,Data Science Basics,1,699,delivered
+O00012,2026-02-01,C0056,Books,Python 101,1,499,delivered
+O02132,01/03/2026,C0001,Clothing,Cap,1,299,delivered
+O00314,2026-01-08,C0064,Home,Desk Lamp,1,1299,delivered
+O00803,2026-03-11,C0003,Home,Steel Bottle,1,549,delivered
+O01924,2026-06-12,C0257,Clothing,Cotton Kurta,1,999,delivered
+O01844,2026-10-18,C0279,Electronics,Wireless Mouse,1,799,delivered
+O00913,2026-10-26,C0226,Electronics,Wireless Mouse,1,799,delivered
+O00924,2026-04-22,C0239,Books,Notebook A5,1,149,delivered
+O00388,2026-04-01,C0001,Clothing,Cotton Kurta,1,999,delivered
+O02264,2026-10-12,C0266,Clothing,Cotton Kurta,1,999,delivered
+O00394,2026-06-22,C0122,Books,Python 101,2,499,delivered
+O01331,2026-10-20,C0175,Books,Data Science Basics,1,699,returned
+O00410,2026-04-22,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00306,2026-03-13,C0299,Home,Cushion Cover,1,349,delivered
+O02025,2026-05-06,C0001,Home,Desk Lamp,1,1299,delivered
+O00955,2026-09-21,C0229,Clothing,Cotton Kurta,1,999,delivered
+O00773,2026-09-05,C0001,Clothing,Cotton Kurta,1,999,cancelled
+O00807,2026-11-03,C0001,Clothing,Running Shoes,1,2999,delivered
+O01170,2026-10-20,C0035,Clothing,Cap,1,299,returned
+O00951,12/03/2026,C0003,Home,Steel Bottle,2,549,delivered
+O01150,2026-11-20,C0105,Home,Cushion Cover,1,349,delivered
+O00424,2026-02-14,C0001,Home,Cushion Cover,1,349,delivered
+O01521,20/10/2026,C0125,Electronics,USB-C Hub,1,1899,delivered
+O00685,2026-10-02,C0240,Books,Python 101,1,499,cancelled
+O01137,2026-10-31,C0001,Electronics,USB-C Hub,2,1899,delivered
+O00720,2026-06-14,C0112,Books,Data Science Basics,1,699,delivered
+O02247,2026-12-04,C0087,Books,Data Science Basics,1,699,delivered
+O00478,13/11/2026,C0022,Clothing,Cotton Kurta,1,999,delivered
+O01007,2026-10-04,C0001,Clothing,Cotton Kurta,1,999,delivered
+O02027,2026-04-10,C0001,Books,Notebook A5,1,149,delivered
+O00856,2026-03-30,C0222,Home,Desk Lamp,2,1299,delivered
+O00613,2026-04-06,C0159,Books,Notebook A5,1,149,delivered
+O00917,2026-08-25,C0003,Home,Cushion Cover,1,349,delivered
+O01474,2026-04-02,C0003,Clothing,Cotton Kurta,1,999,delivered
+O02203,10/01/2026,C0085,Home,Steel Bottle,1,549,delivered
+O00440,2026-08-28,C0001,Home,Cushion Cover,1,349,returned
+O00528,2026-08-25,C0153,Home,Desk Lamp,2,"1,299",delivered
+O00510,2026-06-04,C0234,Clothing,Cotton Kurta,1,999,returned
+O00239,04/02/2026,C0205,Books,Data Science Basics,1,699,delivered
+O00083,2026-11-22,C0001,Home,Desk Lamp,1,1299,delivered
+O02212,2026-10-10,C0113,Home,Cushion Cover,1,349,cancelled
+O01274,2026-10-24,C0175,Electronics,Wireless Mouse,3,799,delivered
+O00060,2026-05-29,C0177,Home,Steel Bottle,1,549,delivered
+O00339,2026-07-03,C0001,Books,Notebook A5,2,149,delivered
+O01028,2026-10-25,C0001,Clothing,Cap,1,299,delivered
+O01266,24/11/2026,C0039,Home,Cushion Cover,3,349,delivered
+O00076,2026-03-03,C0123,Books,Notebook A5,1,149,delivered
+O00763,2026-11-19,C0243,Books,Notebook A5,4,149,delivered
+O00486,2026-07-27,C0002,Electronics,Wireless Mouse,1,799,delivered
+O00308,2026-12-13,C0005,Books,Notebook A5,1,149,cancelled
+O00939,2026-06-22,C0294,Electronics,Wireless Mouse,1,799,delivered
+O00666,2026-05-04,C0257,Home,Cushion Cover,2,349,cancelled
+O00799,2026-03-20,C0013,Electronics,Headphones,1,2499,delivered
+O00893,2026-06-01,C0294,Books,Data Science Basics,3,699,cancelled
+O01143,2026-05-18,C0001,Clothing,Cap,2,299,returned
+O01761,2026-06-10,C0182,Home,Desk Lamp,1,"1,299",delivered
+O01055,2026-10-12,C0001,Home,Desk Lamp,1,1299,delivered
+O01552,2026-04-02,C0001,Books,Data Science Basics,1,699,delivered
+O00351,2026-07-21,C0263,Books,Notebook A5,2,149,delivered
+O00982,2026-10-16,C0001,Books,Notebook A5,1,149,returned
+O00097,2026-01-27,C0109,Electronics,Headphones,1,2499,cancelled
+O01637,2026-10-18,C0001,Home,Steel Bottle,1,549,delivered
+O00837,2026-05-06,C0147,Electronics,USB-C Hub,4,1899,delivered
+O00335,29/09/2026,C0146,Books,Data Science Basics,1,699,delivered
+O02051,2026-11-01,C0062,Books,Python 101,2,499,delivered
+O00203,15/01/2026,C0287,Books,Python 101,1,499,delivered
+O00783,17/11/2026,C0098,Home,Steel Bottle,1,549,delivered
+O01513,2026-03-16,C0192,Electronics,Headphones,1,2499,delivered
+O00840,2026-05-26,C0043,Home,Cushion Cover,1,349,delivered
+O01566,2026-10-28,C0001,Clothing,Cap,1,299,delivered
+O01958,13/10/2026,C0087,Clothing,Cotton Kurta,3,999,delivered
+O01511,2026-07-20,C0189,Books,Data Science Basics,1,699,delivered
+O01558,2026-09-08,C0001,Electronics,Headphones,1,"2,499",delivered
+O01480,2026-10-20,C0188,Electronics,USB-C Hub,4,1899,delivered
+O01127,28/08/2026,C0207,Electronics,Wireless Mouse,1,799,delivered
+O00624,2026-08-06,C0265,Books,Data Science Basics,1,699,delivered
+O01122,2026-06-30,C0001,Books,Data Science Basics,1,699,delivered
+O01280,2026-11-26,C0001,Books,Python 101,3,499,delivered
+O00051,2026-10-26,C0001,Books,Python 101,1,499,returned
+O01565,2026-09-15,C0004,Clothing,Running Shoes,3,2999,cancelled
+O00466,2026-06-04,C0239,Books,Data Science Basics,1,699,delivered
+O00738,2026-10-23,C0224,Electronics,Wireless Mouse,1,799,delivered
+O01646,2026-10-04,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01579,2026-11-12,C0104,Clothing,Cotton Kurta,1,999,delivered
+O02116,2026-10-01,C0001,Books,Python 101,2,499,returned
+O01242,2026-06-20,C0025,Electronics,Headphones,1,2499,delivered
+O00627,2026-11-04,C0001,Books,Python 101,1,499,delivered
+O00310,2026-08-20,C0210,Books,Data Science Basics,1,699,cancelled
+O02239,2026-03-31,C0235,Electronics,USB-C Hub,1,1899,delivered
+O01373,2026-06-11,C0166,Home,Steel Bottle,1,549,delivered
+O01189,2026-02-03,C0035,Clothing,Cap,2,299,delivered
+O00953,2026-11-12,C0001,Books,Data Science Basics,1,699,delivered
+O01277,2026-12-21,C0193,Electronics,Wireless Mouse,1,799,delivered
+O02115,01/02/2026,C0196,Home,Steel Bottle,1,549,delivered
+O00026,02/11/2026,C0001,Electronics,USB-C Hub,1,1899,cancelled
+O02205,2026-10-01,C0093,Electronics,USB-C Hub,3,1899,delivered
+O00087,2026-08-10,C0022,Home,Cushion Cover,1,349,delivered
+O01367,2026-06-20,C0221,Electronics,Headphones,1,2499,returned
+O01827,2026-11-19,C0001,Clothing,Running Shoes,2,2999,delivered
+O02210,2026-10-09,C0001,Clothing,Cotton Kurta,2,999,returned
+O00110,2026-12-18,C0262,Books,Data Science Basics,1,699,delivered
+O02368,2026-09-30,C0127,Home,Cushion Cover,2,349,delivered
+O01124,2026-11-02,C0096,Books,Data Science Basics,1,699,delivered
+O01839,2026-02-18,C0001,Clothing,Running Shoes,1,2999,delivered
+O01254,2026-11-10,C0002,Home,Steel Bottle,1,549,delivered
+O01153,2026-10-23,C0027,Electronics,USB-C Hub,3,1899,cancelled
+O01516,2026-02-15,C0001,Electronics,Wireless Mouse,2,799,delivered
+O02000,2026-01-21,C0001,Electronics,Wireless Mouse,4,799,cancelled
+O02214,2026-11-08,C0001,Electronics,Headphones,1,2499,delivered
+O02157,14/11/2026,C0077,Home,Steel Bottle,4,549,delivered
+O01536,2026-03-18,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00327,2026-06-25,C0262,Electronics,Wireless Mouse,2,799,delivered
+O02175,2026-01-17,C0190,Clothing,Cotton Kurta,1,999,delivered
+O00245,2026-07-10,C0233,Books,Data Science Basics,1,699,cancelled
+O00556,2026-07-06,C0129,Clothing,Cap,1,299,delivered
+O00046,2026-11-22,C0019,Electronics,Wireless Mouse,3,799,delivered
+O00430,2026-11-18,C0084,Home,Steel Bottle,1,549,delivered
+O01370,2026-10-13,C0001,Books,Python 101,1,499,returned
+O01421,2026-02-17,C0179,Electronics,Wireless Mouse,1,799,delivered
+O00511,2026-11-15,C0001,Electronics,Headphones,2,2499,returned
+O01054,2026-03-02,C0001,Books,Notebook A5,1,149,returned
+O01618,2026-12-09,C0051,Books,Data Science Basics,1,699,delivered
+O00059,23/11/2026,C0204,Clothing,Cap,1,299,delivered
+O00575,2026-11-18,C0262,Clothing,Cotton Kurta,2,999,delivered
+O01372,2026-04-07,C0001,Clothing,Cap,3,299,delivered
+O01869,2026-03-27,C0097,Clothing,Running Shoes,1,2999,delivered
+O01250,2026-10-25,C0029,Home,Desk Lamp,1,1299,delivered
+O00058,2026-03-18,C0111,Clothing,Cotton Kurta,3,999,delivered
+O00753,2026-08-03,C0125,Books,Notebook A5,1,149,delivered
+O02254,2026-08-07,C0242,Books,Notebook A5,1,149,delivered
+O00045,2026-08-04,C0224,Electronics,Headphones,1,2499,delivered
+O01432,2026-10-06,C0009,Home,Steel Bottle,3,549,delivered
+O01982,2026-02-15,C0119,Books,Python 101,2,499,delivered
+O01543,2026-01-12,C0170,Home,Desk Lamp,1,1299,delivered
+O02190,2026-09-16,C0001,Home,Steel Bottle,2,549,delivered
+O00309,2026-11-29,C0224,Clothing,Cap,1,299,returned
+O00968,2026-06-13,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01239,2026-08-13,C0195,Books,Notebook A5,1,149,returned
+O01999,2026-11-04,C0054,Clothing,Cap,1,299,cancelled
+O01658,2026-03-27,C0002,Books,Python 101,1,499,delivered
+O02063,2026-10-13,C0001,Home,Cushion Cover,1,349,delivered
+O01224,2026-10-14,C0064,Books,Data Science Basics,1,699,delivered
+O00875,2026-01-31,C0082,Books,Data Science Basics,2,699,delivered
+O01103,2026-02-23,C0264,Books,Python 101,2,499,cancelled
+O01821,2026-06-20,C0260,Books,Notebook A5,1,149,delivered
+O00133,2026-04-06,C0013,Home,Cushion Cover,1,349,delivered
+O01296,2026-09-07,C0235,Electronics,Headphones,1,2499,delivered
+O01082,2026-12-22,C0065,Home,Cushion Cover,1,349,delivered
+O02195,2026-06-25,C0126,Electronics,Headphones,1,2499,delivered
+O00352,2026-10-10,C0262,Home,Desk Lamp,1,"1,299",delivered
+O02382,2026-06-22,C0079,Home,Desk Lamp,1,1299,delivered
+O00164,2026-02-19,C0003,Home,Cushion Cover,1,349,delivered
+O02119,02/04/2026,C0002,Clothing,Running Shoes,1,2999,delivered
+O00532,2026-06-06,C0160,Clothing,Cap,2,299,delivered
+O00432,06/10/2026,C0001,Home,Steel Bottle,1,549,cancelled
+O01229,2026-02-16,C0267,Books,Data Science Basics,2,699,delivered
+O02334,2026-04-14,C0180,Books,Python 101,1,499,delivered
+O00583,28/04/2026,C0004,Home,Steel Bottle,1,549,delivered
+O01447,2026-10-30,C0007,Books,Data Science Basics,2,699,delivered
+O00041,2026-10-11,C0001,Books,Data Science Basics,1,699,delivered
+O01710,2026-10-01,C0001,Electronics,USB-C Hub,1,1899,delivered
+O02259,2026-02-28,C0002,Electronics,USB-C Hub,1,1899,delivered
+O02096,2026-05-21,C0156,Books,Python 101,1,499,delivered
+O01791,2026-06-17,C0121,Clothing,Running Shoes,1,2999,delivered
+O00970,28/05/2026,C0007,Clothing,Cotton Kurta,2,999,delivered
+O02184,10/06/2026,C0088,Books,Notebook A5,1,149,delivered
+O00010,2026-01-28,C0254,Electronics,Headphones,1,2499,delivered
+O01767,2026-06-02,C0028,Clothing,Cotton Kurta,1,999,delivered
+O02355,2026-07-13,C0224,Home,Desk Lamp,1,1299,delivered
+O02102,2026-02-18,C0001,Clothing,Cap,1,299,delivered
+O01388,2026-10-06,C0020,Clothing,Running Shoes,1,2999,delivered
+O00453,2026-09-03,C0044,Electronics,Wireless Mouse,1,799,delivered
+O01788,16/11/2026,C0002,Home,Steel Bottle,1,549,delivered
+O01290,2026-08-23,C0002,Clothing,Running Shoes,1,2999,delivered
+O01179,2026-12-06,C0035,Books,Notebook A5,2,149,cancelled
+O01376,2026-10-17,C0298,Books,Notebook A5,2,149,delivered
+O01467,2026-11-28,C0001,Books,Python 101,1,499,delivered
+O01663,2026-10-25,C0016,Books,Notebook A5,1,149,delivered
+O00290,2026-07-10,C0178,Clothing,Cotton Kurta,1,999,returned
+O00969,2026-11-29,C0269,Clothing,Cotton Kurta,1,999,delivered
+O01677,2026-01-25,C0161,Books,Data Science Basics,1,699,delivered
+O01848,2026-09-19,C0002,Clothing,Running Shoes,1,2999,delivered
+O00601,2026-02-26,C0160,Home,Desk Lamp,1,1299,delivered
+O00069,2026-11-21,C0106,Books,Data Science Basics,3,699,delivered
+O00009,2026-01-14,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01872,2026-01-16,C0149,Books,Python 101,1,499,delivered
+O00694,2026-03-09,C0002,Clothing,Running Shoes,2,"2,999",delivered
+O02077,2026-09-13,C0001,Books,Python 101,1,499,delivered
+O00214,2026-07-21,C0001,Home,Desk Lamp,1,1299,delivered
+O01940,2026-10-20,C0001,Home,Desk Lamp,1,"1,299",delivered
+O01887,2026-07-03,C0267,Home,Cushion Cover,1,-1,delivered
+O00077,2026-11-05,C0215,Books,Python 101,1,499,delivered
+O00655,2026-12-30,C0040,Clothing,Running Shoes,1,2999,delivered
+O01193,2026-10-13,C0001,Electronics,Headphones,2,2499,delivered
+O00037,2026-03-27,C0254,Books,Python 101,2,499,delivered
+O00581,2026-10-12,C0090,Home,Desk Lamp,1,1299,delivered
+O01901,2026-04-06,C0247,Books,Python 101,1,499,delivered
+O01126,2026-10-16,C0083,Books,Python 101,2,499,delivered
+O01687,2026-12-24,C0114,Books,Notebook A5,2,149,delivered
+O01476,08/02/2026,C0008,Books,Python 101,1,499,delivered
+O01526,2026-03-19,C0001,Books,Python 101,1,499,cancelled
+O01533,2026-10-14,C0005,Home,Cushion Cover,1,349,cancelled
+O02357,2026-11-02,C0001,Home,Cushion Cover,1,349,delivered
+O01302,2026-12-19,C0046,Books,Data Science Basics,1,699,delivered
+O01470,2026-02-24,C0001,Clothing,Running Shoes,1,2999,delivered
+O01510,2026-03-21,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00944,2026-07-02,C0230,Clothing,Running Shoes,1,"2,999",returned
+O00092,2026-11-14,C0110,Clothing,Cap,1,299,delivered
+O01806,2026-05-25,C0268,Books,Python 101,1,499,delivered
+O01633,2026-11-12,C0272,Home,Cushion Cover,1,349,cancelled
+O01960,2026-11-06,C0152,Books,Python 101,1,499,delivered
+O01097,2026-06-20,C0024,Books,Data Science Basics,2,699,delivered
+O01428,2026-01-17,C0057,Electronics,USB-C Hub,1,1899,delivered
+O01386,2026-04-18,C0261,Clothing,Cotton Kurta,1,999,delivered
+O00174,2026-04-04,C0105,Electronics,USB-C Hub,1,1899,delivered
+O00095,2026-11-02,C0001,Books,Notebook A5,1,149,delivered
+O02022,2026-01-31,C0001,Clothing,Cap,2,299,delivered
+O01142,25/02/2026,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00888,2026-08-09,C0001,Books,Data Science Basics,2,699,delivered
+O00563,2026-04-02,C0127,Home,Cushion Cover,3,349,delivered
+O01547,2026-11-22,C0255,Clothing,Cotton Kurta,1,999,delivered
+O01898,2026-06-16,C0052,Clothing,Cotton Kurta,1,999,delivered
+O01219,2026-10-05,C0001,Books,Notebook A5,2,149,delivered
+O01008,2026-11-24,C0243,Home,Desk Lamp,2,1299,delivered
+O01661,2026-06-08,C0001,Books,Data Science Basics,1,699,delivered
+O02058,2026-10-19,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01481,2026-11-07,C0186,Clothing,Cap,1,299,delivered
+O01268,2026-02-19,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00142,2026-10-21,C0194,Home,Steel Bottle,2,549,delivered
+O00474,2026-08-09,C0034,Electronics,Headphones,1,2499,delivered
+O01802,2026-11-26,C0001,Home,Cushion Cover,1,349,delivered
+O00031,2026-10-07,C0187,Clothing,Cotton Kurta,1,999,delivered
+O01487,22/11/2026,C0046,Electronics,USB-C Hub,1,"1,899",delivered
+O00553,2026-01-15,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00540,2026-10-28,C0005,Home,Desk Lamp,1,1299,delivered
+O02160,2026-08-17,C0020,Electronics,Wireless Mouse,1,799,delivered
+O01436,2026-06-13,C0127,Clothing,Running Shoes,1,2999,delivered
+O01403,2026-09-28,C0288,Clothing,Cap,2,299,delivered
+O01326,2026-10-17,C0045,Electronics,Wireless Mouse,1,799,delivered
+O00635,2026-04-30,C0001,Electronics,Wireless Mouse,2,799,delivered
+O00618,2026-10-11,C0063,Home,Desk Lamp,1,1299,delivered
+O00147,2026-11-29,C0001,Electronics,Headphones,2,2499,delivered
+O02111,2026-06-12,C0192,Clothing,Cotton Kurta,1,999,returned
+O01448,2026-06-02,C0237,Clothing,Cap,3,299,delivered
+O00121,2026-10-01,C0005,Electronics,USB-C Hub,3,1899,delivered
+O02274,2026-05-28,C0001,Electronics,Headphones,1,2499,delivered
+O00300,2026-11-06,C0068,Electronics,USB-C Hub,2,1899,delivered
+O00223,2026-11-07,C0257,Electronics,Wireless Mouse,1,799,delivered
+O01330,2026-01-05,C0176,Home,Cushion Cover,1,349,returned
+O02111,2026-06-12,C0192,Clothing,Cotton Kurta,1,999,returned
+O00923,2026-02-16,C0197,Home,Cushion Cover,1,349,delivered
+O02136,2026-02-25,C0002,Electronics,Wireless Mouse,1,799,cancelled
+O01703,17/11/2026,C0074,Home,Cushion Cover,1,349,delivered
+O01728,09/10/2026,C0001,Clothing,Running Shoes,1,"2,999",delivered
+O00119,2026-07-18,C0055,Electronics,Wireless Mouse,2,799,delivered
+O01056,2026-05-23,C0032,Books,Python 101,1,499,delivered
+O01356,2026-10-25,C0165,Books,Notebook A5,1,149,delivered
+O01603,2026-05-16,C0120,Clothing,Running Shoes,1,2999,delivered
+O01592,23/01/2026,C0215,Electronics,USB-C Hub,2,"1,899",delivered
+O00320,2026-09-05,C0002,Electronics,USB-C Hub,1,1899,delivered
+O00501,2026-08-08,C0001,Electronics,Headphones,3,2499,delivered
+O00301,2026-07-23,C0001,Clothing,Running Shoes,1,2999,delivered
+O01068,2026-08-06,C0019,Home,Steel Bottle,1,549,delivered
+O01700,2026-08-21,C0018,Home,Cushion Cover,1,349,delivered
+O01540,2026-09-26,C0071,Electronics,Headphones,3,0,delivered
+O01141,2026-11-22,C0129,Electronics,Headphones,1,"2,499",delivered
+O01947,2026-10-19,C0059,Electronics,Headphones,1,2499,cancelled
+O00683,2026-04-19,C0001,Books,Data Science Basics,1,699,returned
+O01852,2026-02-19,C0040,Home,Cushion Cover,2,349,delivered
+O00603,12/07/2026,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01931,2026-05-22,C0075,Books,Python 101,1,499,cancelled
+O01897,2026-10-26,C0230,Clothing,Cap,4,299,delivered
+O01932,2026-01-10,C0284,Books,Data Science Basics,1,699,delivered
+O01616,2026-07-21,C0126,Books,Python 101,1,499,delivered
+O01198,2026-12-23,C0033,Home,Cushion Cover,2,349,delivered
+O00821,2026-01-15,C0107,Clothing,Cap,1,299,delivered
+O01743,24/09/2026,C0001,Home,Steel Bottle,1,549,returned
+O00741,2026-01-13,C0168,Home,Cushion Cover,1,349,delivered
+O00326,2026-11-16,C0004,Home,Cushion Cover,1,349,delivered
+O00302,2026-10-17,C0095,Books,Data Science Basics,1,699,delivered
+O00911,2026-10-09,C0033,Books,Python 101,1,499,cancelled
+O00238,2026-07-19,C0252,Home,Steel Bottle,1,549,delivered
+O00266,2026-03-24,C0271,Electronics,Headphones,1,"2,499",delivered
+O00286,2026-10-04,C0063,Clothing,Running Shoes,1,2999,delivered
+O01317,2026-06-27,C0260,Clothing,Running Shoes,1,"2,999",delivered
+O01797,2026-04-02,C0002,Books,Python 101,1,499,delivered
+O00536,2026-10-03,C0147,Electronics,USB-C Hub,1,1899,delivered
+O01956,2026-03-21,C0001,Books,Notebook A5,1,149,delivered
+O01102,2026-03-08,C0294,Books,Data Science Basics,2,699,delivered
+O00682,15/05/2026,C0001,Clothing,Cap,1,299,delivered
+O01341,2026-03-17,C0002,Books,Notebook A5,1,149,delivered
+O00023,2026-05-05,C0001,Home,Desk Lamp,1,1299,delivered
+O00455,2026-11-08,C0144,Electronics,Headphones,1,2499,delivered
+O01651,13/10/2026,C0252,Electronics,USB-C Hub,1,1899,delivered
+O00021,2026-09-11,C0001,Books,Data Science Basics,1,699,delivered
+O01221,2026-07-07,C0001,Home,Desk Lamp,2,1299,delivered
+O00671,2026-02-04,C0280,Electronics,Headphones,1,2499,delivered
+O00313,2026-06-13,C0007,Electronics,Headphones,1,2499,delivered
+O00211,2026-09-05,C0196,Clothing,Cotton Kurta,2,999,cancelled
+O00756,2026-06-15,C0002,Home,Desk Lamp,2,1299,delivered
+O02037,2026-01-30,C0166,Books,Data Science Basics,2,699,delivered
+O01935,26/01/2026,C0001,Clothing,Cap,1,299,delivered
+O01157,2026-03-16,C0190,Home,Steel Bottle,2,549,delivered
+O00150,03/06/2026,C0003,Electronics,Wireless Mouse,1,799,delivered
+O00317,2026-10-19,C0001,Home,Steel Bottle,2,549,delivered
+O01433,2026-08-28,C0014,Home,Desk Lamp,4,"1,299",delivered
+O01544,2026-11-21,C0003,Clothing,Running Shoes,1,2999,delivered
+O01299,2026-06-12,C0240,Clothing,Running Shoes,1,2999,delivered
+O01976,2026-08-22,C0001,Books,Data Science Basics,1,699,cancelled
+O00529,2026-11-10,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00959,2026-08-22,C0061,Electronics,Wireless Mouse,1,799,delivered
+O01666,2026-10-06,C0067,Home,Cushion Cover,1,349,delivered
+O02088,2026-11-27,C0001,Books,Python 101,1,499,delivered
+O01379,2026-02-19,C0003,Electronics,Wireless Mouse,1,799,delivered
+O01933,2026-04-17,C0001,Clothing,Cap,1,299,delivered
+O01466,2026-01-13,C0222,Books,Python 101,1,499,delivered
+O02237,2026-10-23,C0250,Books,Python 101,1,499,delivered
+O00402,02/10/2026,C0278,Electronics,USB-C Hub,2,1899,delivered
+O02267,2026-02-14,C0025,Electronics,USB-C Hub,1,"1,899",delivered
+O00392,2026-11-11,C0267,Clothing,Cap,1,299,delivered
+O01914,2026-10-29,C0100,Electronics,USB-C Hub,1,1899,delivered
+O00948,23/09/2026,C0001,Electronics,Headphones,1,2499,delivered
+O00535,2026-10-24,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00007,2026-05-17,C0086,Books,Data Science Basics,3,699,delivered
+O02313,2026-09-25,C0001,Electronics,Headphones,2,2499,delivered
+O00623,2026-06-26,C0266,Clothing,Cotton Kurta,1,999,delivered
+O01490,2026-02-20,C0001,Clothing,Running Shoes,1,2999,delivered
+O02298,2026-11-17,C0163,Electronics,Headphones,2,2499,delivered
+O02197,09/01/2026,C0002,Electronics,Headphones,1,2499,delivered
+O00200,2026-08-16,C0016,Books,Data Science Basics,1,699,delivered
+O00841,2026-05-20,C0053,Electronics,Wireless Mouse,1,799,delivered
+O00977,2026-04-25,C0016,Home,Desk Lamp,1,1299,delivered
+O00431,2026-02-09,C0001,Electronics,Headphones,2,2499,cancelled
+O01675,2026-10-31,C0010,Home,Cushion Cover,1,349,delivered
+O01916,2026-02-08,C0003,Electronics,Headphones,1,2499,delivered
+O01174,2026-11-30,C0133,Electronics,USB-C Hub,1,1899,delivered
+O02129,2026-09-25,C0139,Books,Notebook A5,1,149,delivered
+O00244,2026-01-03,C0001,Books,Data Science Basics,2,699,delivered
+O01458,2026-06-05,C0041,Books,Data Science Basics,1,699,delivered
+O02327,2026-10-19,C0232,Electronics,USB-C Hub,1,1899,delivered
+O01626,2026-10-09,C0001,Books,Python 101,1,499,delivered
+O01551,2026-01-19,C0012,Electronics,Wireless Mouse,1,799,returned
+O01415,2026-10-21,C0097,Home,Cushion Cover,1,349,delivered
+O02060,2026-11-29,C0075,Clothing,Cotton Kurta,1,999,delivered
+O00768,2026-06-26,C0164,Home,Cushion Cover,4,349,delivered
+O01787,2026-01-23,C0002,Books,Python 101,1,499,cancelled
+O00940,2026-11-17,C0075,Clothing,Cap,1,299,delivered
+O00800,2026-10-19,C0001,Home,Cushion Cover,1,349,cancelled
+O00849,2026-01-18,C0141,Home,Steel Bottle,1,549,delivered
+O00702,2026-08-05,C0071,Books,Data Science Basics,1,699,delivered
+O00049,2026-09-14,C0160,Books,Python 101,1,499,delivered
+O01655,2026-06-10,C0002,Home,Steel Bottle,1,549,delivered
+O00806,2026-07-13,C0222,Books,Notebook A5,1,149,delivered
+O01518,2026-02-15,C0001,Electronics,Headphones,1,2499,delivered
+O00129,2026-10-17,C0024,Books,Notebook A5,-1,149,delivered
+O00381,23/10/2026,C0186,Electronics,USB-C Hub,2,1899,delivered
+O02220,2026-09-04,C0001,Books,Notebook A5,1,149,delivered
+O00822,2026-03-07,C0219,Clothing,Running Shoes,4,2999,delivered
+O00709,2026-04-27,C0196,Books,Python 101,1,499,delivered
+O00963,2026-02-21,C0001,Books,Data Science Basics,2,699,delivered
+O00839,2026-03-05,C0131,Books,Data Science Basics,2,699,delivered
+O01599,2026-01-09,C0242,Home,Steel Bottle,3,549,delivered
+O00206,2026-04-18,C0285,Home,Steel Bottle,1,549,delivered
+O01561,2026-07-19,C0228,Electronics,Headphones,2,2499,delivered
+O02159,2026-11-04,C0014,Clothing,Running Shoes,3,2999,delivered
+O01578,17/04/2026,C0286,Electronics,Headphones,3,2499,delivered
+O01249,2026-01-22,C0078,Home,Cushion Cover,1,349,delivered
+O02390,2026-11-11,C0295,Electronics,Headphones,2,2499,delivered
+O01108,2026-05-03,C0051,Clothing,Cotton Kurta,1,999,delivered
+O01771,2026-02-17,C0206,Electronics,Wireless Mouse,1,799,delivered
+O01755,2026-11-28,C0005,Clothing,Running Shoes,1,2999,delivered
+O00032,11/12/2026,C0096,Electronics,Wireless Mouse,2,799,delivered
+O00305,2026-10-31,C0125,Home,Desk Lamp,2,1299,returned
+O00017,03/10/2026,C0142,Books,Python 101,1,499,cancelled
+O00075,2026-07-30,C0008,Home,Cushion Cover,1,349,delivered
+O02134,2026-10-13,C0210,Clothing,Cotton Kurta,1,999,delivered
+O01435,2026-09-30,C0026,Home,Steel Bottle,1,549,delivered
+O01906,2026-11-13,C0159,Books,Python 101,2,499,delivered
+O01232,2026-07-12,C0168,Electronics,Wireless Mouse,1,799,delivered
+O01574,2026-08-01,C0191,Clothing,Cotton Kurta,2,999,delivered
+O00559,2026-10-18,C0001,Books,Notebook A5,3,149,delivered
+O00229,2026-11-15,C0226,Books,Notebook A5,3,149,cancelled
+O02293,2026-09-08,C0036,Books,Python 101,1,499,delivered
+O00193,2026-12-22,C0211,Electronics,Headphones,1,2499,delivered
+O00276,27/12/2026,C0123,Clothing,Cotton Kurta,1,999,delivered
+O01727,2026-09-27,C0121,Home,Steel Bottle,2,549,delivered
+O01365,2026-10-18,C0285,Clothing,Running Shoes,2,2999,delivered
+O01098,2026-08-14,C0004,Books,Python 101,1,499,cancelled
+O01648,2026-07-11,C0178,Electronics,USB-C Hub,1,1899,delivered
+O00136,2026-10-23,C0284,Electronics,Wireless Mouse,1,799,delivered
+O01404,2026-09-29,C0001,Clothing,Cotton Kurta,2,999,delivered
+O01241,22/04/2026,C0002,Clothing,Running Shoes,1,2999,delivered
+O02256,2026-07-01,C0001,Books,Data Science Basics,1,699,delivered
+O00734,2026-07-19,C0113,Electronics,Headphones,2,2499,delivered
+O00967,2026-05-15,C0219,Electronics,Wireless Mouse,2,799,delivered
+O00209,03/08/2026,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01678,17/10/2026,C0177,Books,Python 101,1,499,delivered
+O01259,08/06/2026,C0227,Home,Desk Lamp,1,1299,delivered
+O01992,2026-05-30,C0053,Electronics,USB-C Hub,4,1899,delivered
+O00715,2026-04-09,C0001,Clothing,Cap,1,299,delivered
+O00052,2026-05-12,C0001,Electronics,Headphones,1,2499,delivered
+O01732,2026-10-30,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01971,2026-10-13,C0002,Electronics,Headphones,1,2499,delivered
+O01847,2026-10-23,C0269,Home,Desk Lamp,1,1299,delivered
+O01959,2026-10-18,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01134,2026-12-15,C0009,Clothing,Cap,1,299,delivered
+O01041,2026-11-15,C0142,Clothing,Cap,3,299,delivered
+O00408,2026-05-20,C0002,Clothing,Cotton Kurta,2,999,delivered
+O01715,2026-06-02,C0215,Clothing,Cap,1,299,delivered
+O01478,2026-05-12,C0043,Clothing,Cap,1,299,delivered
+O01203,2026-03-12,C0269,Books,Notebook A5,2,149,delivered
+O01468,2026-02-25,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00178,2026-03-23,C0001,Home,Desk Lamp,1,1299,delivered
+O00299,2026-10-08,C0253,Books,Data Science Basics,1,699,delivered
+O01759,2026-11-30,C0171,Home,Steel Bottle,1,549,cancelled
+O00576,2026-03-07,C0290,Books,Python 101,1,499,delivered
+O02118,2026-05-27,C0249,Books,Data Science Basics,1,699,delivered
+O02299,2026-04-12,C0179,Books,Python 101,1,499,delivered
+O02020,2026-02-25,C0189,Electronics,Wireless Mouse,2,799,returned
+O00534,2026-01-03,C0002,Clothing,Cap,1,299,delivered
+O00546,2026-05-16,C0001,Home,Cushion Cover,1,349,delivered
+O00414,28/10/2026,C0001,Clothing,Running Shoes,1,2999,cancelled
+O01282,2026-03-13,C0299,Electronics,Wireless Mouse,1,799,delivered
+O00742,2026-02-15,C0001,Clothing,Cap,1,299,delivered
+O01768,09/03/2026,C0220,Books,Python 101,2,499,delivered
+O02105,2026-11-04,C0249,Electronics,USB-C Hub,1,1899,delivered
+O00254,2026-11-20,C0274,Electronics,Headphones,1,2499,delivered
+O01912,2026-08-17,C0075,Books,Data Science Basics,2,0,delivered
+O02277,2026-06-07,C0071,Clothing,Cotton Kurta,1,999,delivered
+O01484,2026-06-01,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00463,2026-01-18,C0001,Books,Notebook A5,1,149,delivered
+O00028,2026-10-21,C0001,Clothing,Cap,1,299,delivered
+O00499,08/11/2026,C0001,Clothing,Cap,1,299,delivered
+O01915,18/02/2026,C0037,Home,Steel Bottle,2,549,delivered
+O01707,2026-11-04,C0006,Books,Notebook A5,1,149,delivered
+O00539,2026-11-11,C0281,Clothing,Cotton Kurta,1,999,delivered
+O01251,2026-07-26,C0053,Books,Python 101,1,499,cancelled
+O01649,2026-06-25,C0253,Books,Data Science Basics,1,699,delivered
+O00622,2026-07-03,C0003,Clothing,Cap,1,299,cancelled
+O01441,2026-03-17,C0154,Home,Cushion Cover,2,349,delivered
+O02163,2026-11-27,C0001,Home,Desk Lamp,4,1299,delivered
+O00729,2026-10-12,C0017,Home,Steel Bottle,2,549,cancelled
+O00946,2026-10-20,C0078,Clothing,Cap,1,299,delivered
+O00966,2026-11-28,C0001,Books,Notebook A5,2,149,delivered
+O00985,12/11/2026,C0261,Books,Notebook A5,2,149,delivered
+O01230,2026-05-25,C0283,Books,Data Science Basics,2,699,delivered
+O02340,2026-11-02,C0254,Books,Notebook A5,2,149,delivered
+O01505,2026-10-15,C0117,Clothing,Cotton Kurta,2,999,delivered
+O02306,2026-07-16,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00790,2026-11-02,C0001,Clothing,Running Shoes,1,2999,delivered
+O02374,2026-11-16,C0235,Clothing,Cap,2,299,delivered
+O00140,2026-01-20,C0001,Clothing,Cotton Kurta,1,999,delivered
+O02156,2026-07-03,C0003,Clothing,Cap,3,299,delivered
+O01698,2026-02-05,C0210,Books,Python 101,2,499,delivered
+O00074,2026-10-29,C0001,Books,Python 101,1,499,delivered
+O01105,2026-07-27,C0004,Books,Notebook A5,1,149,delivered
+O01355,2026-12-05,C0185,Books,Python 101,2,499,delivered
+O00411,2026-09-09,C0046,Electronics,USB-C Hub,2,1899,delivered
+O00914,2026-11-12,C0219,Books,Python 101,1,499,delivered
+O00722,2026-04-25,C0001,Home,Steel Bottle,1,549,delivered
+O00903,2026-10-31,C0086,Books,Python 101,1,499,delivered
+O00380,2026-04-12,C0161,Clothing,Cap,3,299,delivered
+O00159,2026-10-30,C0088,Books,Python 101,3,499,delivered
+O00131,2026-01-27,C0001,Books,Notebook A5,1,149,delivered
+O00156,2026-01-12,C0002,Books,Data Science Basics,1,699,delivered
+O02335,2026-12-06,C0089,Clothing,Cotton Kurta,1,999,delivered
+O00866,2026-05-07,C0049,Books,Notebook A5,1,149,delivered
+O00644,2026-02-17,C0183,Home,Desk Lamp,1,"1,299",cancelled
+O01783,2026-07-11,C0136,Clothing,Cap,1,299,delivered
+O00144,2026-01-03,C0191,Home,Steel Bottle,1,549,delivered
+O01197,2026-10-11,C0268,Home,Cushion Cover,1,349,delivered
+O00573,2026-06-05,C0001,Books,Data Science Basics,3,699,delivered
+O00843,2026-07-06,C0005,Clothing,Cap,1,299,delivered
+O01834,04/02/2026,C0264,Books,Notebook A5,1,149,delivered
+O02052,2026-07-16,C0001,Books,Data Science Basics,1,699,delivered
+O01772,2026-11-27,C0225,Clothing,Running Shoes,2,2999,delivered
+O01573,2026-02-04,C0198,Electronics,USB-C Hub,1,1899,delivered
+O01598,2026-11-09,C0001,Books,Notebook A5,4,149,delivered
+O00449,2026-04-23,C0273,Electronics,Headphones,1,2499,delivered
+O02120,2026-11-26,C0138,Clothing,Cotton Kurta,1,999,delivered
+O00158,2026-05-11,C0180,Books,Python 101,1,499,cancelled
+O01993,08/02/2026,C0242,Books,Python 101,1,499,delivered
+O00580,2026-05-15,C0032,Electronics,Wireless Mouse,3,799,delivered
+O01483,2026-11-08,C0001,Books,Python 101,1,499,delivered
+O01753,2026-06-29,C0121,Home,Desk Lamp,1,1299,cancelled
+O01979,2026-10-01,C0200,Home,Desk Lamp,1,1299,delivered
+O00362,2026-11-23,C0274,Clothing,Running Shoes,1,2999,delivered
+O02059,2026-01-21,C0126,Electronics,Wireless Mouse,1,799,delivered
+O01110,26/06/2026,C0135,Clothing,Running Shoes,1,2999,cancelled
+O01335,2026-10-26,C0102,Electronics,USB-C Hub,1,1899,delivered
+O00639,2026-10-09,C0003,Home,Desk Lamp,1,1299,delivered
+O02217,2026-02-21,C0047,Books,Data Science Basics,1,699,delivered
+O01128,2026-05-18,C0010,Clothing,Cap,1,299,delivered
+O01339,2026-07-10,C0003,Clothing,Running Shoes,1,2999,cancelled
+O01118,2026-04-14,C0216,Home,Steel Bottle,1,549,delivered
+O02387,2026-06-13,C0098,Home,Desk Lamp,3,1299,delivered
+O00860,2026-11-16,C0112,Books,Notebook A5,1,149,delivered
+O01450,2026-04-23,C0026,Electronics,Headphones,1,2499,delivered
+O00194,06/02/2026,C0070,Electronics,Headphones,1,"2,499",delivered
+O01643,2026-05-22,C0102,Home,Cushion Cover,1,349,delivered
+O00922,2026-11-29,C0001,Home,Desk Lamp,4,1299,delivered
+O00871,2026-11-22,C0257,Books,Notebook A5,1,149,delivered
+O02266,2026-10-01,C0277,Home,Desk Lamp,1,1299,delivered
+O01628,2026-04-18,C0184,Books,Notebook A5,1,149,delivered
+O00677,2026-10-04,C0001,Electronics,Headphones,1,"2,499",delivered
+O00390,2026-02-03,C0177,Clothing,Cotton Kurta,1,999,delivered
+O02071,2026-12-24,C0011,Clothing,Running Shoes,2,"2,999",delivered
+O00397,15/12/2026,C0028,Books,Data Science Basics,4,699,delivered
+O00112,2026-11-02,C0001,Home,Desk Lamp,1,1299,delivered
+O01918,2026-01-01,C0246,Clothing,Running Shoes,1,2999,delivered
+O00212,2026-10-28,C0046,Home,Cushion Cover,2,349,delivered
+O01843,2026-09-25,C0153,Home,Steel Bottle,1,549,delivered
+O01664,2026-11-02,C0291,Electronics,Wireless Mouse,1,799,delivered
+O00789,2026-12-07,C0184,Electronics,USB-C Hub,2,1899,delivered
+O00240,2026-05-15,C0001,Clothing,Cap,1,299,delivered
+O00988,2026-10-15,C0011,Electronics,Headphones,1,2499,delivered
+O00434,2026-05-06,C0196,Home,Steel Bottle,1,549,delivered
+O02328,2026-03-21,C0002,Clothing,Cotton Kurta,2,999,delivered
+O01980,2026-09-14,C0228,Home,Steel Bottle,2,549,delivered
+O01361,2026-05-19,C0073,Home,Cushion Cover,1,349,delivered
+O00673,2026-12-24,C0001,Electronics,Wireless Mouse,2,799,delivered
+O00091,2026-11-28,C0251,Home,Desk Lamp,1,1299,delivered
+O01850,2026-09-14,C0095,Books,Python 101,1,499,delivered
+O02316,2026-08-18,C0003,Books,Notebook A5,4,149,delivered
+O01029,28/05/2026,C0249,Electronics,Wireless Mouse,1,799,returned
+O00650,2026-11-30,C0255,Books,Notebook A5,1,149,delivered
+O00005,2026-09-27,C0212,Clothing,Cotton Kurta,1,999,delivered
+O01444,2026-08-29,C0001,Clothing,Running Shoes,2,2999,delivered
+O01226,2026-06-28,C0002,Clothing,Cotton Kurta,1,999,delivered
+O01756,2026-11-16,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00812,2026-11-12,C0001,Electronics,Headphones,1,2499,delivered
+O02126,13/10/2026,C0001,Books,Data Science Basics,1,699,delivered
+O02185,17/01/2026,C0158,Home,Steel Bottle,1,549,cancelled
+O01123,13/04/2026,C0001,Electronics,Headphones,1,2499,delivered
+O02378,11/01/2026,C0044,Home,Steel Bottle,3,549,delivered
+O02152,2026-11-25,C0130,Clothing,Cotton Kurta,1,999,delivered
+O01634,2026-06-02,C0004,Books,Python 101,1,499,delivered
+O00253,2026-01-22,C0001,Books,Data Science Basics,2,699,cancelled
+O02235,2026-01-09,C0011,Home,Cushion Cover,1,349,delivered
+O01856,13/05/2026,C0015,Electronics,Wireless Mouse,1,799,delivered
+O00588,2026-05-17,C0127,Books,Python 101,1,499,cancelled
+O01922,2026-02-05,C0007,Electronics,Headphones,1,2499,delivered
+O02170,2026-10-28,C0083,Books,Python 101,1,499,cancelled
+O01053,2026-12-30,C0222,Books,Notebook A5,1,149,delivered
+O01640,2026-10-29,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01823,14/08/2026,C0003,Books,Python 101,2,499,delivered
+O00684,2026-08-13,C0002,Home,Steel Bottle,1,549,delivered
+O00725,2026-11-08,C0003,Home,Steel Bottle,1,549,delivered
+O01191,2026-10-02,C0001,Electronics,Headphones,1,2499,delivered
+O01217,04/05/2026,C0002,Electronics,USB-C Hub,1,1899,delivered
+O00436,2026-07-12,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00363,30/06/2026,C0001,Clothing,Running Shoes,2,2999,delivered
+O00137,2026-05-23,C0002,Clothing,Cotton Kurta,1,999,delivered
+O02043,2026-05-29,C0218,Clothing,Running Shoes,2,2999,delivered
+O00062,07/12/2026,C0088,Home,Desk Lamp,3,1299,delivered
+O01257,2026-09-20,C0001,Electronics,Headphones,1,2499,delivered
+O00775,2026-08-12,C0112,Clothing,Cap,1,299,delivered
+O01292,08/05/2026,C0120,Electronics,USB-C Hub,1,1899,delivered
+O00019,2026-01-02,C0002,Books,Notebook A5,1,149,delivered
+O00726,2026-06-23,C0127,Clothing,Cotton Kurta,1,999,delivered
+O00287,2026-02-12,C0064,Electronics,Headphones,1,2499,cancelled
+O01407,2026-11-16,C0002,Books,Python 101,1,499,delivered
+O01942,2026-11-20,C0002,Home,Steel Bottle,2,549,delivered
+O02154,2026-10-02,C0055,Books,Data Science Basics,1,699,delivered
+O01263,2026-03-16,C0213,Electronics,USB-C Hub,-1,1899,delivered
+O01985,2026-10-22,C0001,Electronics,Wireless Mouse,3,799,delivered
+O00566,13/04/2026,C0067,Clothing,Running Shoes,1,2999,returned
+O00986,2026-05-15,C0179,Home,Cushion Cover,1,349,delivered
+O01647,2026-04-24,C0194,Clothing,Cotton Kurta,2,999,cancelled
+O00232,2026-05-02,C0001,Home,Cushion Cover,1,349,delivered
+O00033,2026-07-02,C0018,Books,Python 101,2,499,delivered
+O02250,2026-09-20,C0170,Clothing,Cap,1,299,delivered
+O01597,2026-03-09,C0001,Electronics,Headphones,1,2499,delivered
+O01377,2026-01-08,C0251,Home,Steel Bottle,1,549,delivered
+O01300,2026-08-06,C0010,Home,Cushion Cover,3,349,delivered
+O02315,01/10/2026,C0164,Home,Cushion Cover,1,349,delivered
+O01888,2026-09-18,C0204,Clothing,Cap,1,299,delivered
+O00215,2026-11-04,C0217,Home,Cushion Cover,1,349,delivered
+O02282,2026-11-06,C0091,Clothing,Cap,2,299,delivered
+O01817,2026-04-11,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01874,2026-11-16,C0002,Books,Data Science Basics,1,699,delivered
+O01145,2026-10-22,C0002,Home,Desk Lamp,2,1299,delivered
+O02261,2026-06-27,C0001,Books,Notebook A5,1,149,delivered
+O02145,2026-11-29,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02207,2026-07-27,C0121,Home,Cushion Cover,1,349,delivered
+O02073,2026-10-27,C0218,Clothing,Cotton Kurta,1,999,delivered
+O01750,09/11/2026,C0001,Home,Steel Bottle,1,549,delivered
+O00107,2026-11-23,C0001,Clothing,Running Shoes,1,2999,delivered
+O00488,2026-01-04,C0001,Books,Notebook A5,1,149,delivered
+O01691,2026-06-03,C0054,Clothing,Cotton Kurta,1,999,delivered
+O01472,2026-02-27,C0125,Home,Steel Bottle,2,549,returned
+O02131,26/03/2026,C0252,Home,Desk Lamp,1,1299,delivered
+O01894,2026-10-26,C0006,Electronics,Headphones,2,2499,delivered
+O00564,2026-10-26,C0075,Books,Python 101,1,499,delivered
+O02042,2026-09-16,C0088,Clothing,Running Shoes,2,2999,delivered
+O01689,2026-07-25,C0068,Home,Desk Lamp,1,1299,returned
+O00516,2026-12-11,C0008,Home,Cushion Cover,1,349,delivered
+O00523,2026-12-24,C0115,Clothing,Cap,1,299,delivered
+O00263,2026-07-08,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01115,2026-06-28,C0158,Home,Cushion Cover,2,349,delivered
+O02350,2026-12-24,C0089,Books,Data Science Basics,1,699,delivered
+O01997,2026-12-20,C0129,Home,Desk Lamp,1,1299,delivered
+O00929,2026-10-25,C0116,Clothing,Cotton Kurta,1,999,delivered
+O02323,2026-11-05,C0001,Books,Data Science Basics,3,699,cancelled
+O01144,2026-11-15,C0005,Clothing,Running Shoes,1,"2,999",delivered
+O01831,2026-10-25,C0117,Home,Desk Lamp,1,1299,delivered
+O00974,2026-07-17,C0001,Books,Python 101,1,499,delivered
+O00938,2026-05-07,C0028,Clothing,Cotton Kurta,1,999,delivered
+O01782,2026-11-26,C0015,Books,Python 101,1,499,delivered
+O00772,16/06/2026,C0260,Clothing,Cotton Kurta,1,999,cancelled
+O01139,2026-08-06,C0001,Books,Python 101,1,499,cancelled
+O01943,2026-11-03,C0001,Home,Cushion Cover,1,349,delivered
+O00816,2026-02-25,C0001,Home,Cushion Cover,1,349,delivered
+O01364,2026-05-13,C0145,Books,Data Science Basics,1,699,delivered
+O00425,2026-03-09,C0001,Books,Data Science Basics,2,699,delivered
+O01305,31/05/2026,C0002,Electronics,Headphones,3,"2,499",cancelled
+O01919,2026-09-06,C0289,Clothing,Cotton Kurta,1,999,delivered
+O02013,21/02/2026,C0001,Home,Cushion Cover,3,349,returned
+O00412,2026-03-08,C0006,Clothing,Cotton Kurta,1,999,delivered
+O01457,2026-02-05,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01861,28/02/2026,C0005,Books,Data Science Basics,1,699,delivered
+O00226,2026-03-21,C0224,Books,Notebook A5,1,149,delivered
+O00743,2026-10-12,C0085,Electronics,Headphones,1,2499,delivered
+O02260,18/01/2026,C0259,Electronics,Wireless Mouse,1,799,delivered
+O02240,2026-11-11,C0020,Books,Notebook A5,1,149,delivered
+O00920,2026-05-16,C0001,Electronics,USB-C Hub,1,"1,899",delivered
+O01237,2026-06-28,C0115,Clothing,Cap,1,299,delivered
+O01581,2026-10-16,C0267,Clothing,Cap,1,299,delivered
+O01995,2026-02-18,C0070,Books,Data Science Basics,3,699,delivered
+O01327,2026-01-02,C0095,Electronics,USB-C Hub,2,"1,899",delivered
+O01688,2026-09-05,C0010,Electronics,Wireless Mouse,1,799,delivered
+O00957,2026-12-10,C0160,Books,Python 101,1,499,delivered
+O02168,2026-03-05,C0255,Books,Python 101,1,499,delivered
+O00132,2026-07-01,C0001,Books,Data Science Basics,1,699,delivered
+O01746,2026-05-19,C0001,Clothing,Running Shoes,4,2999,delivered
+O00797,2026-06-02,C0059,Home,Cushion Cover,2,349,delivered
+O00901,2026-11-28,C0001,Clothing,Running Shoes,2,2999,delivered
+O02356,2026-03-17,C0001,Home,Steel Bottle,1,549,delivered
+O00184,2026-05-20,C0274,Clothing,Cotton Kurta,1,999,delivered
+O01738,2026-04-28,C0135,Home,Steel Bottle,1,549,cancelled
+O00222,2026-10-17,C0056,Clothing,Running Shoes,1,2999,delivered
+O00435,06/01/2026,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00565,2026-04-22,C0120,Home,Steel Bottle,1,549,delivered
+O01813,24/11/2026,C0001,Books,Data Science Basics,1,699,delivered
+O00915,07/05/2026,C0063,Clothing,Cotton Kurta,1,999,delivered
+O00427,2026-05-06,C0056,Electronics,Wireless Mouse,4,799,delivered
+O01363,2026-06-15,C0001,Clothing,Cap,1,299,delivered
+O00873,2026-05-29,C0133,Clothing,Cap,1,299,delivered
+O01589,2026-05-15,C0043,Home,Cushion Cover,1,349,delivered
+O00517,2026-07-22,C0002,Electronics,USB-C Hub,1,1899,delivered
+O02124,2026-11-08,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01560,19/11/2026,C0261,Books,Python 101,2,499,delivered
+O00179,2026-06-22,C0006,Home,Steel Bottle,1,549,delivered
+O02188,2026-12-04,C0033,Electronics,Headphones,1,2499,delivered
+O01182,2026-03-10,C0141,Home,Steel Bottle,1,549,returned
+O01672,2026-03-27,C0236,Clothing,Cotton Kurta,1,999,delivered
+O00844,2026-11-04,C0298,Clothing,Cotton Kurta,2,999,delivered
+O00771,2026-11-22,C0223,Home,Desk Lamp,1,1299,delivered
+O00823,2026-07-08,C0001,Home,Steel Bottle,1,549,delivered
+O01507,2026-04-22,C0002,Home,Desk Lamp,1,1299,delivered
+O01972,2026-06-02,C0287,Books,Data Science Basics,1,699,delivered
+O01851,2026-11-16,C0145,Clothing,Running Shoes,2,2999,delivered
+O00765,2026-02-26,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01606,19/09/2026,C0002,Books,Notebook A5,1,149,delivered
+O01316,2026-07-27,C0001,Home,Steel Bottle,1,549,delivered
+O01076,2026-08-24,C0127,Home,Steel Bottle,2,549,delivered
+O00035,2026-01-15,C0104,Home,Cushion Cover,1,349,delivered
+O00068,2026-06-30,C0086,Clothing,Running Shoes,1,2999,returned
+O00592,2026-10-15,C0208,Home,Desk Lamp,2,1299,delivered
+O02320,2026-06-08,C0001,Clothing,Cotton Kurta,3,999,delivered
+O00386,29/10/2026,C0041,Electronics,USB-C Hub,1,"1,899",delivered
+O00786,2026-11-14,C0263,Books,Notebook A5,2,149,delivered
+O01696,2026-10-27,C0003,Home,Cushion Cover,1,349,delivered
+O00426,2026-01-07,C0002,Electronics,USB-C Hub,4,1899,cancelled
+O02014,2026-11-08,C0053,Clothing,Cotton Kurta,3,999,delivered
+O02012,2026-09-29,C0001,Home,Desk Lamp,1,1299,delivered
+O00153,2026-05-09,C0001,Books,Python 101,1,499,delivered
+O00354,2026-10-27,C0004,Home,Desk Lamp,2,1299,delivered
+O01420,2026-02-26,C0001,Books,Python 101,1,499,delivered
+O01474,2026-04-02,C0003,Clothing,Cotton Kurta,1,999,delivered
+O01742,20/05/2026,C0277,Books,Notebook A5,1,149,delivered
+O01186,2026-10-22,C0001,Home,Desk Lamp,2,1299,returned
+O01024,2026-10-15,C0001,Books,Data Science Basics,1,699,delivered
+O01216,2026-07-19,C0002,Books,Python 101,1,499,delivered
+O01412,2026-07-27,C0017,Home,Steel Bottle,1,549,delivered
+O00714,2026-06-12,C0042,Books,Data Science Basics,1,699,delivered
+O00280,2026-11-06,C0164,Home,Cushion Cover,1,349,delivered
+O00175,2026-03-02,C0059,Home,Steel Bottle,1,549,delivered
+O00824,2026-07-01,C0001,Home,Steel Bottle,2,549,delivered
+O01195,2026-07-16,C0001,Books,Data Science Basics,1,699,delivered
+O01509,2026-11-08,C0283,Books,Notebook A5,1,149,delivered
+O00719,2026-07-23,C0001,Books,Notebook A5,1,149,delivered
+O01349,2026-03-06,C0229,Clothing,Running Shoes,1,2999,delivered
+O01866,2026-02-27,C0124,Home,Desk Lamp,2,"1,299",delivered
+O01805,2026-05-06,C0049,Electronics,Wireless Mouse,1,799,delivered
+O02296,2026-04-26,C0003,Clothing,Cap,1,299,delivered
+O02016,2026-12-04,C0002,Home,Cushion Cover,1,349,delivered
+O01617,2026-04-08,C0039,Books,Data Science Basics,3,699,delivered
+O01261,2026-02-01,C0229,Clothing,Cotton Kurta,1,999,delivered
+O00311,27/04/2026,C0009,Books,Data Science Basics,1,699,delivered
+O00937,2026-04-25,C0002,Home,Steel Bottle,1,549,delivered
+O01295,2026-05-08,C0252,Home,Desk Lamp,1,1299,delivered
+O01281,2026-12-22,C0002,Clothing,Running Shoes,1,2999,delivered
+O00898,2026-01-18,C0034,Books,Python 101,3,499,delivered
+O01162,2026-09-05,C0001,Home,Cushion Cover,2,349,delivered
+O01986,31/12/2026,C0041,Books,Data Science Basics,3,699,delivered
+O02110,2026-04-08,C0001,Electronics,USB-C Hub,1,1899,delivered
+O02257,2026-12-25,C0194,Home,Steel Bottle,1,549,delivered
+O00125,2026-11-08,C0090,Clothing,Running Shoes,1,2999,delivered
+O00625,2026-08-18,C0263,Electronics,Headphones,3,2499,delivered
+O01228,2026-05-20,C0114,Books,Data Science Basics,1,699,delivered
+O02017,2026-11-09,C0001,Home,Cushion Cover,1,349,delivered
+O01725,2026-01-31,C0069,Clothing,Running Shoes,2,2999,delivered
+O01043,2026-08-31,C0025,Clothing,Running Shoes,1,2999,delivered
+O00057,2026-01-04,C0205,Home,Steel Bottle,1,549,delivered
+O02353,2026-01-30,C0001,Books,Python 101,1,499,delivered
+O01369,2026-11-28,C0077,Books,Python 101,1,499,delivered
+O01131,2026-11-25,C0142,Clothing,Running Shoes,3,2999,delivered
+O01524,2026-04-22,C0134,Clothing,Cotton Kurta,1,999,delivered
+O00250,2026-06-16,C0060,Home,Cushion Cover,1,349,delivered
+O02211,2026-12-20,C0001,Books,Python 101,1,499,delivered
+O00752,2026-01-20,C0038,Books,Data Science Basics,1,699,delivered
+O01572,2026-12-03,C0260,Books,Data Science Basics,1,699,delivered
+O00495,04/05/2026,C0121,Electronics,Headphones,1,"2,499",delivered
+O00293,2026-04-04,C0001,Clothing,Cap,1,299,delivered
+O00423,2026-06-25,C0150,Clothing,Cotton Kurta,1,999,delivered
+O00315,2026-11-14,C0001,Clothing,Running Shoes,1,2999,delivered
+O01016,2026-11-30,C0287,Electronics,Wireless Mouse,3,799,delivered
+O01957,2026-01-28,C0196,Electronics,USB-C Hub,1,1899,delivered
+O00512,14/06/2026,C0221,Clothing,Cap,2,299,delivered
+O01348,2026-08-10,C0198,Books,Data Science Basics,1,699,delivered
+O01588,2026-07-22,C0001,Books,Python 101,1,499,cancelled
+O01021,2026-11-21,C0288,Clothing,Cap,1,299,delivered
+O02244,2026-06-22,C0274,Clothing,Cap,2,299,delivered
+O01627,2026-06-29,C0120,Electronics,USB-C Hub,2,1899,delivered
+O00894,2026-06-03,C0003,Clothing,Cotton Kurta,1,999,delivered
+O01243,2026-01-28,C0073,Clothing,Running Shoes,2,2999,delivered
+O01392,2026-09-06,C0001,Electronics,USB-C Hub,1,1899,returned
+O00991,2026-09-24,C0001,Books,Python 101,2,499,delivered
+O01873,2026-11-07,C0260,Books,Notebook A5,1,149,delivered
+O00766,2026-05-04,C0003,Books,Notebook A5,1,149,cancelled
+O01994,2026-11-11,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00850,2026-04-29,C0001,Clothing,Cap,1,299,delivered
+O01366,2026-06-18,C0003,Electronics,USB-C Hub,1,1899,delivered
+O02285,2026-03-02,C0240,Home,Steel Bottle,1,549,delivered
+O00781,2026-11-29,C0001,Electronics,USB-C Hub,4,1899,delivered
+O00316,2026-10-05,C0117,Home,Cushion Cover,1,349,delivered
+O01748,2026-03-21,C0052,Clothing,Cap,1,299,delivered
+O00098,2026-10-29,C0190,Books,Data Science Basics,4,699,returned
+O01842,2026-01-25,C0003,Clothing,Cap,2,299,delivered
+O02255,15/07/2026,C0293,Clothing,Cap,1,299,delivered
+O02049,11/07/2026,C0077,Electronics,Wireless Mouse,1,799,delivered
+O00508,2026-02-16,C0003,Home,Cushion Cover,1,349,delivered
+O00246,2026-06-19,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01868,2026-10-17,C0280,Clothing,Cap,1,299,delivered
+O01824,2026-05-24,C0229,Books,Python 101,1,499,delivered
+O02372,2026-06-01,C0133,Electronics,USB-C Hub,1,1899,delivered
+O01922,2026-02-05,C0007,Electronics,Headphones,1,2499,delivered
+O00897,2026-02-03,C0001,Clothing,Cap,1,299,delivered
+O01262,2026-01-11,C0077,Home,Steel Bottle,1,549,delivered
+O00762,2026-01-06,C0125,Clothing,Cap,1,299,delivered
+O01078,27/03/2026,C0001,Electronics,Headphones,1,2499,delivered
+O01642,2026-05-22,C0275,Books,Python 101,1,499,delivered
+O01080,19/06/2026,C0290,Home,Steel Bottle,1,549,cancelled
+O01891,2026-01-29,C0129,Clothing,Cap,4,299,delivered
+O01657,2026-02-08,C0279,Books,Data Science Basics,1,699,delivered
+O00521,2026-08-02,C0270,Electronics,Wireless Mouse,1,799,delivered
+O00078,2026-05-01,C0002,Books,Data Science Basics,1,699,delivered
+O01087,31/01/2026,C0187,Electronics,Wireless Mouse,1,799,delivered
+O01006,2026-11-13,C0001,Clothing,Cotton Kurta,2,999,delivered
+O00654,2026-03-05,C0004,Home,Steel Bottle,2,549,delivered
+O01539,2026-07-24,C0103,Home,Desk Lamp,1,1299,delivered
+O00990,2026-07-18,C0146,Home,Steel Bottle,1,549,delivered
+O01857,2026-11-04,C0043,Clothing,Cap,1,299,delivered
+O01973,2026-04-01,C0188,Books,Python 101,1,499,delivered
+O02064,2026-11-15,C0001,Clothing,Cap,1,299,delivered
+O00281,2026-01-01,C0252,Books,Data Science Basics,1,699,delivered
+O01152,03/07/2026,C0086,Clothing,Running Shoes,2,2999,delivered
+O01990,2026-01-15,C0001,Home,Cushion Cover,1,349,delivered
+O00105,2026-06-23,C0167,Clothing,Cap,2,299,delivered
+O00237,31/01/2026,C0235,Clothing,Running Shoes,1,2999,delivered
+O01780,2026-10-15,C0016,Clothing,Cap,1,299,delivered
+O00851,2026-08-04,C0003,Electronics,Wireless Mouse,1,799,cancelled
+O01048,2026-08-05,C0202,Clothing,Cotton Kurta,2,999,delivered
+O00146,2026-10-03,C0242,Clothing,Running Shoes,,2999,delivered
+O01832,2026-08-05,C0086,Books,Python 101,1,499,cancelled
+O00441,2026-09-02,C0063,Electronics,USB-C Hub,1,1899,returned
+O00710,2026-11-05,C0254,Home,Steel Bottle,1,549,delivered
+O01084,2026-02-04,C0072,Books,Python 101,1,499,delivered
+O02265,2026-02-03,C0264,Home,Cushion Cover,1,349,delivered
+O01684,2026-07-26,C0221,Clothing,Cap,1,299,delivered
+O00042,2026-02-14,C0287,Clothing,Running Shoes,1,2999,delivered
+O00808,2026-07-29,C0063,Electronics,Headphones,1,"2,499",delivered
+O01315,2026-02-13,C0002,Electronics,Headphones,1,2499,delivered
+O02091,2026-10-25,C0002,Electronics,Headphones,1,2499,delivered
+O00649,2026-01-04,C0003,Clothing,Cap,2,299,delivered
+O02114,2026-01-05,C0171,Books,Python 101,1,499,cancelled
+O00728,2026-12-02,C0060,Books,Python 101,3,499,delivered
+O01903,2026-11-16,C0001,Clothing,Cotton Kurta,1,999,returned
+O00086,2026-10-11,C0084,Home,Steel Bottle,1,549,delivered
+O00906,2026-08-03,C0004,Books,Notebook A5,3,149,delivered
+O02360,2026-03-13,C0185,Clothing,Running Shoes,1,"2,999",delivered
+O00188,2026-12-19,C0001,Books,Notebook A5,1,149,delivered
+O02021,08/04/2026,C0267,Home,Desk Lamp,1,1299,delivered
+O00889,2026-07-06,C0001,Home,Cushion Cover,1,349,delivered
+O01321,2026-06-15,C0013,Electronics,Wireless Mouse,1,799,delivered
+O00774,2026-05-19,C0122,Electronics,Wireless Mouse,1,799,delivered
+O00155,2026-03-11,C0093,Electronics,USB-C Hub,1,1899,delivered
+O01138,2026-12-29,C0191,Books,Data Science Basics,2,699,cancelled
+O00283,2026-11-09,C0001,Home,Desk Lamp,1,1299,cancelled
+O00640,2026-09-21,C0031,Books,Data Science Basics,1,699,delivered
+O02023,2026-03-27,C0001,Electronics,Headphones,1,2499,delivered
+O00080,2026-07-17,C0274,Home,Steel Bottle,1,549,delivered
+O01900,2026-06-24,C0132,Home,Cushion Cover,1,349,delivered
+O01765,29/08/2026,C0113,Books,Notebook A5,1,149,delivered
+O01185,24/11/2026,C0208,Electronics,USB-C Hub,3,1899,delivered
+O01389,2026-10-29,C0259,Home,Cushion Cover,1,349,returned
+O01440,2026-06-07,C0016,Electronics,Wireless Mouse,2,799,delivered
+O01164,2026-03-14,C0001,Books,Python 101,4,499,delivered
+O02305,2026-01-27,C0086,Clothing,Running Shoes,2,2999,delivered
+O00637,2026-05-11,C0004,Books,Notebook A5,1,149,delivered
+O01926,2026-09-08,C0266,Electronics,Headphones,1,"2,499",delivered
+O00225,2026-08-04,C0001,Electronics,USB-C Hub,1,1899,delivered
+O02361,2026-06-18,C0131,Clothing,Cap,1,299,delivered
+O02385,2026-02-13,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01730,2026-10-04,C0002,Home,Steel Bottle,1,549,delivered
+O02281,2026-05-25,C0263,Books,Python 101,1,499,cancelled
+O00233,2026-08-14,C0266,Clothing,Running Shoes,2,2999,returned
+O02383,2026-02-16,C0002,Clothing,Cap,1,299,delivered
+O02112,14/11/2026,C0285,Electronics,USB-C Hub,1,"1,899",delivered
+O00802,2026-04-28,C0299,Books,Data Science Basics,1,699,delivered
+O00111,2026-11-18,C0001,Books,Python 101,1,499,delivered
+O02397,2026-07-16,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00996,2026-11-03,C0176,Clothing,Cap,2,299,delivered
+O00260,30/11/2026,C0214,Home,Steel Bottle,1,549,delivered
+O00848,2026-06-13,C0026,Electronics,USB-C Hub,1,1899,cancelled
+O01488,2026-04-13,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01285,2026-12-01,C0053,Clothing,Cap,1,299,delivered
+O00056,2026-02-16,C0001,Clothing,Cotton Kurta,3,999,delivered
+O02354,2026-10-25,C0235,Electronics,Headphones,1,2499,delivered
+O01846,2026-11-03,C0207,Electronics,Headphones,1,2499,delivered
+O00900,2026-07-12,C0145,Home,Desk Lamp,1,1299,delivered
+O02097,2026-01-24,C0020,Home,Cushion Cover,3,349,delivered
+O00730,2026-11-01,C0001,Electronics,USB-C Hub,3,"1,899",delivered
+O01812,2026-11-13,C0136,Electronics,Wireless Mouse,1,799,delivered
+O01635,2026-10-09,C0001,Books,Data Science Basics,1,699,delivered
+O00329,24/05/2026,C0033,Books,Python 101,2,499,returned
+O02288,2026-10-20,C0202,Home,Cushion Cover,1,349,delivered
+O02379,2026-11-20,C0009,Books,Notebook A5,4,-1,delivered
+O00678,2026-11-23,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01801,2026-02-12,C0203,Books,Notebook A5,1,149,cancelled
+O00011,2026-06-28,C0030,Books,Notebook A5,1,149,delivered
+O01619,2026-10-11,C0002,Clothing,Running Shoes,1,2999,delivered
+O01590,2026-01-22,C0279,Books,Data Science Basics,1,699,delivered
+O00185,2026-08-27,C0297,Clothing,Cotton Kurta,1,999,delivered
+O02128,2026-10-01,C0001,Clothing,Cotton Kurta,2,999,delivered
+O01342,2026-09-15,C0163,Books,Python 101,1,499,delivered
+O00542,2026-09-28,C0113,Clothing,Running Shoes,1,2999,cancelled
+O01884,2026-11-26,C0106,Clothing,Running Shoes,1,"2,999",delivered
+O00842,2026-05-09,C0001,Home,Steel Bottle,2,549,delivered
+O01077,2026-11-21,C0267,Electronics,Wireless Mouse,1,799,delivered
+O02104,2026-12-14,C0103,Clothing,Cotton Kurta,2,999,delivered
+O01461,2026-03-04,C0121,Electronics,Wireless Mouse,1,799,cancelled
+O01284,2026-11-20,C0001,Clothing,Cap,1,299,delivered
+O00704,2026-10-07,C0006,Books,Data Science Basics,2,699,cancelled
+O02391,2026-07-16,C0199,Home,Desk Lamp,1,1299,delivered
+O00439,2026-11-09,C0158,Books,Notebook A5,1,149,delivered
+O01175,2026-07-15,C0201,Home,Steel Bottle,1,549,delivered
+O01904,2026-10-07,C0001,Clothing,Cap,1,299,delivered
+O02065,2026-11-23,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01491,2026-03-03,C0001,Clothing,Cap,1,299,delivered
+O01107,2026-04-30,C0173,Clothing,Cotton Kurta,1,999,delivered
+O00638,2026-07-21,C0259,Electronics,USB-C Hub,1,1899,delivered
+O01682,2026-11-10,C0069,Electronics,USB-C Hub,1,1899,delivered
+O00476,2026-11-14,C0156,Home,Steel Bottle,2,549,delivered
+O00877,14/10/2026,C0002,Clothing,Cotton Kurta,2,999,delivered
+O01017,2026-11-13,C0110,Books,Data Science Basics,3,699,delivered
+O00815,2026-05-30,C0176,Electronics,Headphones,1,2499,delivered
+O01311,2026-11-01,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01022,2026-12-18,C0028,Electronics,Wireless Mouse,2,799,delivered
+O00905,30/10/2026,C0196,Books,Notebook A5,1,149,delivered
+O00166,2026-11-29,C0004,Books,Notebook A5,1,149,delivered
+O02249,2026-06-09,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00855,2026-10-16,C0070,Clothing,Cap,1,299,delivered
+O01837,2026-06-04,C0001,Electronics,Headphones,1,2499,delivered
+O00025,2026-06-04,C0082,Books,Data Science Basics,1,699,delivered
+O01718,2026-12-17,C0076,Clothing,Cap,1,299,cancelled
+O02123,2026-05-05,C0061,Clothing,Running Shoes,1,2999,delivered
+O00594,2026-09-01,C0004,Electronics,Wireless Mouse,1,799,delivered
+O00268,2026-11-20,C0002,Electronics,Wireless Mouse,1,799,delivered
+O00921,2026-09-27,C0289,Clothing,Cap,1,299,delivered
+O01585,24/07/2026,C0102,Electronics,USB-C Hub,1,1899,delivered
+O01313,2026-10-18,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00788,2026-01-15,C0001,Clothing,Cotton Kurta,2,999,delivered
+O02113,2026-05-17,C0180,Electronics,Wireless Mouse,2,799,delivered
+O02089,2026-07-04,C0001,Home,Steel Bottle,1,549,cancelled
+O00420,2026-01-19,C0279,Books,Data Science Basics,1,699,delivered
+O01265,2026-09-20,C0264,Home,Desk Lamp,1,1299,delivered
+O00835,2026-12-30,C0003,Clothing,Running Shoes,1,2999,delivered
+O00814,2026-11-05,C0208,Clothing,Running Shoes,3,2999,delivered
+O01027,2026-10-14,C0015,Electronics,Wireless Mouse,1,799,delivered
+O01886,03/12/2026,C0262,Electronics,Wireless Mouse,1,799,delivered
+O00616,2026-03-11,C0001,Books,Notebook A5,1,149,delivered
+O02041,2026-09-28,C0252,Books,Python 101,2,499,delivered
+O01111,2026-09-03,C0195,Clothing,Cap,2,299,delivered
+O02080,2026-12-30,C0001,Books,Notebook A5,1,149,delivered
+O00230,2026-01-09,C0229,Books,Python 101,1,499,delivered
+O00469,03/08/2026,C0002,Books,Python 101,2,499,delivered
+O00347,2026-01-08,C0065,Electronics,USB-C Hub,1,1899,delivered
+O00375,2026-11-18,C0205,Books,Python 101,1,499,delivered
+O02345,2026-11-26,C0081,Home,Steel Bottle,1,549,delivered
+O01036,2026-04-12,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00134,21/05/2026,C0272,Books,Notebook A5,1,149,delivered
+O02393,2026-11-17,C0213,Clothing,Running Shoes,1,2999,cancelled
+O00285,2026-02-26,C0001,Clothing,Cap,2,299,delivered
+O00177,2026-11-22,C0148,Home,Cushion Cover,2,349,delivered
+O00221,2026-10-05,C0093,Home,Steel Bottle,1,549,delivered
+O01693,2026-08-09,C0014,Electronics,Wireless Mouse,1,799,delivered
+O00927,2026-03-24,C0159,Books,Data Science Basics,2,699,delivered
+O02002,2026-05-20,C0112,Home,Steel Bottle,1,549,delivered
+O01211,2026-03-11,C0001,Books,Python 101,1,499,delivered
+O02179,22/06/2026,C0007,Electronics,Wireless Mouse,1,799,delivered
+O01183,2026-10-14,C0104,Home,Steel Bottle,2,549,delivered
+O02191,2026-09-10,C0246,Electronics,Headphones,3,2499,delivered
+O00562,2026-01-11,C0225,Clothing,Cap,1,299,returned
+O01291,2026-08-18,C0001,Books,Python 101,1,499,delivered
+O00733,2026-08-18,C0108,Clothing,Running Shoes,1,2999,delivered
+O00197,2026-11-23,C0001,Books,Data Science Basics,1,699,delivered
+O01066,2026-05-04,C0267,Electronics,Wireless Mouse,2,799,cancelled
+O01003,2026-08-18,C0289,Books,Python 101,2,499,delivered
+O01774,2026-10-20,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00591,2026-07-24,C0180,Books,Data Science Basics,1,699,delivered
+O01063,2026-10-14,C0148,Home,Cushion Cover,1,349,delivered
+O01638,09/02/2026,C0031,Books,Data Science Basics,2,699,delivered
+O02174,2026-12-13,C0275,Electronics,USB-C Hub,2,1899,cancelled
+O01414,2026-05-22,C0001,Books,Notebook A5,1,149,returned
+O00093,2026-10-15,C0001,Home,Desk Lamp,1,1299,delivered
+O01360,08/09/2026,C0257,Books,Python 101,1,499,delivered
+O00515,2026-08-10,C0058,Clothing,Running Shoes,1,2999,delivered
+O00294,2026-01-20,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02180,2026-07-04,C0084,Books,Python 101,1,499,delivered
+O02290,2026-09-12,C0002,Clothing,Running Shoes,2,2999,delivered
+O01422,2026-09-17,C0051,Books,Python 101,1,499,delivered
+O00272,2026-12-25,C0001,Home,Desk Lamp,1,1299,returned
+O01580,2026-12-31,C0051,Electronics,Headphones,1,2499,cancelled
+O01112,2026-11-13,C0001,Books,Python 101,1,499,delivered
+O01301,16/02/2026,C0002,Books,Python 101,1,499,delivered
+O01374,2026-08-20,C0005,Books,Python 101,1,499,returned
+O00018,2026-04-06,C0224,Clothing,Cap,2,299,delivered
+O01978,23/05/2026,C0208,Electronics,Headphones,1,2499,delivered
+O00537,2026-12-22,C0281,Home,Cushion Cover,1,349,delivered
+O02362,2026-10-31,C0184,Clothing,Running Shoes,1,2999,delivered
+O01231,2026-12-31,C0001,Home,Cushion Cover,1,349,delivered
+O00154,14/12/2026,C0097,Electronics,Headphones,1,"2,499",delivered
+O01954,2026-03-10,C0001,Home,Desk Lamp,1,1299,delivered
+O01000,2026-03-11,C0241,Books,Data Science Basics,1,699,delivered
+O01442,2026-11-23,C0001,Electronics,Headphones,1,2499,delivered
+O01818,2026-08-13,C0087,Clothing,Cotton Kurta,1,999,delivered
+O00186,2026-12-25,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00620,20/03/2026,C0129,Electronics,USB-C Hub,1,"1,899",cancelled
+O01828,2026-08-30,C0003,Clothing,Cap,1,299,delivered
+O01075,2026-06-08,C0233,Books,Python 101,1,499,delivered
+O02005,2026-03-12,C0001,Books,Data Science Basics,1,699,delivered
+O00198,2026-11-21,C0001,Home,Desk Lamp,1,1299,delivered
+O00672,2026-03-26,C0003,Books,Data Science Basics,1,699,delivered
+O02030,2026-08-27,C0008,Books,Data Science Basics,1,699,delivered
+O01908,2026-04-24,C0001,Electronics,Wireless Mouse,2,799,delivered
+O02099,2026-11-30,C0002,Books,Notebook A5,1,149,delivered
+O00001,2026-06-29,C0011,Books,Data Science Basics,1,699,delivered
+O02153,2026-10-11,C0255,Clothing,Cap,1,299,delivered
+O00064,2026-01-18,C0231,Books,Python 101,1,499,delivered
+O01587,2026-09-10,C0164,Books,Python 101,2,499,delivered
+O01244,2026-04-29,C0179,Electronics,Wireless Mouse,2,799,delivered
+O01744,2026-11-10,C0001,Electronics,USB-C Hub,1,1899,delivered
+O02047,2026-10-31,C0171,Books,Python 101,1,499,delivered
+O00595,2026-10-24,C0030,Books,Data Science Basics,1,699,delivered
+O00464,2026-10-11,C0133,Books,Data Science Basics,1,699,delivered
+O00122,2026-11-09,C0002,Home,Cushion Cover,1,349,delivered
+O00284,2026-12-19,C0001,Books,Notebook A5,1,149,delivered
+O01654,2026-11-18,C0001,Electronics,Headphones,1,2499,delivered
+O02269,2026-05-17,C0090,Electronics,Headphones,1,2499,delivered
+O01515,2026-11-17,C0085,Books,Data Science Basics,3,0,delivered
+O00483,2026-01-13,C0001,Books,Python 101,3,499,delivered
+O00695,2026-10-03,C0001,Books,Notebook A5,1,149,delivered
+O01820,2026-02-20,C0030,Electronics,Wireless Mouse,1,799,delivered
+O02289,2026-01-22,C0031,Electronics,Headphones,1,2499,delivered
+O00061,2026-10-24,C0001,Books,Data Science Basics,3,699,delivered
+O01378,2026-04-07,C0001,Home,Cushion Cover,1,349,delivered
+O01721,27/11/2026,C0236,Electronics,USB-C Hub,1,1899,delivered
+O02231,2026-05-22,C0111,Electronics,Wireless Mouse,1,799,delivered
+O01405,2026-07-17,C0001,Home,Desk Lamp,1,1299,delivered
+O01845,2026-05-17,C0013,Clothing,Running Shoes,3,2999,delivered
+O01332,2026-07-14,C0300,Clothing,Running Shoes,1,2999,delivered
+O01819,2026-10-06,C0013,Books,Python 101,1,499,delivered
+O00364,2026-01-18,C0071,Books,Notebook A5,3,149,delivered
+O02329,2026-08-08,C0205,Home,Desk Lamp,1,1299,delivered
+O01949,2026-02-08,C0029,Home,Desk Lamp,1,"1,299",delivered
+O00265,2026-06-09,C0200,Home,Steel Bottle,1,549,cancelled
+O00071,2026-12-12,C0001,Electronics,USB-C Hub,4,1899,delivered
+O01548,2026-06-12,C0001,Clothing,Running Shoes,2,2999,delivered
+O01172,2026-03-31,C0227,Books,Notebook A5,2,149,delivered
+O01464,2026-11-11,C0010,Clothing,Cotton Kurta,2,999,delivered
+O00936,2026-07-30,C0070,Clothing,Cap,1,299,delivered
+O02308,2026-05-03,C0174,Home,Steel Bottle,4,549,delivered
+O01749,2026-08-31,C0002,Electronics,Headphones,3,2499,delivered
+O01528,2026-04-30,C0051,Books,Python 101,2,499,delivered
+O00943,2026-03-30,C0194,Books,Data Science Basics,3,699,delivered
+O00552,2026-11-15,C0008,Clothing,Running Shoes,2,2999,cancelled
+O00674,26/11/2026,C0001,Books,Python 101,1,499,delivered
+O02135,2026-07-01,C0001,Home,Cushion Cover,1,349,delivered
+O02024,2026-11-08,C0001,Electronics,USB-C Hub,1,1899,returned
+O01934,2026-10-04,C0095,Home,Cushion Cover,1,349,delivered
+O01885,2026-02-21,C0192,Clothing,Running Shoes,2,2999,delivered
+O01859,2026-02-11,C0002,Electronics,USB-C Hub,2,1899,delivered
+O02216,2026-08-31,C0153,Clothing,Cap,2,299,delivered
+O02228,2026-06-04,C0006,Books,Data Science Basics,1,699,delivered
+O01164,2026-03-14,C0001,Books,Python 101,4,499,delivered
+O02038,2026-11-25,C0001,Books,Python 101,1,499,delivered
+O02243,2026-08-27,C0189,Clothing,Cap,2,299,delivered
+O00361,2026-02-20,C0105,Clothing,Cotton Kurta,1,999,delivered
+O00867,2026-12-01,C0002,Home,Steel Bottle,2,549,delivered
+O02394,2026-10-05,C0010,Books,Python 101,2,499,delivered
+O00794,2026-07-13,C0215,Books,Notebook A5,1,149,delivered
+O00165,2026-03-07,C0183,Home,Desk Lamp,1,1299,delivered
+O00651,2026-08-27,C0124,Clothing,Cap,1,299,delivered
+O01196,2026-07-14,C0196,Home,Desk Lamp,2,1299,delivered
+O02202,2026-07-08,C0068,Home,Cushion Cover,1,349,cancelled
+O00641,2026-12-26,C0118,Clothing,Running Shoes,1,2999,delivered
+O00485,2026-12-31,C0257,Home,Desk Lamp,1,1299,cancelled
+O00444,2026-11-15,C0001,Home,Desk Lamp,1,1299,delivered
+O01448,2026-06-02,C0237,Clothing,Cap,3,299,delivered
+O02034,2026-10-28,C0038,Electronics,Headphones,1,2499,delivered
+O01768,09/03/2026,C0220,Books,Python 101,2,499,delivered
+O00935,2026-11-17,C0031,Books,Python 101,3,499,delivered
+O00724,2026-11-05,C0297,Clothing,Cotton Kurta,1,999,delivered
+O00606,2026-11-24,C0002,Home,Cushion Cover,1,349,delivered
+O01807,2026-10-16,C0004,Home,Steel Bottle,3,549,delivered
+O02208,2026-03-05,C0176,Electronics,USB-C Hub,1,1899,delivered
+O00094,04/01/2026,C0001,Home,Cushion Cover,1,349,returned
+O01794,2026-07-18,C0123,Clothing,Cap,1,299,delivered
+O00538,2026-10-29,C0001,Clothing,Running Shoes,2,2999,delivered
+O01867,2026-12-09,C0300,Clothing,Running Shoes,1,2999,delivered
+O01525,2026-01-15,C0097,Electronics,USB-C Hub,1,"1,899",delivered
+O01798,2026-05-23,C0001,Home,Cushion Cover,2,349,delivered
+O00664,2026-03-16,C0035,Clothing,Running Shoes,3,2999,delivered
+O01434,2026-12-24,C0194,Home,Steel Bottle,1,549,delivered
+O00520,2026-10-06,C0208,Home,Steel Bottle,1,549,delivered
+O01692,2026-10-08,C0264,Clothing,Cap,1,299,delivered
+O01060,2026-11-30,C0219,Home,Steel Bottle,1,549,delivered
+O01669,2026-03-23,C0004,Home,Cushion Cover,1,349,delivered
+O01093,2026-07-12,C0038,Books,Python 101,1,499,delivered
+O02367,2026-06-09,C0003,Electronics,USB-C Hub,1,1899,delivered
+O00148,2026-01-14,C0001,Books,Python 101,1,499,delivered
+O01333,2026-10-17,C0272,Home,Cushion Cover,2,349,delivered
+O00484,2026-02-28,C0085,Home,Cushion Cover,1,349,cancelled
+O01426,2026-01-25,C0001,Electronics,Headphones,1,2499,returned
+O01591,2026-04-30,C0015,Home,Desk Lamp,1,1299,returned
+O00587,2026-12-20,C0122,Books,Python 101,2,499,delivered
+O02241,2026-09-12,C0121,Clothing,Cap,1,299,delivered
+O00827,2026-10-06,C0241,Electronics,Headphones,1,2499,delivered
+O02300,17/10/2026,C0001,Home,Desk Lamp,4,1299,delivered
+O01532,2026-01-16,C0270,Home,Steel Bottle,1,549,cancelled
+O01161,2026-10-07,C0007,Home,Steel Bottle,2,549,delivered
+O01962,2026-11-01,C0002,Home,Cushion Cover,1,349,delivered
+O00101,2026-11-06,C0001,Books,Data Science Basics,2,699,delivered
+O01519,2026-10-26,C0150,Books,Data Science Basics,1,699,delivered
+O00818,2026-09-26,C0049,Electronics,Wireless Mouse,1,799,delivered
+O01304,2026-02-05,C0072,Clothing,Cap,2,299,delivered
+O00688,2026-12-16,C0299,Clothing,Cotton Kurta,2,999,delivered
+O00707,2026-02-13,C0001,Clothing,Cotton Kurta,2,999,delivered
+O00218,2026-03-21,C0043,Clothing,Cap,1,299,returned
+O00558,2026-07-15,C0188,Clothing,Cap,1,299,delivered
+O00497,2026-12-23,C0002,Books,Data Science Basics,1,699,delivered
+O00365,2026-09-01,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00680,2026-06-06,C0002,Clothing,Cotton Kurta,3,999,delivered
+O00549,2026-11-05,C0004,Home,Cushion Cover,1,349,delivered
+O01023,2026-06-04,C0181,Books,Notebook A5,2,149,delivered
+O01779,2026-02-16,C0001,Electronics,Wireless Mouse,2,799,delivered
+O00210,2026-08-01,C0275,Electronics,USB-C Hub,1,1899,delivered
+O01927,2026-08-31,C0087,Home,Desk Lamp,2,1299,delivered
+O00127,2026-11-03,C0001,Books,Python 101,1,499,delivered
+O01702,2026-01-23,C0002,Electronics,USB-C Hub,1,1899,delivered
+O01609,2026-03-11,C0085,Books,Python 101,1,499,delivered
+O00236,25/06/2026,C0059,Electronics,Wireless Mouse,3,799,delivered
+O01808,2026-03-11,C0139,Home,Steel Bottle,1,549,delivered
+O00217,2026-12-21,C0001,Home,Steel Bottle,1,549,delivered
+O00366,2026-01-26,C0153,Clothing,Running Shoes,1,2999,delivered
+O00668,2026-10-28,C0021,Clothing,Cotton Kurta,2,999,delivered
+O01235,2026-11-21,C0298,Clothing,Running Shoes,3,2999,returned
+O00016,2026-08-26,C0146,Electronics,USB-C Hub,1,1899,delivered
+O01629,2026-04-04,C0175,Books,Data Science Basics,1,699,delivered
+O01863,2026-10-11,C0169,Books,Data Science Basics,1,699,cancelled
+O00114,2026-07-20,C0153,Books,Python 101,1,499,delivered
+O00472,2026-04-22,C0244,Books,Python 101,1,499,delivered
+O01475,2026-11-12,C0013,Clothing,Cap,3,299,delivered
+O00999,2026-10-15,C0001,Clothing,Running Shoes,1,"2,999",delivered
+O00518,2026-03-24,C0001,Clothing,Running Shoes,1,2999,delivered
+O01445,2026-05-02,C0004,Books,Data Science Basics,2,699,delivered
+O00296,2026-10-29,C0051,Clothing,Cap,1,299,delivered
+O00195,2026-08-27,C0091,Electronics,Headphones,1,2499,delivered
+O02033,2026-04-28,C0001,Clothing,Running Shoes,1,2999,delivered
+O01471,2026-09-18,C0001,Electronics,Headphones,1,2499,delivered
+O01974,2026-10-20,C0015,Clothing,Cotton Kurta,1,999,delivered
+O01413,2026-01-29,C0185,Electronics,Wireless Mouse,2,799,delivered
+O01247,2026-11-27,C0001,Home,Cushion Cover,1,349,delivered
+O01950,2026-06-05,C0001,Electronics,USB-C Hub,2,"1,899",delivered
+O00608,2026-12-29,C0088,Home,Steel Bottle,1,549,delivered
+O02011,2026-03-01,C0001,Electronics,Headphones,2,2499,delivered
+O02366,2026-11-04,C0065,Books,Python 101,1,499,delivered
+O02057,2026-12-27,C0001,Home,Steel Bottle,1,549,delivered
+O00854,2026-01-10,C0194,Electronics,USB-C Hub,2,1899,cancelled
+O00971,2026-03-01,C0001,Home,Desk Lamp,1,1299,delivered
+O00204,2026-10-11,C0113,Clothing,Cotton Kurta,1,999,delivered
+O00433,2026-11-26,C0001,Home,Desk Lamp,1,1299,delivered
+O01989,2026-02-28,C0186,Electronics,Wireless Mouse,1,799,delivered
+O00584,2026-03-06,C0082,Clothing,Running Shoes,1,2999,delivered
+O01836,2026-01-03,C0289,Clothing,Running Shoes,3,2999,cancelled
+O00199,2026-10-31,C0008,Clothing,Cap,1,299,delivered
+O00731,2026-11-05,C0241,Home,Steel Bottle,1,549,delivered
+O01061,2026-10-09,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02225,2026-10-19,C0040,Books,Notebook A5,2,149,delivered
+O02339,2026-11-03,C0001,Books,Notebook A5,2,149,delivered
+O01438,2026-03-03,C0054,Home,Steel Bottle,2,549,delivered
+O00406,2026-05-21,C0002,Books,Python 101,1,499,delivered
+O00658,2026-04-03,C0152,Books,Python 101,1,499,delivered
+O00493,22/10/2026,C0025,Electronics,USB-C Hub,2,1899,delivered
+O01632,2026-06-22,C0216,Clothing,Cotton Kurta,1,999,delivered
+O01437,2026-07-16,C0086,Home,Cushion Cover,1,349,delivered
+O00648,2026-07-20,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01380,20/06/2026,C0028,Clothing,Cotton Kurta,1,999,delivered
+O02182,2026-11-12,C0109,Home,Desk Lamp,2,1299,cancelled
+O00890,2026-10-25,C0130,Home,Desk Lamp,1,1299,delivered
+O00454,04/06/2026,C0004,Books,Python 101,1,499,cancelled
+O00249,2026-11-05,C0286,Electronics,Headphones,1,2499,delivered
+O00467,2026-06-27,C0001,Clothing,Running Shoes,2,2999,delivered
+O02196,2026-10-06,C0215,Electronics,Headphones,1,2499,delivered
+O02068,2026-07-31,C0231,Clothing,Cotton Kurta,1,999,delivered
+O02095,2026-09-10,C0176,Home,Cushion Cover,1,349,delivered
+O00325,2026-08-01,C0001,Electronics,Wireless Mouse,2,799,delivered
+O01240,2026-11-08,C0169,Clothing,Cotton Kurta,4,999,delivered
+O01778,2026-10-19,C0198,Clothing,Cap,1,299,delivered
+O01020,2026-05-14,C0058,Clothing,Cotton Kurta,1,999,returned
+O00029,2026-11-29,C0093,Home,Desk Lamp,2,1299,delivered
+O02325,2026-10-12,C0117,Electronics,USB-C Hub,1,"1,899",delivered
+O00161,2026-08-13,C0006,Books,Data Science Basics,1,699,delivered
+O01238,2026-10-26,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00256,21/10/2026,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01140,2026-02-09,C0168,Clothing,Running Shoes,1,"2,999",delivered
+O02262,2026-10-27,C0173,Books,Python 101,1,499,delivered
+O02302,2026-10-06,C0029,Clothing,Cotton Kurta,3,999,delivered
+O01106,2026-10-23,C0001,Electronics,USB-C Hub,1,1899,returned
+O01011,2026-09-20,C0002,Books,Python 101,1,499,delivered
+O01309,2026-10-16,C0238,Books,Python 101,1,499,delivered
+O01936,2026-09-02,C0001,Electronics,USB-C Hub,2,"1,899",delivered
+O00626,2026-10-03,C0029,Books,Notebook A5,2,149,delivered
+O01928,2026-11-27,C0164,Home,Desk Lamp,1,1299,delivered
+O01953,2026-11-13,C0003,Electronics,USB-C Hub,1,1899,delivered
+O02213,2026-06-03,C0007,Books,Data Science Basics,1,699,cancelled
+O01307,22/11/2026,C0001,Home,Cushion Cover,2,349,delivered
+O02398,2026-12-19,C0260,Books,Python 101,2,499,delivered
+O00727,2026-02-26,C0003,Electronics,Wireless Mouse,3,799,delivered
+O00737,2026-07-22,C0001,Electronics,Headphones,1,2499,delivered
+O01018,2026-10-04,C0054,Books,Python 101,1,499,returned
+O01849,2026-03-02,C0001,Home,Desk Lamp,1,1299,delivered
+O00956,2026-03-28,C0103,Books,Data Science Basics,1,699,delivered
+O01575,2026-05-28,C0033,Electronics,USB-C Hub,1,1899,delivered
+O01975,19/02/2026,C0283,Electronics,Headphones,1,2499,delivered
+O02223,11/08/2026,C0204,Clothing,Cap,1,299,delivered
+O01964,10/07/2026,C0001,Home,Cushion Cover,1,349,delivered
+O02341,2026-12-30,C0004,Clothing,Cap,2,299,delivered
+O01026,2026-06-05,C0001,Electronics,Headphones,1,"2,499",returned
+O01600,2026-08-07,C0015,Clothing,Cotton Kurta,1,999,delivered
+O00219,2026-03-13,C0001,Books,Python 101,4,499,delivered
+O00208,2026-07-13,C0117,Electronics,Headphones,1,2499,delivered
+O02324,2026-04-24,C0001,Clothing,Running Shoes,1,2999,delivered
+O02101,2026-03-20,C0004,Electronics,Wireless Mouse,1,799,delivered
+O01559,2026-10-24,C0237,Home,Desk Lamp,2,1299,delivered
+O00072,2026-11-18,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01207,2026-01-26,C0002,Home,Cushion Cover,3,349,cancelled
+O01267,2026-10-14,C0227,Home,Cushion Cover,1,349,delivered
+O01644,2026-11-09,C0274,Home,Steel Bottle,1,549,delivered
+O02348,2026-06-15,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01346,2026-06-09,C0031,Home,Steel Bottle,1,549,delivered
+O00665,2026-12-17,C0193,Electronics,Wireless Mouse,2,799,delivered
+O02381,2026-12-07,C0081,Clothing,Running Shoes,1,2999,delivered
+O01121,2026-12-19,C0140,Electronics,Wireless Mouse,1,799,delivered
+O01012,2026-12-28,C0102,Clothing,Cap,1,299,cancelled
+O00117,2026-04-12,C0025,Home,Cushion Cover,2,349,delivered
+O01814,2026-09-11,C0002,Electronics,USB-C Hub,2,"1,899",delivered
+O01394,2026-11-19,C0001,Books,Notebook A5,2,149,delivered
+O00345,2026-10-24,C0221,Electronics,Headphones,2,2499,delivered
+O00403,2026-10-03,C0002,Books,Data Science Basics,1,699,delivered
+O00872,2026-08-21,C0001,Home,Steel Bottle,1,549,delivered
+O02294,2026-11-30,C0007,Electronics,Headphones,2,2499,delivered
+O00415,2026-03-16,C0264,Home,Desk Lamp,1,1299,delivered
+O01004,2026-10-26,C0063,Home,Desk Lamp,1,1299,delivered
+O01446,2026-11-01,C0230,Clothing,Cap,1,299,delivered
+O01148,2026-08-25,C0242,Clothing,Cotton Kurta,4,999,delivered
+O01542,2026-11-19,C0179,Clothing,Cotton Kurta,1,999,delivered
+O01045,2026-10-14,C0054,Electronics,Wireless Mouse,3,799,delivered
+O01306,06/11/2026,C0003,Clothing,Cotton Kurta,1,999,cancelled
+O00793,2026-09-20,C0003,Home,Steel Bottle,1,549,delivered
+O01567,2026-10-07,C0086,Home,Desk Lamp,1,1299,delivered
+O00248,2026-10-21,C0003,Home,Cushion Cover,1,349,cancelled
+O01747,27/08/2026,C0219,Electronics,Wireless Mouse,1,799,delivered
+O02287,2026-11-28,C0002,Electronics,Headphones,1,2499,delivered
+O01035,2026-03-17,C0001,Clothing,Running Shoes,1,2999,delivered
+O01522,06/03/2026,C0067,Clothing,Cap,2,299,delivered
+O02370,2026-05-13,C0187,Electronics,Headphones,2,2499,delivered
+O01508,2026-08-25,C0207,Home,Desk Lamp,4,1299,delivered
+O01499,2026-03-20,C0002,Clothing,Running Shoes,1,2999,delivered
+O00355,2026-11-30,C0002,Electronics,USB-C Hub,1,1899,delivered
+O00480,2026-11-18,C0143,Electronics,Wireless Mouse,2,799,cancelled
+O00798,2026-12-16,C0003,Home,Desk Lamp,2,"1,299",delivered
+O01424,2026-11-27,C0192,Home,Desk Lamp,2,1299,delivered
+O02252,2026-11-11,C0021,Books,Notebook A5,1,149,delivered
+O01320,2026-01-03,C0021,Books,Data Science Basics,1,699,delivered
+O01469,2026-03-31,C0037,Clothing,Running Shoes,1,2999,delivered
+O01067,2026-11-19,C0002,Books,Data Science Basics,1,699,delivered
+O00579,2026-12-08,C0033,Home,Cushion Cover,3,349,delivered
+O01745,2026-01-21,C0252,Electronics,Headphones,1,2499,delivered
+O00896,2026-03-05,C0009,Electronics,Wireless Mouse,2,799,delivered
+O01555,2026-02-04,C0238,Home,Steel Bottle,1,549,delivered
+O01503,2026-01-08,C0053,Electronics,Wireless Mouse,1,799,delivered
+O00881,20/11/2026,C0240,Home,Steel Bottle,3,549,delivered
+O00371,2026-02-06,C0055,Clothing,Cotton Kurta,2,999,delivered
+O01194,2026-09-12,C0002,Clothing,Cotton Kurta,3,999,delivered
+O00514,2026-12-01,C0017,Home,Cushion Cover,1,349,delivered
+O00992,15/03/2026,C0115,Books,Notebook A5,2,149,returned
+O00933,2026-10-13,C0219,Books,Python 101,1,499,delivered
+O02092,2026-07-18,C0173,Clothing,Cotton Kurta,3,999,delivered
+O00947,2026-11-22,C0001,Clothing,Running Shoes,2,2999,delivered
+O00043,2026-04-17,C0002,Home,Steel Bottle,1,549,delivered
+O01569,2026-11-26,C0002,Home,Cushion Cover,1,349,delivered
+O00442,2026-09-02,C0024,Electronics,USB-C Hub,2,1899,delivered
+O01685,2026-10-15,C0273,Clothing,Running Shoes,1,"2,999",delivered
+O00039,12/11/2026,C0089,Home,Steel Bottle,1,549,delivered
+O01987,2026-05-27,C0143,Books,Notebook A5,2,149,delivered
+O01545,2026-03-26,C0002,Home,Cushion Cover,1,349,delivered
+O02164,2026-03-13,C0256,Books,Data Science Basics,4,699,delivered
+O00357,31/08/2026,C0073,Books,Notebook A5,2,149,delivered
+O00813,2026-11-03,C0179,Clothing,Cap,2,299,cancelled
+O02236,27/07/2026,C0002,Electronics,USB-C Hub,3,1899,delivered
+O00030,2026-05-06,C0251,Home,Desk Lamp,1,1299,delivered
+O00859,2026-06-28,C0266,Home,Cushion Cover,1,349,delivered
+O00952,2026-09-23,C0109,Home,Steel Bottle,1,549,delivered
+O02395,2026-05-31,C0138,Home,Desk Lamp,1,1299,delivered
+O01529,2026-12-08,C0082,Electronics,Wireless Mouse,1,799,delivered
+O00128,2026-05-29,C0242,Electronics,Wireless Mouse,1,799,delivered
+O00231,2026-09-02,C0255,Clothing,Running Shoes,3,2999,delivered
+O02273,2026-01-15,C0043,Books,Data Science Basics,1,699,delivered
+O00754,2026-01-06,C0053,Books,Data Science Basics,1,699,delivered
+O01854,2026-10-01,C0002,Books,Notebook A5,1,149,delivered
+O01734,2026-12-04,C0050,Clothing,Running Shoes,1,"2,999",delivered
+O00378,2026-10-10,C0027,Books,Python 101,3,499,delivered
+O02155,2026-04-15,C0003,Clothing,Cotton Kurta,2,999,delivered
+O00751,2026-12-10,C0031,Books,Data Science Basics,1,699,delivered
+O00359,2026-11-01,C0249,Electronics,USB-C Hub,2,1899,delivered
+O01699,2026-08-15,C0012,Home,Desk Lamp,2,1299,delivered
+O00784,2026-12-12,C0097,Books,Notebook A5,2,149,delivered
+O01870,13/11/2026,C0124,Electronics,Headphones,3,2499,delivered
+O01557,2026-05-08,C0082,Clothing,Running Shoes,1,2999,returned
+O01201,2026-05-05,C0254,Clothing,Running Shoes,1,2999,delivered
+O00399,2026-11-10,C0160,Home,Cushion Cover,2,349,returned
+O00785,2026-10-06,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01293,2026-08-07,C0003,Electronics,USB-C Hub,3,1899,delivered
+O00334,2026-11-25,C0001,Clothing,Cotton Kurta,1,999,cancelled
+O01680,2026-06-29,C0153,Books,Notebook A5,1,149,delivered
+O00382,2026-10-05,C0002,Electronics,Wireless Mouse,1,799,delivered
+O01208,2026-07-10,C0036,Home,Desk Lamp,1,1299,delivered
+O00192,2026-10-29,C0229,Clothing,Running Shoes,2,2999,delivered
+O00519,2026-05-04,C0058,Home,Desk Lamp,1,1299,delivered
+O02004,2026-07-05,C0005,Electronics,USB-C Hub,2,1899,delivered
+O01401,2026-06-04,C0158,Electronics,Wireless Mouse,1,799,delivered
+O01911,16/07/2026,C0001,Clothing,Cap,2,299,delivered
+O00349,2026-09-13,C0085,Books,Data Science Basics,1,699,delivered
+O00567,09/11/2026,C0239,Home,Cushion Cover,1,349,delivered
+O01865,2026-10-08,C0002,Home,Cushion Cover,1,349,delivered
+O00634,2026-07-18,C0001,Clothing,Cap,1,299,cancelled
+O01188,2026-11-10,C0117,Home,Steel Bottle,2,549,delivered
+O01553,2026-12-01,C0003,Home,Steel Bottle,1,549,delivered
+O01091,2026-05-16,C0003,Electronics,Wireless Mouse,2,799,delivered
+O00487,26/09/2026,C0168,Clothing,Cap,3,299,delivered
+O00736,2026-02-01,C0047,Home,Desk Lamp,1,1299,delivered
+O01740,2026-04-09,C0002,Home,Steel Bottle,1,549,delivered
+O02070,2026-07-06,C0001,Home,Cushion Cover,1,349,cancelled
+O01498,2026-10-08,C0002,Clothing,Cotton Kurta,1,999,delivered
+O00372,2026-11-07,C0210,Clothing,Running Shoes,1,2999,cancelled
+O01889,2026-10-26,C0001,Books,Notebook A5,1,149,delivered
+O00852,2026-04-21,C0260,Electronics,Wireless Mouse,1,799,delivered
+O02230,2026-10-26,C0185,Books,Notebook A5,1,149,delivered
+O00605,2026-07-26,C0002,Clothing,Cap,1,299,delivered
+O01171,2026-10-29,C0005,Home,Desk Lamp,1,1299,cancelled
+O00004,2026-05-01,C0003,Electronics,USB-C Hub,1,"1,899",delivered
+O02307,2026-01-17,C0004,Electronics,Wireless Mouse,4,799,delivered
+O01763,2026-04-29,C0006,Books,Data Science Basics,1,699,delivered
+O01357,2026-09-13,C0091,Clothing,Running Shoes,1,"2,999",delivered
+O02140,2026-01-31,C0001,Books,Notebook A5,1,149,returned
+O01037,2026-01-02,C0206,Home,Steel Bottle,1,549,delivered
+O00176,2026-02-14,C0268,Electronics,Headphones,1,2499,returned
+O02209,28/11/2026,C0004,Clothing,Cap,3,299,delivered
+O00379,2026-07-07,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00973,2026-01-23,C0002,Electronics,Headphones,1,"2,499",cancelled
+O01550,2026-06-25,C0183,Electronics,USB-C Hub,1,"1,899",delivered
+O02248,13/11/2026,C0153,Home,Cushion Cover,1,349,delivered
+O01674,2026-08-15,C0001,Home,Cushion Cover,1,349,delivered
+O00853,20/09/2026,C0067,Books,Data Science Basics,1,699,delivered
+O00477,2026-11-11,C0149,Books,Python 101,1,499,delivered
+O02172,2026-01-19,C0001,Clothing,Running Shoes,1,2999,delivered
+O00376,2026-12-05,C0001,Clothing,Cap,1,,delivered
+O02171,2026-06-21,C0004,Electronics,Headphones,1,2499,delivered
+O01786,2026-03-24,C0001,Clothing,Running Shoes,2,2999,delivered
+O00398,2026-10-08,C0003,Electronics,Wireless Mouse,1,799,returned
+O01909,2026-11-11,C0038,Home,Steel Bottle,1,549,delivered
+O02032,2026-10-30,C0001,Books,Data Science Basics,1,699,delivered
+O00367,06/07/2026,C0029,Electronics,Headphones,1,2499,delivered
+O00216,2026-09-03,C0009,Home,Desk Lamp,1,1299,delivered
+O00898,2026-01-18,C0034,Books,Python 101,3,499,delivered
+O00353,2026-06-25,C0037,Home,Steel Bottle,1,549,delivered
+O02189,2026-08-28,C0251,Electronics,Headphones,2,2499,delivered
+O00295,2026-03-18,C0001,Clothing,Running Shoes,2,2999,cancelled
+O00876,2026-06-21,C0004,Home,Cushion Cover,1,349,delivered
+O00338,20/02/2026,C0125,Electronics,Headphones,1,2499,delivered
+O02067,2026-11-21,C0001,Books,Data Science Basics,1,699,delivered
+O00473,2026-10-22,C0054,Electronics,Wireless Mouse,2,799,delivered
+O00496,08/11/2026,C0001,Home,Desk Lamp,1,1299,delivered
+O01354,2026-12-26,C0001,Books,Python 101,1,499,delivered
+O00586,2026-07-12,C0002,Clothing,Cap,1,299,delivered
+O02183,2026-08-01,C0044,Home,Steel Bottle,1,549,delivered
+O01810,2026-02-23,C0206,Electronics,USB-C Hub,1,1899,delivered
+O01708,2026-12-19,C0233,Books,Notebook A5,1,149,delivered
+O01234,2026-06-18,C0300,Home,Cushion Cover,1,349,delivered
+O01719,2026-11-19,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02010,2026-12-05,C0001,Home,Cushion Cover,1,349,delivered
+O00895,2026-06-25,C0001,Home,Steel Bottle,1,549,delivered
+O01210,2026-12-26,C0001,Home,Steel Bottle,1,549,delivered
+O01396,2026-12-31,C0239,Books,Notebook A5,2,149,delivered
+O01064,2026-03-17,C0006,Clothing,Cotton Kurta,2,999,delivered
+O01255,2026-08-29,C0003,Books,Python 101,1,499,delivered
+O01754,2026-04-14,C0084,Home,Steel Bottle,2,549,delivered
+O01883,2026-05-22,C0180,Home,Cushion Cover,2,349,delivered
+O01158,2026-07-20,C0001,Home,Desk Lamp,1,1299,delivered
+O01878,2026-10-17,C0002,Electronics,Headphones,1,2499,delivered
+O01222,2026-12-13,C0001,Home,Desk Lamp,2,1299,delivered
+O01099,2026-03-24,C0254,Books,Data Science Basics,4,699,delivered
+O00865,06/01/2026,C0002,Electronics,Headphones,3,2499,returned
+O00336,2026-04-25,C0159,Clothing,Running Shoes,1,2999,delivered
+O01799,2026-02-08,C0116,Books,Python 101,2,499,delivered
+O00458,2026-11-05,C0052,Home,Cushion Cover,1,349,cancelled
+O01427,2026-11-29,C0001,Books,Python 101,1,499,delivered
+O01586,2026-04-07,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00632,2026-10-06,C0184,Clothing,Cotton Kurta,3,999,delivered
+O01921,2026-11-13,C0001,Books,Data Science Basics,3,699,cancelled
+O00448,2026-07-09,C0001,Home,Cushion Cover,3,349,delivered
+O00507,10/10/2026,C0272,Home,Cushion Cover,2,349,delivered
+O01967,2026-10-08,C0010,Home,Cushion Cover,1,349,cancelled
+O01880,2026-10-28,C0209,Home,Steel Bottle,1,549,delivered
+O02122,2026-02-26,C0224,Clothing,Cap,1,299,delivered
+O01534,2026-12-09,C0083,Books,Python 101,2,499,delivered
+O00713,2026-11-14,C0001,Electronics,Wireless Mouse,2,799,delivered
+O00761,2026-11-11,C0001,Home,Steel Bottle,2,549,delivered
+O00590,2026-10-12,C0001,Books,Python 101,1,499,returned
+O01039,2026-02-22,C0186,Clothing,Cotton Kurta,1,999,delivered
+O02280,2026-10-11,C0093,Electronics,Wireless Mouse,1,799,delivered
+O00356,2026-02-25,C0100,Clothing,Running Shoes,1,2999,delivered
+O02276,2026-03-07,C0211,Books,Notebook A5,1,149,delivered
+O01146,2026-02-13,C0293,Home,Desk Lamp,3,1299,delivered
+O00189,2026-11-15,C0100,Home,Desk Lamp,2,1299,delivered
+O00271,2026-12-30,C0001,Books,Data Science Basics,2,699,delivered
+O00006,2026-12-19,C0193,Books,Notebook A5,2,149,delivered
+O01766,2026-01-29,C0030,Electronics,Headphones,1,2499,delivered
+O02295,25/04/2026,C0087,Clothing,Cap,1,299,delivered
+O00070,2026-01-22,C0006,Electronics,Headphones,1,2499,delivered
+O00962,2026-08-22,C0003,Clothing,Running Shoes,3,2999,delivered
+O00073,04/02/2026,C0001,Books,Data Science Basics,1,699,delivered
+O02245,2026-04-01,C0001,Clothing,Cotton Kurta,2,999,delivered
+O00321,2026-09-19,C0136,Clothing,Cotton Kurta,1,999,delivered
+O01604,2026-09-01,C0002,Electronics,USB-C Hub,1,"1,899",delivered
+O02100,2026-05-06,C0001,Books,Notebook A5,1,149,delivered
+O02351,2026-06-12,C0207,Home,Cushion Cover,3,349,delivered
+O02181,2026-05-02,C0001,Home,Cushion Cover,1,349,delivered
+O02342,2026-01-18,C0001,Books,Notebook A5,1,149,delivered
+O00669,2026-05-13,C0110,Home,Desk Lamp,4,"1,299",cancelled
+O01368,2026-10-25,C0103,Electronics,Headphones,1,2499,delivered
+O00322,2026-09-23,C0058,Clothing,Cotton Kurta,2,999,delivered
+O00912,2026-06-13,C0098,Electronics,USB-C Hub,2,,delivered
+O00079,2026-07-05,C0001,Books,Notebook A5,1,149,delivered
+O00675,2026-09-10,C0242,Books,Notebook A5,1,149,delivered
+O00450,2026-12-18,C0096,Home,Steel Bottle,1,549,cancelled
+O01862,2026-06-22,C0001,Home,Cushion Cover,1,349,delivered
+O00904,2026-09-02,C0001,Clothing,Cotton Kurta,1,999,delivered
+O02098,2026-03-19,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01089,2026-02-01,C0001,Books,Python 101,3,499,delivered
+O00659,2026-01-23,C0001,Clothing,Running Shoes,1,"2,999",delivered
+O01187,02/01/2026,C0008,Books,Python 101,1,499,delivered
+O01273,2026-05-25,C0181,Books,Data Science Basics,1,699,delivered
+O00465,2026-11-09,C0001,Home,Cushion Cover,2,349,delivered
+O02253,17/10/2026,C0213,Electronics,Headphones,1,"2,499",delivered
+O01270,2026-02-10,C0002,Home,Steel Bottle,1,549,delivered
+O01665,2026-11-11,C0246,Clothing,Cotton Kurta,1,999,cancelled
+O00636,2026-05-23,C0001,Books,Python 101,1,499,returned
+O00509,2026-06-08,C0005,Home,Cushion Cover,2,349,delivered
+O01895,2026-10-13,C0001,Clothing,Cap,1,299,delivered
+O02066,2026-11-13,C0002,Books,Python 101,1,499,returned
+O02333,2026-01-13,C0002,Home,Steel Bottle,1,549,delivered
+O01882,2026-02-05,C0264,Home,Desk Lamp,4,1299,delivered
+O01670,2026-03-04,C0223,Books,Python 101,2,499,delivered
+O01879,2026-11-07,C0015,Books,Python 101,1,499,delivered
+O01451,2026-11-26,C0147,Electronics,USB-C Hub,1,1899,delivered
+O02009,2026-11-21,C0160,Electronics,USB-C Hub,1,"1,899",cancelled
+O02291,2026-10-04,C0055,Home,Steel Bottle,1,549,delivered
+O02018,2026-03-12,C0296,Home,Steel Bottle,1,549,delivered
+O01449,2026-05-17,C0073,Clothing,Cap,1,299,delivered
+O02026,2026-05-31,C0173,Home,Steel Bottle,1,549,delivered
+O00213,2026-02-04,C0001,Clothing,Cap,1,299,delivered
+O02141,2026-09-18,C0002,Clothing,Cap,1,299,delivered
+O01690,2026-01-25,C0004,Clothing,Cap,1,299,cancelled
+O01351,2026-10-17,C0208,Home,Steel Bottle,1,549,delivered
+O01713,2026-08-23,C0294,Clothing,Cotton Kurta,1,999,cancelled
+O00744,2026-10-13,C0220,Books,Data Science Basics,1,699,delivered
+O00829,2026-12-13,C0001,Books,Data Science Basics,2,699,delivered
+O00407,2026-05-20,C0261,Electronics,Wireless Mouse,3,799,delivered
+O01951,09/11/2026,C0001,Books,Python 101,1,499,delivered
+O00173,2026-05-29,C0159,Clothing,Cap,1,299,delivered
+O02281,2026-05-25,C0263,Books,Python 101,1,499,cancelled
+O01712,2026-05-25,C0166,Clothing,Cotton Kurta,2,999,delivered
+O01800,2026-08-14,C0005,Home,Desk Lamp,1,1299,delivered
+O00348,2026-10-07,C0268,Home,Desk Lamp,2,1299,delivered
+O00331,07/02/2026,C0030,Home,Desk Lamp,2,1299,delivered
+O00830,21/02/2026,C0215,Clothing,Cap,1,299,delivered
+O00358,2026-08-05,C0001,Clothing,Running Shoes,1,2999,delivered
+O01225,2026-04-21,C0002,Electronics,USB-C Hub,1,1899,delivered
+O01416,2026-09-26,C0004,Clothing,Cap,1,299,delivered
+O01969,2026-07-11,C0121,Books,Notebook A5,3,149,delivered
+O02219,2026-01-03,C0001,Books,Python 101,1,499,delivered
+O00377,2026-11-14,C0010,Home,Steel Bottle,1,549,delivered
+O00235,2026-02-26,C0001,Electronics,USB-C Hub,2,1899,delivered
+O01044,2026-07-15,C0002,Clothing,Cap,1,299,cancelled
+O00124,2026-02-03,C0002,Electronics,Headphones,2,2499,delivered
+O01717,2026-10-15,C0174,Books,Data Science Basics,1,699,delivered
+O00908,2026-05-11,C0001,Home,Steel Bottle,1,549,delivered
+O00437,2026-11-02,C0001,Books,Python 101,3,499,returned
+O00968,2026-06-13,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00063,2026-05-05,C0033,Home,Steel Bottle,1,549,delivered
+O01988,2026-02-21,C0004,Home,Cushion Cover,1,349,delivered
+O01984,2026-11-26,C0001,Books,Python 101,1,499,delivered
+O00100,2026-07-07,C0127,Electronics,Headphones,1,2499,delivered
+O01136,2026-07-17,C0091,Electronics,Headphones,1,"2,499",delivered
+O00764,2026-10-06,C0053,Home,Steel Bottle,3,549,delivered
+O02144,2026-08-13,C0233,Books,Python 101,1,499,delivered
+O00907,2026-04-28,C0167,Home,Steel Bottle,1,549,returned
+O00885,2026-07-25,C0110,Books,Data Science Basics,2,699,delivered
+O00757,2026-10-14,C0171,Clothing,Cap,1,299,returned
+O01943,2026-11-03,C0001,Home,Cushion Cover,1,349,delivered
+O01181,2026-01-13,C0001,Home,Cushion Cover,1,349,delivered
+O00696,08/10/2026,C0002,Electronics,USB-C Hub,1,1899,delivered
+O02138,2026-12-02,C0002,Home,Cushion Cover,2,349,delivered
+O02268,2026-12-04,C0001,Clothing,Running Shoes,1,2999,delivered
+O00769,2026-08-20,C0001,Books,Data Science Basics,1,699,delivered
+O00342,2026-07-26,C0004,Clothing,Running Shoes,1,2999,delivered
+O00502,2026-07-16,C0151,Electronics,Headphones,2,2499,delivered
+O01739,2026-05-31,C0273,Clothing,Cotton Kurta,2,999,delivered
+O00333,2026-11-16,C0102,Clothing,Cotton Kurta,1,999,delivered
+O01010,2026-04-06,C0180,Electronics,Wireless Mouse,1,799,delivered
+O00750,2026-12-07,C0004,Books,Notebook A5,2,149,delivered
+O00522,12/07/2026,C0002,Books,Python 101,1,499,delivered
+O00686,14/07/2026,C0002,Home,Steel Bottle,1,549,delivered
+O01120,04/07/2026,C0247,Electronics,Wireless Mouse,1,799,delivered
+O00547,2026-06-19,C0001,Clothing,Cap,1,299,delivered
+O00369,19/09/2026,C0068,Clothing,Cotton Kurta,1,999,delivered
+O02286,2026-10-05,C0001,Books,Data Science Basics,2,699,delivered
+O01310,2026-03-11,C0005,Electronics,Headphones,1,2499,delivered
+O00932,22/03/2026,C0191,Electronics,Wireless Mouse,1,799,delivered
+O01860,2026-11-10,C0150,Clothing,Running Shoes,2,"2,999",cancelled
+O00224,2026-09-12,C0205,Clothing,Running Shoes,4,2999,delivered
+O01735,2026-01-15,C0002,Books,Notebook A5,1,149,delivered
+O02344,2026-07-18,C0002,Electronics,USB-C Hub,3,1899,delivered
+O00811,2026-07-11,C0005,Home,Desk Lamp,1,1299,delivered
+O02008,26/11/2026,C0002,Electronics,Headphones,2,2499,delivered
+O01679,2026-11-27,C0278,Electronics,Headphones,1,2499,delivered
+O01902,2026-08-05,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01030,2026-11-20,C0143,Electronics,Headphones,1,2499,delivered
+O01504,2026-07-18,C0139,Books,Notebook A5,1,149,delivered
+O00833,27/10/2026,C0255,Clothing,Running Shoes,1,2999,delivered
+O02193,2026-04-15,C0002,Clothing,Running Shoes,1,2999,delivered
+O00759,2026-03-12,C0161,Electronics,Headphones,1,2499,delivered
+O00690,2026-10-19,C0005,Clothing,Running Shoes,3,2999,delivered
+O00983,2026-04-18,C0073,Electronics,Wireless Mouse,1,799,returned
+O01340,2026-11-12,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01081,2026-12-18,C0162,Clothing,Cotton Kurta,3,999,delivered
+O02330,2026-02-09,C0243,Clothing,Cap,2,299,cancelled
+O02326,29/03/2026,C0024,Home,Desk Lamp,2,1299,delivered
+O02204,2026-01-31,C0026,Clothing,Cotton Kurta,1,999,delivered
+O01623,2026-05-23,C0121,Clothing,Running Shoes,1,2999,delivered
+O01711,2026-12-15,C0003,Electronics,Headphones,1,2499,delivered
+O01399,2026-08-05,C0268,Clothing,Cotton Kurta,2,999,cancelled
+O02143,2026-10-18,C0232,Books,Notebook A5,1,149,delivered
+O00978,10/11/2026,C0233,Clothing,Cap,1,299,delivered
+O01070,2026-10-16,C0002,Home,Steel Bottle,1,549,returned
+O01177,2026-11-19,C0005,Home,Cushion Cover,2,349,delivered
+O01289,2026-11-20,C0001,Home,Cushion Cover,1,349,delivered
+O00234,2026-11-19,C0277,Clothing,Cotton Kurta,3,999,cancelled
+O00143,2026-11-17,C0127,Home,Steel Bottle,1,549,delivered
+O00870,2026-01-14,C0001,Clothing,Cotton Kurta,3,999,returned
+O01359,2026-10-26,C0163,Books,Notebook A5,1,149,delivered
+O01463,2026-10-20,C0112,Books,Notebook A5,1,149,delivered
+O00941,2026-08-01,C0003,Home,Cushion Cover,1,349,delivered
+O01169,2026-05-14,C0155,Home,Steel Bottle,1,549,delivered
+O00054,2026-05-15,C0146,Clothing,Cotton Kurta,1,999,returned
+O02198,2026-07-05,C0182,Electronics,Wireless Mouse,1,799,delivered
+O00931,05/10/2026,C0125,Electronics,USB-C Hub,1,1899,delivered
+O00776,2026-10-16,C0159,Electronics,Wireless Mouse,1,799,delivered
+O01981,2026-03-08,C0001,Clothing,Running Shoes,1,2999,returned
+O01946,2026-11-05,C0001,Books,Python 101,3,499,delivered
+O00958,2026-08-12,C0052,Home,Cushion Cover,1,349,delivered
+O01500,2026-09-19,C0219,Home,Desk Lamp,1,1299,delivered
+O00152,2026-12-31,C0001,Electronics,Headphones,1,2499,delivered
+O01410,2026-05-06,C0195,Home,Cushion Cover,3,349,returned
+O00712,2026-05-13,C0132,Home,Desk Lamp,1,1299,cancelled
+O01199,2026-01-27,C0001,Electronics,Wireless Mouse,4,799,delivered
+O00993,2026-06-17,C0009,Clothing,Cap,4,299,delivered
+O01455,2026-03-05,C0001,Clothing,Running Shoes,1,2999,delivered
+O00482,2026-11-24,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01815,2026-10-30,C0002,Home,Steel Bottle,1,549,delivered
+O02139,2026-02-01,C0001,Books,Data Science Basics,2,699,returned
+O01602,26/10/2026,C0065,Home,Steel Bottle,1,549,delivered
+O01344,2026-08-14,C0122,Electronics,Headphones,1,"2,499",delivered
+O02396,21/04/2026,C0210,Home,Desk Lamp,1,1299,delivered
+O01729,22/01/2026,C0024,Books,Data Science Basics,2,699,delivered
+O02221,2026-05-16,C0005,Home,Steel Bottle,1,549,delivered
+O01382,2026-08-20,C0001,Books,Data Science Basics,1,699,delivered
+O01294,2026-10-06,C0283,Clothing,Cap,2,299,delivered
+O01336,2026-07-08,C0116,Books,Data Science Basics,1,699,cancelled
+O01641,2026-05-29,C0001,Clothing,Cotton Kurta,2,999,cancelled
+O02001,13/05/2026,C0008,Home,Cushion Cover,2,349,delivered
+O01190,2026-01-27,C0003,Electronics,USB-C Hub,1,1899,delivered
+O01104,2026-10-24,C0152,Electronics,Wireless Mouse,1,799,delivered
+O00343,2026-07-21,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01443,2026-06-28,C0003,Electronics,Headphones,2,2499,delivered
+O01323,2026-08-28,C0001,Clothing,Cap,1,299,delivered
+O00530,2026-11-16,C0169,Books,Notebook A5,1,149,delivered
+O02275,2026-01-17,C0001,Home,Steel Bottle,1,549,delivered
+O00832,2026-09-18,C0258,Clothing,Running Shoes,1,2999,delivered
+O00817,2026-03-20,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01046,2026-04-11,C0256,Home,Cushion Cover,1,349,cancelled
+O01345,2026-11-12,C0003,Home,Desk Lamp,1,1299,delivered
+O00498,2026-05-10,C0202,Electronics,Headphones,1,2499,delivered
+O01168,2026-02-14,C0189,Books,Python 101,1,499,delivered
+O00721,2026-05-09,C0243,Books,Python 101,4,499,delivered
+O01406,2026-06-04,C0001,Books,Data Science Basics,2,699,delivered
+O01497,2026-10-19,C0082,Clothing,Cotton Kurta,1,999,delivered
+O02371,2026-02-10,C0001,Clothing,Running Shoes,2,2999,delivered
+O01338,2026-11-09,C0283,Home,Cushion Cover,1,349,delivered
+O00749,2026-05-31,C0107,Books,Notebook A5,2,149,delivered
+O01083,2026-10-07,C0207,Clothing,Cap,1,299,cancelled
+O02162,2026-10-03,C0205,Home,Cushion Cover,1,349,delivered
+O00782,2026-10-18,C0146,Home,Steel Bottle,1,549,delivered
+O00722,2026-04-25,C0001,Home,Steel Bottle,1,549,delivered
+O01236,2026-04-04,C0255,Home,Steel Bottle,1,549,delivered
+O02227,2026-04-15,C0001,Home,Cushion Cover,1,349,delivered
+O00950,2026-02-24,C0283,Electronics,Headphones,4,"2,499",delivered
+O00447,2026-07-17,C0070,Electronics,Wireless Mouse,1,799,delivered
+O01709,2026-10-28,C0001,Clothing,Cap,1,299,delivered
+O01952,08/12/2026,C0001,Books,Notebook A5,2,149,delivered
+O01757,26/01/2026,C0003,Electronics,Headphones,1,2499,cancelled
+O00796,2026-02-08,C0135,Clothing,Running Shoes,1,2999,delivered
+O00065,2026-11-29,C0001,Electronics,Headphones,1,2499,delivered
+O02399,2026-07-03,C0050,Clothing,Running Shoes,4,2999,delivered
+O02263,2026-05-30,C0001,Home,Desk Lamp,1,"1,299",delivered
+O01329,2026-08-22,C0230,Clothing,Cap,4,299,delivered
+O00475,2026-10-27,C0001,Clothing,Running Shoes,2,2999,delivered
+O00560,2026-10-29,C0057,Books,Notebook A5,3,149,delivered
+O02377,2026-03-22,C0213,Clothing,Cap,1,299,delivered
+O01514,2026-03-27,C0223,Clothing,Cotton Kurta,1,999,delivered
+O02177,2026-07-17,C0179,Electronics,Headphones,1,2499,delivered
+O00220,2026-08-17,C0011,Clothing,Cotton Kurta,1,999,delivered
+O02040,2026-10-17,C0005,Books,Python 101,2,499,delivered
+O00443,2026-04-09,C0100,Electronics,Wireless Mouse,4,799,delivered
+O00615,2026-11-12,C0002,Clothing,Running Shoes,1,2999,delivered
+O00391,2026-04-27,C0066,Electronics,USB-C Hub,1,1899,delivered
+O00663,06/10/2026,C0098,Books,Notebook A5,2,149,delivered
+O00393,2026-07-17,C0157,Clothing,Cap,1,299,delivered
+O00755,2026-02-21,C0056,Clothing,Cap,2,299,delivered
+O01319,2026-10-21,C0002,Electronics,Headphones,1,2499,delivered
+O02187,2026-10-31,C0098,Books,Data Science Basics,1,699,returned
+O02309,2026-09-02,C0105,Home,Cushion Cover,1,349,delivered
+O01482,2026-04-01,C0287,Home,Desk Lamp,1,1299,delivered
+O01660,2026-05-31,C0021,Clothing,Cotton Kurta,3,999,delivered
+O00370,2026-06-11,C0247,Home,Steel Bottle,1,549,delivered
+O01930,2026-10-31,C0008,Books,Data Science Basics,1,699,delivered
+O01546,2026-11-20,C0001,Clothing,Cap,1,299,delivered
+O01720,2026-12-05,C0006,Home,Steel Bottle,2,549,delivered
+O02147,2026-09-24,C0008,Clothing,Cap,1,299,delivered
+O01673,2026-12-15,C0001,Clothing,Running Shoes,2,2999,delivered
+O01512,2026-11-29,C0116,Home,Steel Bottle,1,549,delivered
+O00746,2026-03-24,C0154,Home,Steel Bottle,1,549,delivered
+O02319,2026-09-11,C0004,Electronics,Wireless Mouse,1,799,delivered
+O01697,2026-04-09,C0259,Electronics,Headphones,1,2499,returned
+O02150,2026-06-17,C0002,Books,Notebook A5,2,149,delivered
+O00261,2026-03-28,C0002,Electronics,Headphones,2,2499,delivered
+O01034,2026-10-11,C0291,Clothing,Cotton Kurta,1,999,delivered
+O00589,2026-05-31,C0021,Clothing,Running Shoes,1,2999,delivered
+O01937,2026-01-08,C0016,Home,Desk Lamp,1,1299,delivered
+O00417,2026-02-05,C0271,Home,Desk Lamp,2,1299,delivered
+O00700,2026-05-24,C0192,Electronics,USB-C Hub,1,"1,899",delivered
+O01923,2026-10-01,C0001,Home,Cushion Cover,1,349,delivered
+O01695,2026-07-01,C0046,Clothing,Cotton Kurta,1,999,delivered
+O00047,2026-05-13,C0005,Home,Desk Lamp,1,1299,delivered
+O00681,2026-03-06,C0157,Books,Notebook A5,3,149,delivered
+O00298,2026-03-19,C0137,Books,Python 101,1,499,delivered
+O00692,2026-05-07,C0165,Electronics,Headphones,2,2499,delivered
+O02346,2026-11-24,C0013,Electronics,Headphones,1,2499,delivered
+O00289,2026-01-07,C0001,Home,Cushion Cover,1,349,delivered
+O01781,2026-04-04,C0037,Home,Desk Lamp,1,1299,delivered
+O01223,2026-04-07,C0244,Books,Python 101,1,499,delivered
+O00419,2026-04-26,C0001,Books,Python 101,1,499,cancelled
+O00413,10/09/2026,C0167,Clothing,Cap,3,299,delivered
+O00135,2026-06-30,C0213,Books,Data Science Basics,2,699,delivered
+O01303,2026-03-06,C0004,Clothing,Running Shoes,4,2999,delivered
+O00262,24/02/2026,C0278,Books,Notebook A5,1,149,cancelled
+O00115,2026-04-29,C0001,Home,Cushion Cover,2,349,delivered
+O00015,2026-01-24,C0191,Books,Data Science Basics,1,699,delivered
+O01220,30/11/2026,C0008,Home,Cushion Cover,2,349,delivered
+O01051,2026-07-10,C0180,Clothing,Cotton Kurta,1,999,delivered
+O00953,2026-11-12,C0001,Books,Data Science Basics,1,699,delivered
+O00202,08/10/2026,C0077,Electronics,Headphones,1,2499,delivered
+O01328,08/06/2026,C0006,Books,Python 101,1,499,delivered
+O00698,2026-08-23,C0001,Home,Desk Lamp,3,1299,returned
+O01614,2026-07-22,C0286,Home,Cushion Cover,1,349,delivered
+O02108,2026-01-08,C0001,Books,Notebook A5,1,149,delivered
+O01671,2026-05-05,C0204,Books,Data Science Basics,1,699,delivered
+O01764,2026-07-15,C0221,Home,Desk Lamp,1,1299,delivered
+O00162,2026-11-10,C0117,Books,Python 101,2,499,delivered
+O00557,2026-03-02,C0004,Books,Python 101,1,499,delivered
+O00303,2026-11-27,C0111,Clothing,Running Shoes,1,"2,999",delivered
+O00490,2026-07-28,C0199,Home,Desk Lamp,1,"1,299",delivered
+O00717,2026-09-11,C0070,Electronics,Headphones,1,"2,499",delivered
+O01453,2026-06-02,C0153,Home,Steel Bottle,1,549,delivered
+O01905,2026-07-05,C0216,Electronics,Headphones,2,2499,delivered
+O00612,2026-07-15,C0170,Electronics,Wireless Mouse,1,799,delivered
+O00705,13/08/2026,C0018,Home,Steel Bottle,2,549,delivered
+O00687,2026-05-20,C0126,Electronics,Wireless Mouse,1,799,delivered
+O00013,2026-04-11,C0238,Electronics,USB-C Hub,3,1899,delivered
+O01390,30/08/2026,C0001,Books,Python 101,1,499,delivered
+O00607,2026-12-26,C0150,Home,Steel Bottle,3,549,delivered
+O02303,2026-08-17,C0079,Books,Python 101,3,499,cancelled
+O00312,2026-08-10,C0018,Electronics,USB-C Hub,1,1899,delivered
+O02376,2026-03-26,C0085,Clothing,Cap,1,299,delivered
+O00836,2026-03-22,C0238,Books,Python 101,1,499,delivered
+O01816,2026-12-07,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00503,2026-10-27,C0287,Home,Steel Bottle,2,549,cancelled
+O01005,2026-05-20,C0001,Electronics,USB-C Hub,3,1899,delivered
+O00760,2026-04-05,C0153,Clothing,Running Shoes,1,2999,delivered
+O00910,2026-09-10,C0019,Home,Cushion Cover,2,349,delivered
+O01109,2026-04-17,C0010,Clothing,Cap,1,299,delivered
+O00703,2026-07-08,C0007,Books,Notebook A5,1,149,delivered
+O00090,2026-05-07,C0126,Clothing,Running Shoes,1,2999,delivered
+O02349,20/01/2026,C0125,Books,Notebook A5,2,149,delivered
+O01492,2026-10-17,C0002,Home,Cushion Cover,1,349,returned
+O00918,2026-05-02,C0119,Electronics,Headphones,1,2499,delivered
+O02389,2026-06-24,C0232,Home,Cushion Cover,1,349,delivered
+O01113,2026-01-13,C0014,Books,Data Science Basics,1,699,cancelled
+O01941,2026-02-17,C0001,Books,Data Science Basics,1,699,cancelled
+O02373,2026-10-28,C0015,Electronics,USB-C Hub,1,1899,delivered
+O01154,2026-03-30,C0049,Clothing,Running Shoes,3,2999,cancelled
+O02224,21/01/2026,C0019,Clothing,Cotton Kurta,1,999,delivered
+O01204,2026-04-22,C0011,Books,Data Science Basics,1,699,delivered
+O01577,2026-11-25,C0001,Books,Data Science Basics,2,699,delivered
+O02167,2026-01-27,C0202,Home,Desk Lamp,1,1299,delivered
+O02036,2026-06-23,C0002,Home,Steel Bottle,1,549,delivered
+O00323,2026-11-08,C0107,Electronics,Headphones,1,2499,delivered
+O01218,2026-03-01,C0005,Books,Python 101,1,499,delivered
+O02233,2026-11-11,C0097,Clothing,Cotton Kurta,1,999,delivered
+O01298,21/11/2026,C0138,Books,Python 101,1,499,delivered
+O00462,2026-02-09,C0299,Books,Data Science Basics,1,699,delivered
+O00109,2026-01-16,C0257,Clothing,Cap,3,299,delivered
+O02151,2026-11-29,C0014,Clothing,Running Shoes,1,2999,returned
+O00525,2026-01-05,C0001,Books,Notebook A5,1,149,delivered
+O01736,2026-08-06,C0068,Clothing,Cotton Kurta,1,999,delivered
+O01945,2026-08-02,C0043,Books,Notebook A5,1,149,cancelled
+O01652,2026-05-06,C0042,Electronics,Wireless Mouse,1,799,delivered
+O00791,2026-06-04,C0001,Home,Steel Bottle,1,549,delivered
+O00862,2026-02-03,C0132,Electronics,USB-C Hub,1,1899,delivered
+O01564,2026-04-14,C0068,Home,Steel Bottle,3,549,delivered
+O00825,2026-10-17,C0156,Home,Desk Lamp,1,1299,delivered
+O00599,2026-10-29,C0153,Electronics,Wireless Mouse,1,799,delivered
+O00242,2026-07-30,C0004,Home,Cushion Cover,1,349,delivered
+O01977,25/03/2026,C0001,Home,Desk Lamp,1,1299,delivered
+O02158,2026-03-28,C0202,Electronics,Headphones,1,2499,delivered
+O00228,2026-11-03,C0002,Electronics,Headphones,1,2499,delivered
+O00792,2026-11-27,C0284,Home,Desk Lamp,1,"1,299",delivered
+O02079,2026-05-10,C0001,Home,Desk Lamp,3,"1,299",delivered
+O01751,2026-03-28,C0001,Clothing,Cotton Kurta,1,999,delivered
+O01650,2026-10-14,C0002,Clothing,Cap,1,299,delivered
+O00494,2026-03-30,C0001,Clothing,Cap,4,299,cancelled
+O01202,2026-03-08,C0001,Books,Data Science Basics,1,699,delivered
+O01892,2026-07-03,C0012,Home,Steel Bottle,1,549,delivered
+O00452,2026-11-21,C0004,Home,Cushion Cover,1,349,delivered
+O01944,2026-10-25,C0007,Electronics,Wireless Mouse,1,799,delivered
+O01276,2026-08-20,C0002,Books,Notebook A5,1,149,delivered
+O00385,2026-10-22,C0145,Books,Data Science Basics,2,699,delivered
+O00701,02/11/2026,C0161,Home,Desk Lamp,3,1299,delivered
+O00258,2026-05-14,C0014,Home,Cushion Cover,2,349,returned
+O01031,2026-10-26,C0072,Clothing,Running Shoes,1,2999,delivered
+O00384,2026-11-13,C0056,Electronics,Wireless Mouse,1,799,delivered
+O01398,2026-02-18,C0274,Books,Data Science Basics,1,699,delivered
+O00461,2026-05-24,C0116,Home,Desk Lamp,2,1299,cancelled
+O01520,2026-11-02,C0228,Home,Steel Bottle,4,549,delivered
+O01233,2026-06-09,C0003,Books,Python 101,1,499,delivered
+O00887,2026-08-31,C0235,Electronics,Wireless Mouse,4,799,delivered
+O01726,2026-11-17,C0097,Books,Data Science Basics,2,699,cancelled
+O02103,2026-11-18,C0001,Clothing,Running Shoes,1,"2,999",delivered
+O00282,26/10/2026,C0002,Books,Notebook A5,1,149,delivered
+O00055,2026-09-23,C0225,Electronics,USB-C Hub,2,1899,delivered
+O02332,2026-07-28,C0003,Electronics,USB-C Hub,2,1899,delivered
+O01132,2026-11-12,C0065,Books,Data Science Basics,1,699,delivered
+O00617,2026-11-11,C0056,Clothing,Cap,4,299,delivered
+O00274,2026-04-11,C0001,Clothing,Cap,1,299,delivered
+O00667,01/06/2026,C0002,Books,Data Science Basics,2,699,delivered
+O01714,2026-07-11,C0208,Home,Cushion Cover,1,349,delivered
+O00849,2026-01-18,C0141,Home,Steel Bottle,1,549,delivered
+O01737,2026-06-15,C0180,Home,Cushion Cover,1,349,delivered
+O01494,2026-05-19,C0001,Clothing,Cotton Kurta,1,999,delivered
+O02337,2026-11-06,C0001,Clothing,Cap,2,299,delivered
+O00602,2026-08-12,C0002,Books,Python 101,1,499,delivered
+O02166,2026-11-29,C0058,Books,Notebook A5,2,149,delivered
+O01938,2026-02-10,C0001,Home,Desk Lamp,1,1299,delivered
+O00561,2026-11-29,C0240,Home,Cushion Cover,1,349,delivered
+O01245,2026-07-15,C0220,Clothing,Running Shoes,1,2999,returned
+O02284,2026-11-10,C0065,Home,Desk Lamp,2,1299,delivered
+O00191,2026-05-08,C0001,Books,Python 101,3,499,delivered
+O00820,10/08/2026,C0281,Home,Desk Lamp,2,1299,delivered
+O01212,2026-02-26,C0159,Books,Data Science Basics,1,699,delivered
+O01965,2026-06-17,C0001,Clothing,Running Shoes,1,"2,999",cancelled
+O00572,2026-10-23,C0071,Electronics,Headphones,1,2499,delivered
+O02094,2026-10-29,C0288,Books,Data Science Basics,2,699,delivered
+O01948,2026-08-10,C0156,Electronics,USB-C Hub,1,1899,delivered
+O00628,2026-12-23,C0001,Books,Data Science Basics,2,699,delivered
+O00291,2026-08-01,C0001,Clothing,Cap,1,299,delivered
+O00945,2026-06-03,C0001,Books,Notebook A5,1,149,delivered
+O01893,2026-07-20,C0229,Electronics,Wireless Mouse,1,799,delivered
+O01119,2026-05-28,C0153,Electronics,USB-C Hub,1,1899,delivered
+O00251,2026-09-09,C0089,Electronics,USB-C Hub,1,1899,cancelled
+O00928,2026-09-29,C0239,Home,Cushion Cover,3,349,delivered
+O00471,2026-08-20,C0076,Electronics,USB-C Hub,2,1899,delivered
+O00629,2026-03-22,C0001,Home,Desk Lamp,1,1299,delivered
+O00804,2026-11-13,C0003,Electronics,Headphones,1,2499,delivered
+O02081,20/03/2026,C0181,Clothing,Running Shoes,2,2999,cancelled
+O00858,2026-06-28,C0247,Electronics,Wireless Mouse,3,799,delivered
+O01090,2026-03-19,C0007,Electronics,USB-C Hub,1,"1,899",delivered
+O01864,30/06/2026,C0010,Home,Steel Bottle,1,549,delivered
+O00919,2026-06-23,C0001,Home,Steel Bottle,1,549,delivered
+O01391,2026-11-16,C0278,Home,Desk Lamp,2,1299,returned
+O00869,2026-01-09,C0081,Electronics,USB-C Hub,1,1899,delivered
+O01214,2026-10-07,C0298,Electronics,Headphones,1,2499,delivered
+O01050,2026-12-31,C0001,Books,Notebook A5,1,149,delivered
+O00492,2026-01-15,C0299,Home,Desk Lamp,4,1299,delivered
+O01966,2026-01-06,C0200,Electronics,USB-C Hub,2,1899,returned
+O01001,2026-11-05,C0002,Books,Notebook A5,1,149,delivered
+O00113,2026-11-28,C0003,Books,Notebook A5,3,149,delivered
+O00428,2026-11-23,C0001,Home,Steel Bottle,3,549,delivered
+O01876,2026-08-21,C0001,Clothing,Running Shoes,1,2999,delivered
+O00374,2026-04-30,C0111,Electronics,Wireless Mouse,3,799,delivered
+O02048,2026-04-04,C0254,Clothing,Cap,1,299,delivered
+O02359,2026-08-31,C0050,Clothing,Cap,1,299,delivered
+O01014,2026-04-16,C0001,Home,Desk Lamp,2,1299,delivered
+O01576,2026-10-17,C0180,Home,Steel Bottle,3,549,delivered
+O00044,2026-06-14,C0300,Home,Steel Bottle,1,549,delivered
+O02380,2026-11-10,C0116,Electronics,USB-C Hub,1,1899,delivered
+O01057,2026-01-03,C0001,Clothing,Running Shoes,1,2999,cancelled
+O00779,2026-05-23,C0001,Clothing,Cap,1,299,delivered
+O00555,2026-10-10,C0007,Books,Data Science Basics,3,699,delivered
+O01741,2026-08-03,C0003,Clothing,Running Shoes,1,2999,delivered
+O00868,2026-11-05,C0027,Electronics,USB-C Hub,1,1899,cancelled
+O00899,2026-03-12,C0161,Home,Steel Bottle,4,549,delivered
+O02311,2026-10-01,C0001,Home,Cushion Cover,1,349,delivered
+O02192,2026-04-25,C0001,Books,Data Science Basics,3,699,delivered
+O01991,10/07/2026,C0120,Home,Desk Lamp,2,1299,delivered
+O01473,2026-07-18,C0134,Books,Data Science Basics,1,699,delivered
+O02039,2026-10-26,C0001,Clothing,Cap,3,299,delivered
+O01796,2026-02-02,C0004,Books,Data Science Basics,1,699,delivered
+O01881,29/12/2026,C0056,Home,Desk Lamp,1,1299,delivered
+O00130,2026-04-15,C0123,Clothing,Running Shoes,2,2999,delivered
+O00400,2026-05-24,C0270,Clothing,Cap,1,299,delivered
+O01114,2026-11-29,C0217,Clothing,Running Shoes,1,"2,999",delivered
+O00716,06/03/2026,C0001,Clothing,Cap,4,299,delivered
+O01430,2026-09-05,C0198,Clothing,Cap,1,299,delivered
+O02173,2026-06-16,C0089,Clothing,Cap,2,299,delivered
+O02109,14/12/2026,C0124,Clothing,Cap,1,299,returned
+O01085,2026-11-08,C0084,Home,Desk Lamp,2,1299,delivered
+O01686,2026-11-29,C0046,Clothing,Cotton Kurta,1,999,cancelled
+O01769,2026-11-26,C0048,Home,Desk Lamp,1,1299,delivered
+O01343,2026-04-27,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02133,2026-02-19,C0053,Electronics,Wireless Mouse,2,799,delivered
+O00878,2026-10-15,C0036,Home,Desk Lamp,1,1299,delivered
+O02238,2026-08-30,C0099,Electronics,Wireless Mouse,3,799,delivered
+O01502,2026-10-06,C0167,Books,Python 101,1,499,delivered
+O02242,2026-12-27,C0001,Electronics,Headphones,1,"2,499",delivered
+O00099,2026-08-12,C0026,Books,Notebook A5,1,149,delivered
+O01165,2026-07-15,C0002,Electronics,Headphones,1,2499,delivered
+O00864,2026-12-26,C0219,Electronics,USB-C Hub,3,1899,delivered
+O00643,2026-08-15,C0260,Home,Cushion Cover,2,349,cancelled
+O02336,2026-10-23,C0007,Clothing,Cap,4,299,delivered
+O01724,2026-10-17,C0001,Clothing,Running Shoes,1,2999,delivered
+O01531,2026-01-06,C0042,Books,Python 101,3,499,delivered
+O01479,2026-06-10,C0184,Home,Steel Bottle,1,549,delivered
+O00660,2026-10-27,C0001,Electronics,Wireless Mouse,2,799,delivered
+O01385,2026-01-04,C0103,Clothing,Cap,1,299,delivered
+O02363,2026-12-31,C0006,Clothing,Cap,2,299,delivered
+O00987,2026-07-14,C0298,Books,Python 101,2,499,delivered
+O01125,2026-12-31,C0150,Books,Python 101,1,499,delivered
+O00531,2026-03-18,C0231,Electronics,Headphones,1,2499,delivered
+O01639,2026-10-19,C0194,Books,Data Science Basics,1,699,delivered
+O01334,2026-05-20,C0060,Books,Python 101,1,499,delivered
+O01871,2026-08-31,C0020,Home,Desk Lamp,4,"1,299",delivered
+O00183,2026-12-01,C0070,Books,Python 101,2,499,delivered
+O01917,2026-03-29,C0126,Books,Python 101,1,499,delivered
+O01178,17/01/2026,C0254,Clothing,Cap,1,299,delivered
+O00611,2026-06-26,C0213,Clothing,Running Shoes,1,"2,999",delivered
+O01166,2026-08-30,C0207,Clothing,Cotton Kurta,1,999,delivered
+O00034,26/03/2026,C0006,Books,Python 101,4,499,delivered
+O02090,2026-10-24,C0112,Electronics,Headphones,1,2499,delivered
+O00340,2026-05-06,C0066,Clothing,Cap,1,299,delivered
+O01033,2026-11-18,C0002,Home,Steel Bottle,4,549,delivered
+O01417,2026-10-19,C0001,Clothing,Cap,1,299,delivered
+O00976,2026-05-15,C0136,Books,Data Science Basics,1,699,delivered
+O02314,2026-12-22,C0287,Home,Steel Bottle,1,549,delivered
+O01353,01/12/2026,C0211,Home,Cushion Cover,2,349,delivered
+O01409,2026-03-03,C0001,Home,Desk Lamp,1,1299,delivered
+O00066,2026-11-20,C0176,Clothing,Cap,2,299,delivered
+O01840,2026-08-17,C0001,Books,Data Science Basics,1,699,delivered
+O01129,2026-10-27,C0005,Books,Notebook A5,1,149,delivered
+O00884,03/11/2026,C0126,Electronics,USB-C Hub,2,"1,899",delivered
+O02169,2026-05-19,C0224,Books,Data Science Basics,1,699,delivered
+O02046,2026-04-25,C0216,Clothing,Cap,2,299,delivered
+O00691,19/10/2026,C0258,Books,Data Science Basics,1,699,delivered
+O01253,2026-11-28,C0004,Clothing,Running Shoes,1,2999,delivered
+O02232,2026-11-03,C0004,Books,Python 101,2,499,delivered
+O00740,2026-11-13,C0228,Clothing,Running Shoes,1,2999,delivered
+O02072,2026-10-04,C0005,Electronics,USB-C Hub,1,1899,delivered
+O01192,08/08/2026,C0007,Electronics,Headphones,2,2499,delivered
+O01059,2026-11-24,C0128,Home,Steel Bottle,1,549,delivered
+O02194,2026-02-11,C0196,Books,Python 101,1,499,delivered
+O01775,2026-09-27,C0026,Electronics,Headphones,1,2499,delivered
+O01583,2026-11-16,C0117,Electronics,Wireless Mouse,1,799,delivered
+O00902,21/10/2026,C0024,Electronics,Wireless Mouse,1,799,delivered
+O01899,2026-05-29,C0243,Electronics,USB-C Hub,1,1899,delivered
+O00652,2026-07-11,C0282,Home,Steel Bottle,1,549,delivered
+O01877,2026-11-03,C0003,Books,Notebook A5,1,149,delivered
+O02246,2026-10-24,C0255,Home,Cushion Cover,1,349,delivered
+O01983,2026-02-11,C0114,Home,Desk Lamp,1,"1,299",cancelled
+O00526,2026-08-04,C0003,Clothing,Cap,1,299,delivered
+O02035,2026-08-17,C0012,Electronics,Wireless Mouse,1,799,delivered
+O01279,2026-04-09,C0194,Clothing,Cotton Kurta,3,999,delivered
+O00569,2026-09-20,C0001,Home,Desk Lamp,2,1299,delivered
+O01062,2026-06-07,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00350,2026-06-11,C0003,Clothing,Cap,1,299,delivered
+O02400,2026-12-22,C0190,Books,Python 101,2,499,delivered
+O01465,2026-11-11,C0001,Books,Notebook A5,1,149,delivered
+O00995,2026-07-29,C0240,Books,Data Science Basics,2,699,delivered
+O02200,2026-03-26,C0002,Home,Steel Bottle,1,549,delivered
+O00541,2026-11-16,C0001,Clothing,Running Shoes,1,2999,delivered
+O00972,2026-07-05,C0002,Electronics,Headphones,1,2499,delivered
+O02386,2026-09-09,C0080,Electronics,Headphones,1,2499,delivered
+O00460,2026-01-20,C0238,Electronics,USB-C Hub,2,1899,delivered
+O01387,2026-10-08,C0004,Electronics,Wireless Mouse,1,799,delivered
+O02086,2026-12-22,C0001,Electronics,Headphones,2,2499,delivered
+O02007,2026-07-29,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01705,2026-08-14,C0001,Home,Steel Bottle,1,549,delivered
+O00857,2026-11-22,C0001,Electronics,Wireless Mouse,2,799,delivered
+O02148,2026-09-26,C0187,Clothing,Cotton Kurta,1,999,delivered
+O02085,2026-04-23,C0002,Clothing,Cotton Kurta,1,999,delivered
+O01620,2026-06-05,C0300,Books,Python 101,1,499,delivered
+O00307,2026-06-06,C0165,Home,Cushion Cover,1,349,delivered
+O02053,2026-01-13,C0148,Clothing,Cotton Kurta,1,999,delivered
+O01052,2026-04-09,C0076,Home,Cushion Cover,1,349,delivered
+O00196,2026-05-17,C0242,Electronics,Wireless Mouse,1,799,delivered
+O01256,2026-11-07,C0101,Home,Steel Bottle,2,549,delivered
+O01501,2026-09-01,C0001,Books,Data Science Basics,1,699,cancelled
+O01287,2026-10-25,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00886,2026-10-02,C0083,Home,Cushion Cover,1,349,delivered
+O01318,06/01/2026,C0001,Electronics,Headphones,1,2499,delivered
+O01570,2026-09-02,C0300,Books,Notebook A5,1,149,delivered
+O01047,2026-06-26,C0198,Clothing,Cotton Kurta,2,999,delivered
+O00259,2026-07-18,C0001,Home,Desk Lamp,1,1299,delivered
+O00670,2026-11-06,C0001,Electronics,Wireless Mouse,1,799,delivered
+O00545,2026-02-17,C0001,Clothing,Cotton Kurta,2,999,delivered
+O01042,2026-02-17,C0212,Clothing,Cotton Kurta,1,999,cancelled
+O00593,2026-08-29,C0004,Home,Steel Bottle,1,549,delivered
+O00961,2026-10-18,C0085,Home,Cushion Cover,1,349,delivered
+O00657,2026-11-24,C0176,Clothing,Cap,3,299,delivered
+O01563,2026-11-14,C0298,Books,Python 101,1,499,delivered
+O00745,2026-03-31,C0001,Books,Notebook A5,1,149,delivered
+O00689,2026-05-30,C0019,Home,Cushion Cover,1,349,cancelled
+O02292,2026-11-13,C0133,Electronics,Wireless Mouse,1,799,delivered
+O01662,2026-08-21,C0265,Books,Data Science Basics,1,699,delivered
+O00554,2026-05-03,C0001,Books,Python 101,2,499,delivered
+O00470,2026-02-20,C0114,Electronics,Headphones,1,2499,delivered
+O00805,2026-05-05,C0092,Home,Cushion Cover,1,349,delivered
+O00998,2026-11-15,C0077,Clothing,Running Shoes,1,2999,delivered
+O01058,2026-05-04,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00571,2026-11-10,C0001,Books,Python 101,2,499,delivered
+O00780,2026-11-13,C0002,Home,Steel Bottle,2,549,delivered
+O02375,2026-10-10,C0217,Home,Cushion Cover,1,349,delivered
+O00621,2026-03-23,C0034,Books,Python 101,1,499,delivered
+O00180,2026-01-12,C0202,Home,Cushion Cover,1,349,delivered
+O01073,2026-06-17,C0205,Books,Data Science Basics,1,699,delivered
+O00533,2026-11-18,C0005,Electronics,Wireless Mouse,1,799,delivered
+O00706,2026-09-18,C0156,Books,Python 101,1,499,delivered
+O00748,2026-07-06,C0001,Electronics,USB-C Hub,2,1899,delivered
+O00679,2026-03-07,C0164,Electronics,Headphones,1,2499,delivered
+O01495,2026-11-13,C0001,Electronics,USB-C Hub,1,1899,delivered
+O00003,2026-08-16,C0099,Clothing,Cap,1,299,delivered
+O00275,2026-09-08,C0158,Clothing,Running Shoes,1,2999,delivered
+O02258,2026-03-11,C0001,Home,Steel Bottle,1,549,delivered
+O01395,2026-07-11,C0300,Home,Cushion Cover,1,349,delivered
+O02352,2026-05-15,C0189,Books,Python 101,4,499,delivered
+O01607,2026-05-29,C0004,Electronics,Headphones,1,2499,delivered
+O01246,2026-11-12,C0185,Clothing,Cap,1,299,delivered
+O00346,2026-11-20,C0264,Clothing,Running Shoes,2,2999,delivered
+O00826,2026-10-19,C0001,Books,Data Science Basics,1,699,delivered
+O00882,17/08/2026,C0001,Electronics,Wireless Mouse,2,799,delivered
+O00770,2026-10-01,C0003,Home,Cushion Cover,1,349,cancelled
+O00330,2026-03-04,C0260,Books,Notebook A5,1,149,delivered
+O00801,2026-11-29,C0230,Books,Notebook A5,2,149,delivered
+O01612,2026-08-17,C0002,Home,Desk Lamp,1,1299,delivered
+O01485,2026-11-26,C0018,Home,Cushion Cover,2,349,cancelled
+O00767,2026-04-08,C0068,Books,Data Science Basics,1,699,returned
+O02149,2026-12-31,C0188,Electronics,Wireless Mouse,4,799,delivered
+O00048,2026-10-18,C0019,Home,Desk Lamp,1,1299,delivered
+O00445,2026-10-21,C0092,Home,Desk Lamp,1,1299,cancelled
+O01855,23/07/2026,C0109,Clothing,Cap,1,299,cancelled
+O02301,2026-10-13,C0279,Books,Notebook A5,2,149,cancelled
+O00108,2026-06-13,C0002,Books,Data Science Basics,1,699,delivered
+O00604,2026-03-21,C0016,Books,Python 101,2,499,delivered
+O00697,2026-04-21,C0253,Electronics,USB-C Hub,1,1899,delivered
+O00777,2026-09-09,C0012,Clothing,Cotton Kurta,3,999,cancelled
+O01258,07/04/2026,C0001,Home,Cushion Cover,1,349,delivered
+O01160,2026-10-26,C0001,Clothing,Cap,1,299,delivered
+O01527,2026-04-23,C0182,Books,Notebook A5,1,149,delivered
+O01624,2026-06-23,C0086,Books,Notebook A5,4,149,delivered
+O00527,2026-04-25,C0001,Books,Notebook A5,2,149,delivered
+O01149,2026-12-16,C0001,Home,Steel Bottle,3,549,delivered
+O01829,2026-01-02,C0002,Clothing,Cap,1,299,delivered
+O01489,2026-11-18,C0217,Clothing,Running Shoes,2,2999,delivered
+O01693,2026-08-09,C0014,Electronics,Wireless Mouse,1,799,delivered
+O01789,13/10/2026,C0238,Electronics,Headphones,1,2499,delivered
+O01636,2026-04-08,C0076,Clothing,Cotton Kurta,2,999,delivered
+O01752,2026-10-06,C0001,Electronics,Wireless Mouse,1,799,returned
+O01975,19/02/2026,C0283,Electronics,Headphones,1,2499,delivered
+O00459,2026-10-19,C0099,Home,Cushion Cover,1,349,delivered
+O00909,2026-09-04,C0234,Home,Cushion Cover,1,349,delivered
+O01907,2026-06-30,C0079,Home,Desk Lamp,2,1299,delivered
+O00662,2026-08-30,C0001,Clothing,Running Shoes,2,2999,delivered
+O00020,2026-08-04,C0254,Books,Data Science Basics,1,699,delivered
+O00891,2026-11-17,C0001,Books,Notebook A5,1,149,delivered
+O02074,20/10/2026,C0005,Home,Cushion Cover,1,349,delivered
+O01733,04/06/2026,C0145,Home,Desk Lamp,1,1299,delivered
+O00344,2026-10-13,C0001,Books,Data Science Basics,1,699,delivered
+O00396,2026-04-21,C0001,Home,Cushion Cover,2,349,returned
+O01595,2026-08-12,C0234,Home,Steel Bottle,1,549,delivered
+O01523,2026-11-08,C0001,Clothing,Running Shoes,1,"2,999",delivered
+O00847,2026-02-10,C0159,Electronics,USB-C Hub,2,"1,899",delivered
+O01460,2026-11-10,C0190,Clothing,Running Shoes,2,2999,delivered
+O02006,2026-11-21,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00491,2026-02-18,C0290,Clothing,Cap,1,299,delivered
+O00887,2026-08-31,C0235,Electronics,Wireless Mouse,4,799,delivered
+O00267,2026-10-27,C0093,Home,Cushion Cover,1,349,returned
+O00383,2026-11-13,C0004,Clothing,Cap,2,299,delivered
+O01825,2026-05-20,C0186,Home,Desk Lamp,1,1299,delivered
+O00053,2026-06-07,C0148,Home,Steel Bottle,1,549,delivered
+O00141,2026-04-26,C0059,Electronics,Headphones,1,2499,delivered
+O01312,2026-03-20,C0012,Electronics,USB-C Hub,1,1899,delivered
+O00708,2026-06-01,C0027,Home,Steel Bottle,1,549,delivered
+O00597,2026-11-22,C0001,Clothing,Cap,1,299,delivered
+O02045,2026-12-16,C0012,Electronics,USB-C Hub,3,1899,delivered
+O01601,2026-02-16,C0017,Home,Desk Lamp,1,1299,delivered
+O01562,2026-05-14,C0079,Books,Python 101,1,499,delivered
+O00610,2026-05-22,C0003,Electronics,USB-C Hub,1,1899,delivered
+O01337,2026-02-15,C0262,Home,Steel Bottle,1,549,delivered
+O01537,2026-09-08,C0002,Electronics,Wireless Mouse,1,799,delivered
+O01322,2026-04-14,C0058,Home,Steel Bottle,2,549,delivered
+O01530,2026-04-27,C0241,Books,Data Science Basics,2,699,delivered
+O02322,2026-10-25,C0047,Electronics,USB-C Hub,1,"1,899",delivered
+O01681,2026-03-10,C0001,Electronics,Headphones,1,2499,delivered
+O02369,2026-07-03,C0001,Home,Cushion Cover,1,349,delivered
+O02201,2026-10-22,C0272,Electronics,USB-C Hub,2,"1,899",delivered
+O02084,2026-08-11,C0001,Electronics,Wireless Mouse,1,799,delivered
+O01541,2026-06-15,C0001,Electronics,Wireless Mouse,1,799,returned
+O01275,2026-10-12,C0091,Home,Steel Bottle,1,549,delivered
+O01582,2026-10-01,C0189,Home,Cushion Cover,1,349,delivered
+O01206,2026-05-03,C0259,Books,Notebook A5,1,149,delivered
+O00081,2026-10-20,C0011,Home,Desk Lamp,1,"1,299",delivered
+O00735,2026-10-06,C0001,Home,Steel Bottle,1,549,delivered
+O01151,2026-06-29,C0025,Electronics,USB-C Hub,2,"1,899",delivered
+O01092,2026-12-16,C0001,Books,Data Science Basics,1,699,delivered
+O00104,2026-07-15,C0001,Clothing,Cap,1,299,delivered
+O01506,2026-04-11,C0005,Home,Cushion Cover,1,349,delivered
+O00138,2026-10-25,C0008,Home,Cushion Cover,2,349,delivered
+O00151,2026-03-29,C0189,Electronics,Wireless Mouse,4,799,delivered
+O00255,2026-05-25,C0001,Books,Data Science Basics,2,699,delivered
+O00456,2026-07-30,C0103,Books,Notebook A5,1,149,returned
+O00418,2026-07-15,C0001,Clothing,Cap,1,299,delivered
+O01350,2026-09-07,C0001,Books,Notebook A5,3,149,delivered
+O00568,2026-11-10,C0043,Electronics,Wireless Mouse,1,799,delivered
+O00089,2026-10-15,C0001,Books,Python 101,1,499,delivered
+O01135,2026-02-15,C0002,Home,Steel Bottle,1,549,delivered
+O02234,2026-10-10,C0159,Books,Notebook A5,3,149,delivered
+O01156,2026-04-24,C0221,Electronics,Wireless Mouse,1,799,delivered
+O01423,2026-10-12,C0096,Clothing,Cotton Kurta,1,999,delivered
+O00269,2026-11-27,C0001,Books,Data Science Basics,3,699,delivered
+O00585,2026-11-03,C0003,Clothing,Cotton Kurta,1,999,delivered
+O02146,01/10/2026,C0136,Clothing,Cotton Kurta,1,999,delivered
+O01998,2026-10-28,C0166,Books,Python 101,1,499,delivered
+O00207,2026-01-08,C0167,Home,Steel Bottle,2,549,cancelled
+O01308,2026-12-02,C0018,Books,Notebook A5,3,149,delivered
+O00656,2026-05-22,C0288,Clothing,Running Shoes,2,2999,delivered
+O00997,2026-10-08,C0240,Home,Desk Lamp,2,1299,delivered
+O02347,2026-01-27,C0001,Electronics,Headphones,1,2499,delivered
+O01704,2026-03-19,C0001,Books,Python 101,3,499,delivered
+O01777,2026-09-09,C0016,Clothing,Running Shoes,2,2999,delivered
+O01283,2026-10-21,C0134,Home,Cushion Cover,2,349,delivered
+O01163,2026-12-19,C0211,Books,Data Science Basics,2,699,delivered
+O00163,2026-07-15,C0001,Home,Steel Bottle,1,549,delivered
+O01535,2026-06-07,C0290,Electronics,Headphones,4,2499,delivered
+O01200,2026-11-10,C0041,Electronics,Wireless Mouse,1,799,delivered
+O00446,2026-08-11,C0001,Home,Cushion Cover,1,349,delivered
+O01419,2026-01-18,C0024,Clothing,Cotton Kurta,1,999,delivered
+O00543,2026-11-02,C0260,Books,Notebook A5,1,149,delivered
+O01774,2026-10-20,C0001,Electronics,USB-C Hub,1,1899,delivered
+O01830,2026-01-09,C0004,Books,Python 101,2,499,delivered
+O01694,10/11/2026,C0005,Home,Desk Lamp,2,1299,delivered
+O00600,2026-02-12,C0177,Home,Cushion Cover,1,349,delivered
+O00085,2026-11-21,C0283,Clothing,Cap,2,299,delivered
+O00699,2026-10-29,C0001,Books,Python 101,2,499,delivered
+O01351,2026-10-17,C0208,Home,Steel Bottle,1,549,delivered
+O00787,2026-12-25,C0002,Clothing,Cotton Kurta,1,999,delivered
+O01809,2026-11-26,C0003,Books,Python 101,1,499,delivered
+O00421,2026-11-06,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02054,2026-06-03,C0001,Electronics,Headphones,2,2499,delivered
+O01431,2026-12-29,C0272,Books,Notebook A5,1,149,delivered
+O00145,2026-08-24,C0224,Home,Steel Bottle,1,549,delivered
+O00318,2026-04-05,C0043,Home,Steel Bottle,2,549,delivered
+O00118,2026-01-11,C0099,Books,Notebook A5,1,149,delivered
+O02321,2026-08-07,C0097,Electronics,Wireless Mouse,2,799,delivered
+O02089,2026-07-04,C0001,Home,Steel Bottle,1,549,cancelled
+O02297,2026-05-08,C0001,Electronics,Wireless Mouse,1,799,cancelled
+O00965,2026-10-13,C0078,Home,Desk Lamp,1,1299,delivered
+O00106,2026-04-23,C0012,Books,Data Science Basics,2,699,delivered
+O00008,2026-05-19,C0169,Electronics,USB-C Hub,1,"1,899",delivered
+O01760,2026-10-21,C0297,Books,Python 101,2,499,cancelled
+O02127,04/05/2026,C0002,Books,Data Science Basics,2,699,delivered
+O00457,2026-08-24,C0269,Home,Steel Bottle,1,549,delivered
+O01209,11/12/2026,C0011,Home,Desk Lamp,1,"1,299",delivered
+O01252,2026-04-18,C0002,Electronics,USB-C Hub,2,1899,delivered
+O01833,2026-02-12,C0074,Home,Desk Lamp,1,"1,299",delivered
+O01227,2026-11-03,C0005,Electronics,Headphones,1,"2,499",cancelled
+O01613,2026-03-18,C0005,Home,Steel Bottle,1,549,delivered
+O01593,2026-08-06,C0007,Home,Steel Bottle,1,549,delivered
+O00942,2026-04-02,C0073,Electronics,Headphones,1,2499,cancelled
+O01180,2026-11-06,C0002,Books,Data Science Basics,1,699,cancelled
+O00273,2026-11-07,C0002,Electronics,Headphones,3,2499,delivered
+O01130,2026-07-25,C0001,Electronics,Wireless Mouse,1,799,cancelled
+O00405,2026-10-25,C0112,Home,Steel Bottle,1,549,delivered
+O01538,2026-06-21,C0002,Electronics,Headphones,1,2499,delivered
+O01272,2026-10-30,C0100,Clothing,Cotton Kurta,1,999,delivered
+O02087,2026-01-23,C0015,Home,Cushion Cover,1,349,delivered
+O01184,01/06/2026,C0208,Electronics,USB-C Hub,1,"1,899",delivered
+O01278,2026-10-13,C0001,Home,Desk Lamp,2,1299,delivered
+O00960,2026-10-28,C0142,Electronics,Headphones,4,2499,delivered
+O00739,2026-06-19,C0004,Clothing,Cap,1,299,delivered
+O02106,2026-08-26,C0006,Books,Notebook A5,1,149,returned
+O01970,2026-10-25,C0024,Books,Data Science Basics,1,699,delivered
+O00524,2026-02-12,C0023,Home,Cushion Cover,2,349,delivered
+O01792,2026-10-28,C0001,Electronics,Wireless Mouse,1,799,delivered
+O02076,2026-04-15,C0236,Clothing,Cotton Kurta,1,999,delivered
+O00341,2026-06-22,C0109,Books,Python 101,1,499,delivered
+O00795,2026-10-03,C0112,Clothing,Cap,1,299,delivered
+O01910,2026-11-19,C0065,Clothing,Cap,3,299,delivered
+O01701,21/10/2026,C0003,Electronics,Wireless Mouse,1,799,delivered
+O00874,2026-08-31,C0043,Electronics,Wireless Mouse,2,799,delivered
+O02365,2026-05-19,C0016,Books,Python 101,1,499,delivered
+O01462,2026-11-29,C0007,Books,Python 101,2,499,delivered
+O01608,2026-03-19,C0001,Clothing,Cotton Kurta,1,999,delivered
+O00647,2026-11-11,C0001,Clothing,Cap,2,299,delivered
+O00718,2026-09-25,C0119,Clothing,Running Shoes,2,2999,cancelled
+O01173,05/01/2026,C0001,Books,Data Science Basics,1,699,delivered
+O01621,2026-06-21,C0003,Home,Steel Bottle,2,549,delivered
+O01133,2026-10-13,C0184,Books,Notebook A5,1,149,delivered
