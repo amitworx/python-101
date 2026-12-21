@@ -1,10 +1,11 @@
 from main import lazy_polars, with_pandas, with_polars
 
+# worked out by hand from sales.csv
 EXPECTED = {
     "Mumbai": 8895,
     "Jaipur": 5693,
     "Delhi": 2941,
-}  # worked out by hand from sales.csv
+}
 
 
 def test_both_libraries_agree(capsys):

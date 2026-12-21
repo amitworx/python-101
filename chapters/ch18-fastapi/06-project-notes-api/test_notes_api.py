@@ -91,11 +91,12 @@ def test_search_tag_and_pagination(client: TestClient) -> None:
         for n in client.get("/notes", params={"tag": "PYTHON"}).json()["items"]
     ] == ["FastAPI", "Python notes"]
     page = client.get("/notes", params={"limit": 50}).json()
+    # max_page_size=3
     assert (page["total"], page["limit"], len(page["items"])) == (
         4,
         3,
         3,
-    )  # max_page_size=3
+    )
     assert len(client.get("/notes", params={"offset": 3}).json()["items"]) == 1
 
 

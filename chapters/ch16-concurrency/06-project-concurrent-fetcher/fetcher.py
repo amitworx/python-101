@@ -82,9 +82,8 @@ class Fetcher:
             except httpx.TransportError as error:
                 result.error = f"{type(error).__name__}: {error}"
             if attempt < self.attempts:
-                await asyncio.sleep(
-                    self.backoff * 2 ** (attempt - 1)
-                )  # outside the semaphores
+                # outside the semaphores
+                await asyncio.sleep(self.backoff * 2 ** (attempt - 1))
         result.seconds = round(time.perf_counter() - start, 2)
         if self.on_result:
             self.on_result(result)
@@ -92,9 +91,8 @@ class Fetcher:
 
     async def fetch_all(self, urls: Iterable[str]) -> list[Result]:
         async with asyncio.TaskGroup() as group:
-            tasks = [
-                group.create_task(self.fetch_one(u)) for u in dict.fromkeys(urls)
-            ]  # no duplicates
+            # no duplicates
+            tasks = [group.create_task(self.fetch_one(u)) for u in dict.fromkeys(urls)]
         return [t.result() for t in tasks]
 
 

@@ -38,9 +38,8 @@ def test_ex2() -> None:
 def test_ex3() -> None:
     ex3 = load("ex3_two_sum")
     prices = [499, 250, 120, 380, 750]
-    assert (
-        ex3.two_sum_pairs(prices, 870) == ex3.two_sum(prices, 870) == (2, 4)
-    )  # 120 + 750
+    # 120 + 750
+    assert ex3.two_sum_pairs(prices, 870) == ex3.two_sum(prices, 870) == (2, 4)
     assert ex3.two_sum(prices, 10) is None
     assert ex3.two_sum([5, 5], 10) == (0, 1)
 

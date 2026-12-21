@@ -27,6 +27,7 @@ MONTHS = [
     "Nov",
     "Dec",
 ]
+# thousand rupees
 REVENUE = [
     182,
     175,
@@ -40,7 +41,7 @@ REVENUE = [
     318,
     342,
     260,
-]  # thousand rupees
+]
 
 
 def line_chart(path: Path) -> plt.Figure:

@@ -1,0 +1,2001 @@
+locality,area_sqft,bedrooms,bathrooms,age_years,distance_km,parking,price_lakh
+C-Scheme,1836,4,1,8.0,1.3,True,195.28
+Vaishali Nagar,1090,2,2,10.0,10.4,True,69.61
+Malviya Nagar,1793,3,2,6.0,5.9,True,130.0
+Vaishali Nagar,1594,3,3,,8.5,True,95.68
+Vaishali Nagar,1906,4,4,25.0,8.4,True,109.52
+Mansarovar,928,2,2,4.0,10.4,True,60.68
+Vaishali Nagar,1436,3,2,12.0,6.2,True,95.05
+Mansarovar,1809,4,2,5.0,9.2,True,119.35
+Mansarovar,1416,3,3,1.0,10.1,False,102.6
+Malviya Nagar,1613,3,2,4.0,6.3,True,137.05
+C-Scheme,2434,5,3,5.0,0.5,True,282.84
+Vaishali Nagar,1415,3,3,2.0,9.0,True,119.55
+Jagatpura,1505,3,2,20.0,13.1,True,69.99
+C-Scheme,1631,3,1,4.0,2.2,True,191.06
+Sanganer,1786,3,3,3.0,15.8,True,88.66
+Mansarovar,1122,2,2,8.0,9.4,True,57.91
+Mansarovar,1307,2,2,3.0,12.8,False,81.38
+Malviya Nagar,737,1,1,3.0,6.0,False,60.7
+Mansarovar,1606,3,3,6.0,9.9,True,100.87
+Mansarovar,972,2,1,13.0,9.4,False,59.76
+Sanganer,1791,4,1,6.0,14.8,False,63.51
+C-Scheme,1437,3,1,10.0,4.7,True,155.43
+Malviya Nagar,1267,2,2,5.0,6.3,True,109.42
+Sanganer,793,1,1,27.0,13.1,True,26.11
+Jagatpura,1183,2,2,15.0,12.9,True,53.94
+Vaishali Nagar,1485,3,2,8.0,8.0,True,115.25
+Malviya Nagar,2163,4,2,3.0,4.2,False,137.5
+Mansarovar,1670,4,3,11.0,10.0,True,93.22
+Sanganer,1602,3,1,3.0,15.8,True,80.73
+Malviya Nagar,2352,5,3,9.0,6.6,True,183.56
+Mansarovar,821,2,1,7.0,9.6,False,42.93
+Malviya Nagar,965,2,2,8.0,7.0,True,68.46
+Mansarovar,1707,3,2,5.0,9.4,True,97.57
+Malviya Nagar,777,1,1,26.0,5.4,False,44.98
+Sanganer,1126,3,3,11.0,16.6,True,40.92
+C-Scheme,1378,2,2,8.0,2.6,True,153.33
+Vaishali Nagar,1184,2,2,46.0,8.5,False,60.43
+Mansarovar,919,2,2,16.0,10.6,True,45.19
+Mansarovar,579,1,1,13.0,8.7,False,30.15
+Malviya Nagar,1567,3,3,16.0,5.9,False,101.0
+Malviya Nagar,1119,2,2,16.0,6.4,True,80.77
+Vaishali Nagar,1554,3,3,15.0,7.3,False,92.26
+Malviya Nagar,1420,2,1,11.0,5.8,True,95.61
+Mansarovar,1437,3,3,14.0,9.8,True,93.01
+Vaishali Nagar,1546,3,1,16.0,10.8,True,100.31
+Mansarovar,1594,3,2,15.0,8.4,False,90.79
+Sanganer,1847,4,3,3.0,16.5,False,84.76
+Mansarovar,1924,4,1,10.0,12.4,True,109.77
+Vaishali Nagar,1890,3,2,3.0,10.6,True,140.67
+Mansarovar,1107,2,2,8.0,10.9,False,62.59
+Jagatpura,1679,3,3,8.0,11.4,True,99.2
+Vaishali Nagar,2537,5,4,20.0,7.5,True,142.54
+Mansarovar,1578,3,3,3.0,10.2,True,107.45
+Vaishali Nagar,1179,2,2,10.0,6.9,True,80.13
+Mansarovar,1615,3,1,3.0,9.7,True,105.5
+Malviya Nagar,985,2,2,6.0,8.2,False,73.37
+Mansarovar,1436,3,1,11.0,10.8,True,80.17
+Sanganer,2043,4,2,12.0,14.1,True,73.01
+Mansarovar,1627,4,2,1.0,10.7,True,125.89
+Malviya Nagar,2069,4,3,10.0,5.4,False,128.3
+Malviya Nagar,895,2,2,8.0,6.4,True,66.85
+Jagatpura,1193,3,2,4.0,13.4,True,60.81
+Mansarovar,1012,2,2,11.0,9.4,True,59.84
+Malviya Nagar,1443,3,3,6.0,7.4,False,98.4
+Jagatpura,1757,3,3,9.0,12.6,False,85.27
+Mansarovar,2036,4,2,6.0,9.8,False,121.36
+Vaishali Nagar,1844,4,1,17.0,9.9,True,115.64
+Jagatpura,1444,3,1,8.0,13.3,True,65.85
+Mansarovar,873,1,1,11.0,8.3,True,46.68
+Mansarovar,1579,3,2,11.0,11.8,True,78.61
+Vaishali Nagar,1251,3,2,16.0,8.7,True,78.81
+C-Scheme,1987,4,3,10.0,1.9,True,223.04
+Malviya Nagar,1370,3,1,14.0,3.0,False,85.57
+Mansarovar,1575,3,3,10.0,9.4,False,97.03
+Vaishali Nagar,1175,3,3,12.0,11.3,True,74.39
+Mansarovar,2175,4,2,1.0,9.9,True,150.68
+Mansarovar,858,2,2,4.0,11.2,True,50.86
+Mansarovar,1640,3,2,20.0,9.1,True,82.32
+Vaishali Nagar,935,2,2,8.0,9.7,True,64.61
+Malviya Nagar,967,1,1,,6.9,False,68.22
+Mansarovar,765,2,2,9.0,10.5,True,53.61
+Mansarovar,1381,2,2,11.0,9.2,True,86.42
+C-Scheme,670,1,1,27.0,3.0,False,54.49
+Mansarovar,1524,3,3,1.0,12.4,True,117.31
+Vaishali Nagar,718,2,1,22.0,8.4,True,35.53
+Sanganer,940,2,2,3.0,14.6,True,45.43
+Malviya Nagar,1109,2,2,4.0,5.2,True,74.33
+Mansarovar,1218,2,2,6.0,10.3,False,70.85
+Vaishali Nagar,956,2,2,10.0,9.6,True,70.14
+Mansarovar,982,2,1,13.0,10.0,True,63.76
+Mansarovar,1223,2,1,7.0,8.6,True,77.87
+Jagatpura,1576,3,2,5.0,12.7,True,78.08
+Malviya Nagar,1743,3,3,12.0,3.7,True,129.81
+Mansarovar,1494,3,2,9.0,10.0,True,92.57
+Mansarovar,956,2,2,4.0,11.5,False,62.37
+Mansarovar,1554,3,1,2.0,7.9,True,105.01
+Sanganer,974,2,2,4.0,15.0,True,45.38
+Mansarovar,1014,2,2,4.0,11.5,True,57.47
+Mansarovar,1569,3,1,7.0,11.4,False,81.03
+C-Scheme,972,2,1,4.0,2.6,True,100.76
+Malviya Nagar,1889,4,1,,4.0,True,99.21
+Malviya Nagar,1741,3,3,3.0,4.8,False,137.3
+Vaishali Nagar,977,2,1,6.0,10.0,True,67.7
+Malviya Nagar,1126,2,2,24.0,6.1,True,59.83
+Mansarovar,1645,3,1,11.0,10.3,True,99.33
+Malviya Nagar,1174,2,1,17.0,6.5,True,76.44
+Mansarovar,1290,3,3,9.0,10.5,True,71.57
+Malviya Nagar,1551,3,2,7.0,5.3,True,118.54
+Jagatpura,1382,3,2,17.0,12.9,False,68.11
+C-Scheme,1897,4,3,3.0,2.3,True,218.25
+C-Scheme,1272,2,1,9.0,1.5,True,141.53
+Mansarovar,1283,3,2,3.0,8.1,True,84.51
+Malviya Nagar,1574,3,2,4.0,3.3,False,118.75
+Mansarovar,1237,2,2,6.0,12.2,True,81.78
+Malviya Nagar,1231,3,3,2.0,6.5,True,112.03
+Jagatpura,486,1,1,2.0,13.1,True,25.72
+Jagatpura,1577,3,3,6.0,12.6,True,80.84
+Vaishali Nagar,2091,4,3,7.0,8.7,True,131.92
+Malviya Nagar,990,2,2,13.0,4.9,True,66.03
+Vaishali Nagar,1682,3,2,4.0,9.4,True,117.35
+Jagatpura,739,2,2,8.0,11.6,True,37.35
+Malviya Nagar,1884,4,3,22.0,3.9,True,121.84
+Sanganer,1246,2,2,8.0,14.7,True,49.49
+Mansarovar,1332,3,3,4.0,9.3,True,95.25
+Sanganer,1281,2,2,4.0,13.5,True,54.05
+Malviya Nagar,1914,4,1,10.0,6.3,True,164.25
+C-Scheme,1152,2,2,4.0,2.1,True,157.8
+C-Scheme,1661,3,3,,2.8,True,161.5
+Malviya Nagar,1384,3,3,11.0,7.7,False,84.65
+Malviya Nagar,1103,2,2,13.0,5.0,True,91.46
+Sanganer,2223,4,2,1.0,12.8,True,110.62
+Sanganer,2256,5,4,15.0,15.5,True,85.1
+Vaishali Nagar,1915,4,1,7.0,8.2,True,128.68
+Mansarovar,434,1,1,4.0,10.8,True,25.1
+Malviya Nagar,2054,5,4,8.0,5.6,False,169.72
+Sanganer,1534,3,2,19.0,14.7,True,55.38
+C-Scheme,1327,3,1,2.0,0.7,True,138.39
+Mansarovar,1333,3,2,3.0,11.9,True,80.51
+Vaishali Nagar,1444,3,2,,10.6,True,91.34
+C-Scheme,1130,2,2,3.0,0.5,False,126.64
+Sanganer,1712,4,2,11.0,16.6,True,81.72
+Vaishali Nagar,1385,3,2,5.0,8.7,False,102.08
+Malviya Nagar,1132,2,2,8.0,6.2,False,84.51
+Mansarovar,982,2,1,5.0,8.7,False,55.41
+C-Scheme,1654,3,3,19.0,3.6,True,156.62
+Vaishali Nagar,1498,3,2,4.0,8.7,True,102.81
+Sanganer,1768,3,2,4.0,16.6,False,65.28
+Jagatpura,1281,3,2,33.0,11.3,True,43.6
+Malviya Nagar,2072,4,2,23.0,6.8,True,144.63
+Mansarovar,1514,3,3,6.0,9.8,False,86.13
+Jagatpura,1392,3,2,27.0,11.8,True,49.07
+Sanganer,801,2,2,3.0,15.5,True,36.05
+Malviya Nagar,1488,3,2,8.0,7.0,True,93.32
+Mansarovar,1973,4,2,14.0,13.3,True,112.98
+Vaishali Nagar,1470,3,3,13.0,9.8,True,109.86
+Mansarovar,1631,3,2,13.0,10.8,True,88.33
+Malviya Nagar,1902,4,1,29.0,6.3,True,92.73
+Malviya Nagar,1075,2,2,3.0,5.2,False,74.82
+Malviya Nagar,1950,4,1,6.0,5.9,True,145.8
+Mansarovar,2069,4,2,5.0,9.8,True,117.46
+Vaishali Nagar,1542,3,1,5.0,7.3,False,102.33
+Jagatpura,1127,2,2,7.0,11.4,False,51.73
+Jagatpura,1772,4,2,2.0,10.9,False,86.03
+Jagatpura,1034,1,1,24.0,12.1,True,34.76
+Vaishali Nagar,952,2,2,6.0,9.7,True,62.9
+C-Scheme,1645,3,3,9.0,1.8,False,168.78
+Sanganer,1159,2,2,6.0,14.3,False,49.69
+Vaishali Nagar,1168,2,2,15.0,9.5,True,74.45
+Sanganer,1622,3,2,6.0,12.8,True,71.25
+Vaishali Nagar,884,1,1,27.0,8.9,False,44.01
+Vaishali Nagar,1508,3,2,8.0,8.7,True,101.97
+Jagatpura,1229,2,1,,12.5,False,60.29
+Jagatpura,1288,2,2,23.0,11.9,False,49.1
+Malviya Nagar,1936,4,3,3.0,7.3,True,148.47
+Malviya Nagar,892,2,2,3.0,6.9,True,71.84
+Vaishali Nagar,1680,3,3,,11.6,True,122.59
+Vaishali Nagar,1051,2,2,4.0,6.8,False,74.73
+Malviya Nagar,1302,3,2,11.0,5.8,False,92.73
+Vaishali Nagar,1117,2,2,32.0,8.4,False,56.27
+Jagatpura,1493,3,3,16.0,13.5,False,59.73
+Sanganer,1742,3,3,25.0,15.9,True,60.23
+Mansarovar,1248,3,3,,9.9,True,63.41
+Vaishali Nagar,1132,2,2,14.0,9.4,False,76.28
+Vaishali Nagar,1536,3,3,7.0,7.0,True,118.23
+Malviya Nagar,425,1,1,3.0,6.1,True,36.95
+Jagatpura,1053,2,2,17.0,12.6,False,37.47
+Malviya Nagar,1410,3,3,8.0,6.1,True,129.27
+Mansarovar,1190,2,2,11.0,8.9,False,70.08
+Vaishali Nagar,1625,3,2,5.0,7.7,False,121.43
+Sanganer,1418,3,1,17.0,14.6,True,51.38
+Sanganer,901,1,1,2.0,16.4,True,41.53
+Jagatpura,1795,3,2,11.0,12.4,True,88.05
+Vaishali Nagar,1824,3,1,4.0,8.9,False,127.04
+Malviya Nagar,985,2,2,11.0,7.2,True,69.0
+Mansarovar,2264,5,2,14.0,11.2,False,132.54
+Jagatpura,2255,5,2,13.0,12.1,False,90.39
+Malviya Nagar,1696,3,2,17.0,6.8,True,141.07
+Vaishali Nagar,1228,3,2,8.0,8.9,False,76.98
+Mansarovar,2075,4,3,4.0,10.0,True,124.65
+Malviya Nagar,1529,3,2,8.0,5.3,True,105.28
+Jagatpura,1798,4,3,5.0,12.1,False,89.61
+C-Scheme,1539,3,1,13.0,1.1,True,146.37
+Mansarovar,1212,3,1,2.0,11.3,True,72.29
+Malviya Nagar,1331,3,1,6.0,7.4,True,111.7
+Jagatpura,1435,3,1,9.0,11.8,False,72.75
+Malviya Nagar,969,2,2,15.0,8.6,True,72.21
+Vaishali Nagar,1467,3,3,8.0,7.3,True,108.99
+Mansarovar,2053,4,2,2.0,9.0,True,145.02
+Mansarovar,441,1,1,11.0,7.6,False,22.2
+Vaishali Nagar,2074,4,2,15.0,9.9,True,122.8
+Sanganer,1527,3,1,6.0,14.0,True,68.33
+C-Scheme,1327,3,2,2.0,2.4,True,153.98
+Mansarovar,1739,3,3,18.0,9.2,False,78.22
+Mansarovar,1157,2,2,4.0,10.5,False,66.58
+C-Scheme,1841,3,3,7.0,1.0,False,215.62
+Jagatpura,1831,4,2,8.0,11.0,True,84.9
+Mansarovar,897,2,1,12.0,9.4,True,49.52
+Vaishali Nagar,916,2,2,16.0,10.2,True,55.26
+Jagatpura,853,1,1,9.0,13.6,True,43.32
+Jagatpura,642,1,1,6.0,14.8,False,32.12
+Mansarovar,2095,4,2,19.0,9.6,False,105.54
+Jagatpura,1635,3,3,17.0,13.2,True,76.62
+Vaishali Nagar,1636,3,1,10.0,8.5,True,122.04
+Mansarovar,2014,4,4,,11.2,False,119.46
+Malviya Nagar,1359,3,2,11.0,7.0,True,105.16
+Vaishali Nagar,1337,2,2,16.0,7.9,True,81.13
+C-Scheme,1908,3,2,12.0,1.4,False,184.64
+Mansarovar,1910,4,2,10.0,9.6,True,110.94
+Vaishali Nagar,1401,3,2,1.0,9.5,True,103.97
+Sanganer,844,1,1,3.0,15.0,True,36.85
+Sanganer,1501,3,3,3.0,14.3,True,68.2
+Sanganer,1140,2,2,12.0,13.8,True,55.08
+Malviya Nagar,1633,3,2,27.0,6.3,True,99.18
+Vaishali Nagar,1020,2,1,4.0,10.4,False,66.79
+Mansarovar,1481,3,3,26.0,7.5,True,76.65
+Mansarovar,1054,3,3,10.0,8.9,True,64.71
+Mansarovar,1958,4,2,3.0,11.0,True,137.94
+Vaishali Nagar,740,2,1,9.0,8.9,True,43.11
+Mansarovar,1150,2,2,9.0,10.6,True,77.13
+Malviya Nagar,1243,2,2,14.0,5.1,False,83.65
+Vaishali Nagar,775,1,1,4.0,7.3,True,54.44
+Mansarovar,1046,2,2,10.0,8.9,True,56.51
+Jagatpura,1830,4,1,3.0,12.9,True,88.8
+Jagatpura,1287,3,1,4.0,11.2,True,60.79
+Malviya Nagar,1993,4,3,8.0,5.6,True,150.07
+C-Scheme,1891,4,3,2.0,1.7,False,211.47
+Sanganer,978,2,2,17.0,14.2,False,38.04
+Vaishali Nagar,1608,3,1,9.0,8.5,True,107.1
+Malviya Nagar,1338,3,3,9.0,7.9,True,108.72
+Malviya Nagar,947,2,2,13.0,4.6,True,58.82
+Malviya Nagar,2672,5,2,22.0,6.9,True,147.8
+Vaishali Nagar,1944,4,1,2.0,8.6,True,162.67
+Mansarovar,1207,2,2,4.0,8.4,True,78.28
+Mansarovar,1161,2,2,6.0,11.9,True,69.67
+Jagatpura,1114,2,1,8.0,13.6,True,56.83
+Malviya Nagar,1255,3,2,,7.3,True,103.88
+Jagatpura,1387,3,2,,12.5,True,67.64
+Malviya Nagar,746,1,1,12.0,8.0,True,47.34
+Malviya Nagar,1489,3,2,17.0,5.7,True,95.78
+Malviya Nagar,1146,2,1,24.0,8.4,True,68.48
+Sanganer,2059,4,4,12.0,12.8,True,90.37
+Mansarovar,577,2,2,13.0,8.8,True,36.02
+Vaishali Nagar,1893,4,3,8.0,8.7,True,135.95
+Mansarovar,1064,2,2,17.0,9.1,True,56.53
+Jagatpura,1043,2,2,5.0,13.4,True,62.9
+Mansarovar,806,1,1,5.0,8.1,True,59.73
+Malviya Nagar,1482,3,2,,6.4,True,107.78
+Mansarovar,1352,3,1,12.0,9.7,False,74.13
+Sanganer,1744,3,2,8.0,14.5,True,80.46
+Mansarovar,1319,3,1,19.0,11.1,True,63.89
+Sanganer,1042,2,2,12.0,16.4,True,41.33
+Mansarovar,1892,4,1,8.0,10.1,True,115.4
+Vaishali Nagar,483,1,1,8.0,7.4,False,30.87
+C-Scheme,741,2,2,9.0,1.9,False,91.74
+Jagatpura,993,2,2,9.0,13.1,True,55.17
+Sanganer,1176,2,2,4.0,15.3,True,56.13
+Malviya Nagar,2004,5,2,2.0,5.9,True,171.28
+Malviya Nagar,1571,3,2,,4.1,True,125.14
+Vaishali Nagar,1856,3,3,10.0,10.2,False,112.43
+C-Scheme,1704,3,2,10.0,1.4,True,186.23
+Vaishali Nagar,1363,3,2,17.0,7.7,False,86.63
+Mansarovar,1078,2,2,13.0,9.1,True,57.85
+Vaishali Nagar,1335,3,2,27.0,10.3,True,75.11
+Mansarovar,2039,4,4,10.0,8.6,True,158.78
+Vaishali Nagar,1446,3,3,13.0,10.0,True,86.77
+Mansarovar,1455,3,2,2.0,11.8,False,95.35
+C-Scheme,1128,2,2,3.0,1.8,False,119.72
+Mansarovar,1780,3,1,8.0,8.9,True,95.05
+Mansarovar,1300,3,2,9.0,10.9,False,63.0
+Vaishali Nagar,1780,3,2,28.0,10.6,True,102.75
+Malviya Nagar,1302,3,2,12.0,6.0,True,92.65
+Mansarovar,1311,2,1,1.0,9.6,True,80.57
+Sanganer,1301,2,2,14.0,15.3,False,41.0
+Malviya Nagar,685,1,1,18.0,6.5,False,47.39
+Jagatpura,813,2,2,19.0,13.3,False,34.54
+Sanganer,648,1,1,9.0,14.7,True,29.03
+Malviya Nagar,1669,3,1,5.0,6.4,True,111.33
+Jagatpura,1605,3,2,12.0,11.2,True,64.95
+Jagatpura,1284,2,1,2.0,13.3,True,69.55
+Malviya Nagar,1425,3,3,19.0,6.4,False,96.47
+Mansarovar,1107,2,1,12.0,10.8,True,68.33
+Mansarovar,1775,3,2,17.0,9.9,False,86.63
+Jagatpura,1477,3,2,4.0,10.6,True,76.87
+Mansarovar,734,1,1,3.0,10.0,False,41.65
+Vaishali Nagar,2017,4,3,8.0,8.5,True,149.44
+Mansarovar,2734,5,2,4.0,8.1,True,161.03
+Jagatpura,1420,3,1,12.0,11.3,True,62.67
+Malviya Nagar,669,1,1,5.0,7.6,True,54.26
+Malviya Nagar,524,1,1,14.0,7.3,False,35.33
+Vaishali Nagar,1397,3,2,13.0,8.1,False,87.54
+Malviya Nagar,1408,2,2,6.0,5.3,True,120.92
+Mansarovar,1057,2,2,5.0,10.6,False,58.01
+Mansarovar,1549,3,3,6.0,9.1,True,106.09
+Sanganer,1600,3,1,14.0,15.6,True,64.82
+Mansarovar,2126,4,3,12.0,11.2,True,134.14
+Mansarovar,1416,3,1,10.0,9.3,False,82.08
+Jagatpura,1203,3,3,15.0,13.0,True,55.17
+Vaishali Nagar,1108,2,2,4.0,9.5,False,79.67
+Jagatpura,1210,3,2,14.0,13.3,False,56.7
+Vaishali Nagar,1382,3,2,20.0,9.4,True,73.77
+Vaishali Nagar,1653,3,3,6.0,9.7,True,127.82
+Vaishali Nagar,1467,3,2,8.0,8.3,True,101.24
+Mansarovar,1732,3,1,7.0,8.2,False,96.42
+Mansarovar,2033,4,2,5.0,12.5,True,126.79
+Jagatpura,1396,2,1,16.0,11.7,True,64.62
+Jagatpura,1521,3,3,1.0,12.4,True,81.72
+Jagatpura,2127,4,3,9.0,13.3,True,114.87
+Jagatpura,1543,3,1,16.0,13.1,False,52.91
+Jagatpura,1287,2,2,0.0,14.5,False,68.75
+Vaishali Nagar,1336,3,2,26.0,9.9,True,75.05
+Jagatpura,953,2,1,30.0,13.6,True,32.57
+Sanganer,1811,4,3,31.0,15.6,False,54.11
+Vaishali Nagar,1275,3,3,23.0,10.4,True,75.34
+Mansarovar,1394,3,2,7.0,9.8,False,86.85
+Jagatpura,2173,5,2,17.0,12.6,True,85.93
+Malviya Nagar,1476,2,1,6.0,3.7,True,127.7
+Malviya Nagar,1948,4,3,7.0,4.4,False,144.45
+Jagatpura,1613,3,3,2.0,12.6,False,75.13
+Vaishali Nagar,1381,2,2,13.0,9.1,True,76.89
+Sanganer,1503,4,1,8.0,13.6,True,61.32
+Jagatpura,1454,3,1,1.0,13.3,True,73.3
+Mansarovar,1910,4,1,14.0,9.1,True,113.39
+Mansarovar,916,2,2,7.0,9.8,True,55.29
+Vaishali Nagar,1263,2,2,5.0,8.7,True,85.21
+Malviya Nagar,2236,5,3,6.0,5.1,False,162.99
+Malviya Nagar,1313,2,2,4.0,6.6,True,106.94
+Malviya Nagar,914,1,1,5.0,5.7,True,68.82
+Vaishali Nagar,621,1,1,9.0,10.5,True,43.29
+Mansarovar,1652,4,1,7.0,11.8,False,95.13
+Sanganer,1254,2,2,4.0,15.6,True,59.74
+C-Scheme,1147,2,2,11.0,0.6,False,104.95
+Malviya Nagar,670,1,1,20.0,7.6,False,41.3
+Mansarovar,1440,3,3,21.0,11.3,False,62.8
+Jagatpura,2222,4,3,8.0,11.8,True,115.09
+Vaishali Nagar,1013,2,2,7.0,8.6,False,62.74
+Mansarovar,1896,4,2,13.0,11.2,True,108.35
+C-Scheme,1577,3,2,15.0,2.6,False,154.68
+Sanganer,1352,3,3,9.0,16.1,False,55.79
+Malviya Nagar,1565,3,2,5.0,7.3,False,118.56
+Jagatpura,2487,5,3,5.0,12.6,False,109.23
+Sanganer,1062,2,2,6.0,14.6,False,46.49
+Jagatpura,1766,3,3,13.0,15.2,False,62.65
+Mansarovar,1777,3,2,2.0,8.7,True,110.19
+Mansarovar,1080,2,2,32.0,8.9,True,42.1
+Vaishali Nagar,1320,3,1,11.0,8.7,True,76.76
+Mansarovar,1472,3,1,41.0,10.4,False,61.01
+Malviya Nagar,1480,3,3,7.0,6.0,True,136.21
+Malviya Nagar,2468,5,2,12.0,5.5,True,166.14
+Mansarovar,1694,3,2,11.0,11.6,False,90.74
+Vaishali Nagar,1708,3,3,9.0,10.0,True,111.87
+Malviya Nagar,1574,4,2,12.0,3.9,False,114.64
+Vaishali Nagar,1553,3,2,14.0,8.2,False,101.44
+Mansarovar,991,2,2,16.0,9.9,False,56.22
+C-Scheme,1369,2,2,0.0,1.6,True,183.14
+Jagatpura,1574,3,2,2.0,13.3,True,81.32
+Malviya Nagar,1178,2,2,12.0,5.9,True,100.14
+Malviya Nagar,1132,2,2,15.0,6.8,True,73.86
+Malviya Nagar,805,1,1,14.0,7.0,False,55.39
+Jagatpura,1946,4,1,8.0,14.6,True,100.12
+Jagatpura,2257,5,2,8.0,12.1,True,107.76
+Vaishali Nagar,2146,5,3,13.0,9.4,False,146.12
+Mansarovar,1549,3,3,6.0,10.2,False,98.89
+Malviya Nagar,1650,3,1,7.0,5.6,True,121.76
+Mansarovar,1094,2,1,4.0,10.4,False,68.55
+Malviya Nagar,1834,3,1,6.0,8.0,True,139.24
+C-Scheme,1866,4,4,6.0,0.5,False,210.84
+Vaishali Nagar,1318,3,2,4.0,9.4,True,94.37
+Mansarovar,1050,2,2,24.0,11.0,False,48.63
+C-Scheme,1412,3,2,7.0,0.5,True,158.1
+Jagatpura,1083,2,2,17.0,13.2,True,44.66
+Mansarovar,1410,3,1,5.0,8.6,False,78.19
+Mansarovar,1549,3,2,17.0,10.6,False,79.0
+Vaishali Nagar,1730,4,2,15.0,9.1,True,107.96
+Malviya Nagar,1010,2,2,10.0,4.5,False,75.63
+Mansarovar,1770,4,1,27.0,11.3,True,70.18
+C-Scheme,1657,3,3,7.0,1.4,True,211.17
+Mansarovar,807,1,1,7.0,10.4,True,46.98
+Jagatpura,2128,4,3,13.0,13.8,True,94.04
+Vaishali Nagar,1887,4,2,5.0,9.4,True,143.64
+Mansarovar,1901,4,3,9.0,9.5,False,102.54
+Vaishali Nagar,1194,2,2,18.0,10.2,True,72.07
+Vaishali Nagar,1213,2,2,2.0,8.9,True,101.32
+Malviya Nagar,1712,4,3,4.0,8.9,True,152.26
+Jagatpura,1914,4,3,2.0,13.3,False,94.14
+Vaishali Nagar,1565,3,1,8.0,8.4,False,102.83
+Vaishali Nagar,1286,3,3,30.0,8.6,False,72.62
+C-Scheme,1438,3,2,19.0,0.5,True,119.6
+C-Scheme,1716,3,2,11.0,0.5,True,188.03
+Vaishali Nagar,1832,4,1,8.0,9.1,True,121.86
+Mansarovar,1376,3,1,10.0,9.8,False,65.07
+Vaishali Nagar,901,2,1,17.0,10.0,False,47.51
+Jagatpura,1073,2,2,13.0,12.7,True,54.03
+Sanganer,1638,4,2,23.0,14.5,True,56.77
+Vaishali Nagar,350,1,1,10.0,6.8,False,19.79
+Malviya Nagar,1770,4,2,13.0,3.7,True,135.29
+Vaishali Nagar,1686,4,2,,7.0,True,118.97
+Vaishali Nagar,914,2,2,12.0,9.0,True,62.4
+Mansarovar,1519,3,2,18.0,13.5,True,80.77
+Jagatpura,1939,4,4,15.0,14.6,True,87.51
+Malviya Nagar,1049,2,1,9.0,5.1,True,83.36
+Vaishali Nagar,1042,2,2,9.0,9.7,True,76.16
+Malviya Nagar,2208,4,2,13.0,5.0,True,173.95
+Jagatpura,1654,3,1,6.0,13.7,True,82.08
+Vaishali Nagar,1227,2,2,30.0,8.1,True,62.72
+Malviya Nagar,971,2,2,8.0,7.3,True,67.61
+Malviya Nagar,1877,4,2,22.0,4.8,True,112.78
+Mansarovar,1269,2,2,16.0,9.9,True,61.87
+Sanganer,1016,2,1,8.0,15.6,True,42.97
+Vaishali Nagar,2083,4,2,3.0,9.0,False,150.86
+Vaishali Nagar,2455,5,1,9.0,8.9,False,167.54
+Mansarovar,953,2,2,3.0,10.4,True,65.09
+Mansarovar,2028,4,2,20.0,11.4,False,108.39
+Malviya Nagar,1112,2,2,15.0,6.1,True,80.29
+Vaishali Nagar,1297,2,2,10.0,10.8,True,82.58
+Sanganer,1280,3,2,10.0,14.6,True,49.01
+Vaishali Nagar,1788,4,4,4.0,8.1,True,128.21
+Mansarovar,1362,3,3,2.0,9.5,True,99.7
+Vaishali Nagar,761,1,1,32.0,9.5,True,33.58
+Sanganer,1170,2,2,7.0,13.4,True,54.53
+Vaishali Nagar,982,2,2,3.0,8.0,True,78.83
+Mansarovar,991,2,2,6.0,9.8,True,64.27
+Malviya Nagar,1136,2,2,27.0,6.5,True,62.82
+Malviya Nagar,1740,4,1,9.0,3.3,True,125.02
+Mansarovar,1096,2,2,8.0,10.9,True,67.23
+Vaishali Nagar,1193,2,1,23.0,7.4,False,64.28
+Sanganer,1760,4,2,7.0,17.4,True,76.58
+Mansarovar,1148,2,2,5.0,9.6,True,78.83
+Malviya Nagar,2351,5,4,10.0,8.0,False,162.96
+Mansarovar,1138,2,2,31.0,10.2,True,48.59
+C-Scheme,1658,3,3,3.0,1.7,False,205.98
+C-Scheme,1099,2,2,13.0,2.7,True,111.54
+Vaishali Nagar,1058,2,2,5.0,9.5,False,75.22
+Malviya Nagar,963,2,2,11.0,4.9,False,61.78
+Malviya Nagar,1788,4,3,17.0,5.8,True,118.71
+Sanganer,1094,2,2,26.0,14.7,True,34.66
+Malviya Nagar,1109,2,2,20.0,4.4,True,74.74
+Malviya Nagar,1180,2,2,6.0,4.0,False,84.38
+C-Scheme,1144,2,2,5.0,1.9,False,127.5
+Vaishali Nagar,1150,2,1,16.0,8.6,True,72.96
+Malviya Nagar,1346,3,3,12.0,7.5,True,96.7
+Malviya Nagar,1101,2,1,6.0,5.7,True,90.65
+Vaishali Nagar,2056,4,2,6.0,7.6,True,139.98
+Malviya Nagar,1696,3,2,17.0,6.2,True,121.19
+Malviya Nagar,2020,4,2,9.0,7.1,False,150.03
+Mansarovar,2254,5,3,12.0,9.6,True,131.01
+Malviya Nagar,1288,3,3,7.0,6.4,True,104.29
+Jagatpura,1482,3,1,,14.2,True,74.53
+Vaishali Nagar,1921,4,3,20.0,8.0,True,109.28
+Vaishali Nagar,1046,2,1,,8.1,True,88.17
+Sanganer,1671,3,2,8.0,14.5,True,76.47
+Sanganer,1242,3,2,11.0,14.6,False,47.09
+Vaishali Nagar,1658,3,1,2.0,10.6,True,112.44
+Malviya Nagar,1530,3,2,3.0,5.8,True,111.67
+Vaishali Nagar,1535,3,2,12.0,10.2,False,98.02
+Malviya Nagar,1600,3,3,3.0,6.1,True,108.64
+Malviya Nagar,624,1,1,13.0,5.4,True,47.23
+Mansarovar,2258,4,3,,10.2,True,140.64
+Jagatpura,1676,3,3,23.0,12.2,False,76.05
+C-Scheme,761,1,1,3.0,3.2,True,95.13
+Jagatpura,1940,4,2,10.0,13.1,True,96.15
+Jagatpura,1977,4,1,4.0,12.1,True,99.44
+Mansarovar,2164,4,3,12.0,11.1,True,116.17
+Malviya Nagar,1364,3,2,3.0,5.8,True,116.66
+Jagatpura,1672,3,2,11.0,13.4,True,78.15
+Sanganer,1703,3,3,17.0,14.8,False,61.21
+C-Scheme,1699,3,3,11.0,1.8,True,181.63
+Vaishali Nagar,1440,3,2,10.0,9.6,True,102.38
+Malviya Nagar,1106,2,2,7.0,3.0,False,77.93
+Vaishali Nagar,1409,3,2,2.0,6.8,True,100.8
+Sanganer,1283,3,2,4.0,14.4,True,56.66
+Jagatpura,1413,3,3,19.0,12.4,True,55.54
+Vaishali Nagar,1718,3,3,11.0,8.2,True,111.32
+Mansarovar,1246,3,2,0.0,11.5,True,72.89
+Malviya Nagar,1954,3,2,11.0,5.6,False,129.55
+C-Scheme,1886,4,2,1.0,1.9,True,226.93
+Jagatpura,1113,2,2,5.0,12.7,True,69.02
+Jagatpura,870,2,1,1.0,13.2,True,46.05
+Vaishali Nagar,2487,5,2,22.0,8.6,True,152.98
+Malviya Nagar,996,2,2,5.0,6.6,True,71.69
+Jagatpura,1480,3,3,2.0,11.7,True,79.31
+Jagatpura,1723,3,2,5.0,14.4,True,95.38
+Mansarovar,1899,4,4,7.0,8.9,True,118.2
+C-Scheme,2220,5,2,5.0,2.1,False,252.63
+Malviya Nagar,1883,4,3,11.0,6.5,True,150.3
+Malviya Nagar,999,2,2,10.0,7.9,True,62.36
+Malviya Nagar,948,2,2,16.0,5.7,False,59.8
+Mansarovar,1892,4,2,3.0,10.0,True,126.38
+Malviya Nagar,1859,4,2,29.0,4.2,True,111.87
+Vaishali Nagar,1854,4,2,14.0,10.4,False,116.66
+Sanganer,595,1,1,19.0,15.2,False,18.74
+Vaishali Nagar,1129,2,2,6.0,9.5,True,83.52
+Vaishali Nagar,1147,3,3,17.0,8.4,False,68.52
+Sanganer,1209,2,1,2.0,15.8,False,54.36
+C-Scheme,1261,2,2,0.0,2.0,True,148.56
+Malviya Nagar,2006,4,2,21.0,5.5,True,113.49
+Mansarovar,1266,2,1,14.0,10.8,False,58.71
+Mansarovar,1788,4,2,30.0,12.5,True,67.71
+Mansarovar,2055,4,1,9.0,7.3,True,144.61
+Mansarovar,1504,3,3,9.0,9.7,True,86.46
+Mansarovar,1655,3,1,2.0,11.5,False,95.96
+Jagatpura,1718,4,1,27.0,12.1,True,61.48
+Mansarovar,1083,2,1,3.0,10.1,False,63.88
+Malviya Nagar,1300,3,2,25.0,7.4,True,92.41
+Malviya Nagar,1591,3,2,3.0,7.4,True,146.71
+Malviya Nagar,680,1,1,6.0,7.1,False,52.53
+Malviya Nagar,1196,2,2,5.0,5.0,True,96.8
+C-Scheme,1719,3,3,6.0,0.8,True,221.89
+Jagatpura,1807,4,2,7.0,14.3,True,92.47
+Mansarovar,1737,3,3,,9.8,True,106.15
+Malviya Nagar,1500,3,2,3.0,5.4,True,122.69
+Mansarovar,1103,2,1,10.0,9.3,False,63.11
+Mansarovar,1722,3,2,15.0,9.2,True,90.7
+Jagatpura,1617,3,3,6.0,10.7,True,84.69
+Jagatpura,1488,3,2,17.0,12.7,False,70.43
+Malviya Nagar,1869,4,2,4.0,6.5,False,157.34
+Mansarovar,781,1,1,13.0,12.0,True,43.9
+Sanganer,1918,4,1,14.0,14.2,True,70.43
+Malviya Nagar,1642,3,1,2.0,4.7,True,137.5
+Vaishali Nagar,1471,3,2,14.0,8.2,True,86.64
+Mansarovar,1861,4,3,2.0,9.2,True,114.7
+Jagatpura,1347,2,2,6.0,12.1,True,68.77
+Malviya Nagar,1264,2,2,1.0,2.3,True,99.71
+Mansarovar,1435,3,3,8.0,10.4,False,95.37
+Malviya Nagar,1597,3,2,5.0,7.7,True,118.23
+Malviya Nagar,2011,4,2,7.0,5.5,False,150.5
+Jagatpura,1436,2,2,8.0,13.5,False,65.01
+Malviya Nagar,1415,3,1,4.0,10.0,False,116.77
+Mansarovar,1398,3,3,22.0,9.8,True,61.57
+Sanganer,993,2,1,13.0,13.4,True,40.47
+Jagatpura,1088,3,3,6.0,14.4,True,58.67
+Sanganer,1166,2,2,5.0,14.4,False,50.47
+Vaishali Nagar,1633,4,2,11.0,9.6,True,102.31
+Mansarovar,820,2,1,8.0,11.8,False,45.9
+Vaishali Nagar,1986,4,4,25.0,10.5,True,117.35
+Jagatpura,1454,3,2,15.0,11.5,True,68.68
+Mansarovar,1509,3,2,15.0,8.5,False,70.49
+Vaishali Nagar,1814,4,2,5.0,9.6,True,116.21
+Vaishali Nagar,1661,3,3,6.0,10.4,True,136.89
+Malviya Nagar,1057,2,2,8.0,5.0,False,84.11
+Mansarovar,610,1,1,25.0,8.0,True,30.36
+C-Scheme,1607,3,3,12.0,2.5,True,180.79
+C-Scheme,1457,2,1,,1.4,False,131.11
+Malviya Nagar,1425,3,2,6.0,5.5,True,104.79
+Jagatpura,1702,3,2,10.0,14.9,False,72.8
+C-Scheme,1567,3,3,6.0,1.9,True,162.31
+C-Scheme,1350,2,2,4.0,1.6,True,181.54
+Vaishali Nagar,1768,4,3,12.0,9.8,False,114.94
+Vaishali Nagar,1781,4,1,5.0,9.6,True,134.76
+Malviya Nagar,1287,3,1,24.0,7.3,True,65.43
+Sanganer,2089,5,2,5.0,15.3,True,91.56
+Malviya Nagar,1068,2,1,8.0,6.1,True,86.91
+Malviya Nagar,2265,5,2,9.0,5.6,True,171.7
+Sanganer,1317,3,2,5.0,16.1,True,54.75
+Malviya Nagar,1962,4,3,9.0,7.6,True,140.06
+Malviya Nagar,934,2,2,5.0,5.8,True,80.96
+Malviya Nagar,1931,4,2,6.0,5.0,True,158.79
+Vaishali Nagar,1623,3,3,7.0,10.8,True,100.18
+Mansarovar,522,1,1,5.0,8.6,False,27.52
+Malviya Nagar,1220,2,2,8.0,3.3,False,98.48
+C-Scheme,2312,4,2,14.0,0.5,True,211.63
+Malviya Nagar,1033,2,2,5.0,4.8,True,84.49
+Mansarovar,1376,3,2,7.0,10.4,True,82.21
+Vaishali Nagar,1770,4,4,4.0,10.6,True,133.74
+Jagatpura,1534,3,1,6.0,12.6,True,71.88
+Mansarovar,1296,2,1,13.0,9.6,True,65.97
+Mansarovar,1493,3,2,29.0,10.4,True,73.54
+Sanganer,1315,2,2,23.0,16.1,False,39.58
+Vaishali Nagar,1550,3,2,6.0,9.5,True,114.47
+Mansarovar,1420,3,2,15.0,8.1,True,76.62
+Mansarovar,1628,3,3,6.0,8.8,True,109.27
+Vaishali Nagar,2229,4,1,3.0,11.0,True,143.49
+Malviya Nagar,1903,3,3,5.0,4.8,False,139.69
+Vaishali Nagar,1452,3,2,20.0,8.0,True,79.35
+Vaishali Nagar,1966,4,2,4.0,10.9,False,133.59
+Jagatpura,1483,3,2,7.0,12.6,True,71.46
+Mansarovar,1726,4,3,22.0,10.9,True,88.17
+Malviya Nagar,1054,2,2,14.0,7.4,True,78.83
+Vaishali Nagar,2424,5,4,3.0,9.7,True,172.93
+Vaishali Nagar,1940,4,2,2.0,9.5,True,135.55
+Vaishali Nagar,1469,3,2,10.0,6.8,True,97.25
+Jagatpura,1055,2,2,5.0,11.9,True,51.54
+Sanganer,930,1,1,11.0,14.3,False,40.07
+Malviya Nagar,764,1,1,9.0,7.4,True,55.61
+Mansarovar,1271,2,1,13.0,11.1,True,66.83
+Jagatpura,1087,2,2,8.0,11.1,True,55.45
+Vaishali Nagar,1035,2,2,5.0,9.9,True,64.76
+Vaishali Nagar,1207,2,2,,10.2,True,54.43
+Jagatpura,1450,3,2,3.0,13.8,True,75.87
+Mansarovar,1794,4,2,19.0,8.3,True,82.66
+Vaishali Nagar,1612,3,3,20.0,9.8,False,84.84
+Vaishali Nagar,2087,4,2,4.0,10.8,True,147.26
+Mansarovar,2161,4,4,3.0,10.0,False,141.09
+Sanganer,2124,5,1,6.0,17.2,True,87.47
+Malviya Nagar,1688,3,1,12.0,6.7,True,108.09
+C-Scheme,1125,2,2,6.0,2.0,True,142.63
+Mansarovar,945,2,1,2.0,12.4,True,65.53
+Mansarovar,1010,2,2,6.0,10.4,True,56.9
+Jagatpura,1583,3,2,6.0,12.4,True,70.95
+Vaishali Nagar,1788,4,3,20.0,9.3,True,112.05
+Vaishali Nagar,1364,3,3,6.0,9.1,True,91.27
+Malviya Nagar,1689,4,2,11.0,6.3,False,102.11
+C-Scheme,1547,3,2,7.0,0.7,True,181.85
+Vaishali Nagar,1104,2,2,3.0,9.4,False,71.1
+Sanganer,1420,3,2,22.0,14.9,True,45.68
+Malviya Nagar,2176,4,1,10.0,8.8,True,142.94
+Vaishali Nagar,1945,4,1,19.0,10.4,True,103.36
+Vaishali Nagar,1536,3,2,3.0,10.3,False,107.28
+Mansarovar,2437,5,2,14.0,9.5,True,143.78
+Malviya Nagar,1501,3,3,11.0,6.2,True,105.67
+C-Scheme,1882,4,1,3.0,2.1,False,247.61
+C-Scheme,984,2,1,47.0,0.5,True,79.68
+Sanganer,1092,2,2,3.0,15.6,False,49.18
+Vaishali Nagar,1176,2,2,1.0,9.3,True,93.56
+C-Scheme,1205,2,1,12.0,0.6,True,136.34
+Mansarovar,2045,4,2,9.0,9.7,True,105.86
+Mansarovar,1118,2,1,9.0,9.7,True,61.96
+C-Scheme,2467,5,2,10.0,0.5,True,276.78
+Malviya Nagar,1841,4,3,8.0,5.7,True,161.97
+Vaishali Nagar,1208,2,2,4.0,9.5,True,82.32
+Mansarovar,1516,3,2,8.0,9.6,True,90.55
+C-Scheme,743,2,2,2.0,2.5,False,84.16
+C-Scheme,1073,2,1,9.0,0.5,True,110.06
+Sanganer,1107,2,2,6.0,15.8,True,43.99
+Malviya Nagar,1029,2,2,2.0,4.4,True,92.34
+Jagatpura,1082,2,2,18.0,12.5,True,53.45
+Mansarovar,1009,2,2,4.0,11.2,True,66.65
+Malviya Nagar,1463,3,1,3.0,6.3,True,119.09
+C-Scheme,1807,3,2,3.0,2.6,False,252.97
+Mansarovar,1133,2,2,,10.1,True,66.35
+Jagatpura,1528,3,2,2.0,13.5,True,87.94
+Jagatpura,1184,2,2,16.0,12.5,True,58.77
+Jagatpura,1075,2,1,8.0,14.5,True,59.33
+Jagatpura,829,1,1,11.0,13.5,False,38.84
+Mansarovar,1389,3,2,17.0,11.2,True,72.46
+Vaishali Nagar,1574,3,3,24.0,8.6,False,69.19
+Vaishali Nagar,1179,3,2,5.0,7.3,False,98.77
+Vaishali Nagar,1842,4,3,12.0,7.9,True,132.16
+Mansarovar,675,2,2,1.0,9.2,True,41.72
+Mansarovar,2508,5,2,13.0,9.4,True,131.23
+Vaishali Nagar,1090,2,2,9.0,10.1,False,71.92
+Vaishali Nagar,1069,2,2,27.0,6.7,True,54.26
+Jagatpura,792,1,1,2.0,13.1,True,40.66
+Malviya Nagar,1627,3,3,7.0,6.2,True,125.33
+Mansarovar,1891,4,2,8.0,12.1,True,99.59
+Mansarovar,1356,2,1,6.0,12.5,True,78.08
+Mansarovar,850,2,2,10.0,9.6,True,47.27
+Mansarovar,1139,2,2,9.0,10.0,True,71.95
+Mansarovar,1291,2,2,2.0,9.4,True,86.4
+Vaishali Nagar,1886,4,2,4.0,8.7,True,148.99
+Mansarovar,1803,4,3,9.0,9.1,True,117.92
+Vaishali Nagar,1738,4,2,15.0,9.6,True,110.41
+Mansarovar,1047,2,1,2.0,9.1,True,78.67
+Malviya Nagar,2001,4,1,8.0,7.8,True,161.92
+Jagatpura,2444,5,2,4.0,11.5,True,136.29
+Vaishali Nagar,1644,3,2,7.0,9.2,True,118.39
+C-Scheme,1047,2,1,21.0,1.7,False,91.45
+Mansarovar,852,2,2,10.0,7.8,True,49.14
+Jagatpura,2098,4,1,11.0,12.9,True,85.4
+Sanganer,1089,2,2,4.0,15.4,False,46.32
+Mansarovar,1908,4,1,2.0,9.8,False,118.08
+Sanganer,1385,3,2,9.0,14.8,True,57.37
+Vaishali Nagar,1328,2,2,2.0,8.7,False,92.72
+Vaishali Nagar,1624,3,1,8.0,7.0,True,110.91
+Sanganer,1987,4,2,17.0,14.0,True,71.94
+Vaishali Nagar,1997,4,1,10.0,9.1,True,135.15
+Mansarovar,1585,3,3,3.0,10.7,True,102.35
+Vaishali Nagar,854,2,2,7.0,10.0,True,64.5
+Malviya Nagar,1513,3,2,11.0,4.3,False,97.87
+Vaishali Nagar,2172,4,1,6.0,10.3,True,149.17
+Mansarovar,1214,2,1,14.0,9.0,True,68.64
+Sanganer,2233,4,1,10.0,14.4,True,81.71
+Malviya Nagar,1270,2,2,2.0,6.1,True,89.77
+Malviya Nagar,2182,5,3,14.0,4.7,True,159.56
+Vaishali Nagar,975,2,2,11.0,9.5,True,62.75
+C-Scheme,994,2,2,2.0,2.9,True,114.49
+Vaishali Nagar,1167,2,1,17.0,9.1,False,67.63
+Vaishali Nagar,2432,5,4,6.0,7.0,False,190.14
+Vaishali Nagar,1989,3,2,,9.7,False,122.31
+Vaishali Nagar,1040,2,2,1.0,10.3,True,83.74
+Malviya Nagar,1789,4,4,8.0,5.6,True,128.66
+Vaishali Nagar,1126,2,2,11.0,9.4,True,78.88
+Mansarovar,1533,3,2,18.0,9.7,True,77.7
+Vaishali Nagar,2611,5,2,4.0,9.2,True,205.1
+Vaishali Nagar,1185,2,2,4.0,9.0,True,87.88
+C-Scheme,555,1,1,8.0,1.4,False,48.05
+Vaishali Nagar,1202,2,1,8.0,9.5,True,88.22
+Vaishali Nagar,1274,3,2,12.0,9.9,True,85.51
+Mansarovar,1427,3,2,17.0,8.4,False,59.85
+Mansarovar,1769,4,2,2.0,9.4,True,112.16
+Vaishali Nagar,1729,3,2,10.0,9.3,False,112.39
+Mansarovar,1367,2,1,3.0,11.6,True,94.41
+Mansarovar,990,2,2,1.0,6.7,False,59.67
+Mansarovar,1463,3,1,6.0,10.0,True,83.88
+Jagatpura,2068,4,2,2.0,12.4,False,102.45
+Sanganer,928,2,2,5.0,14.5,False,40.88
+Sanganer,1279,2,2,2.0,16.7,True,58.63
+Jagatpura,1011,2,2,16.0,13.4,True,45.93
+Vaishali Nagar,2008,4,1,5.0,9.2,True,156.61
+Mansarovar,1276,2,2,29.0,8.7,True,60.94
+Mansarovar,2403,5,3,11.0,10.1,False,142.78
+Jagatpura,1451,3,2,9.0,12.5,False,81.7
+Malviya Nagar,1753,4,1,16.0,6.5,True,111.28
+Mansarovar,1508,3,1,12.0,9.4,True,86.96
+Malviya Nagar,1068,2,2,20.0,7.0,False,68.98
+Malviya Nagar,2333,4,3,11.0,5.9,True,167.0
+Sanganer,1305,3,2,8.0,16.9,False,57.68
+Vaishali Nagar,2311,5,2,15.0,9.4,False,156.58
+Mansarovar,1086,2,2,7.0,9.0,True,66.63
+Jagatpura,1450,3,2,4.0,15.7,True,67.27
+Jagatpura,861,1,1,22.0,13.3,True,38.72
+Vaishali Nagar,1546,3,2,2.0,11.0,False,120.35
+Jagatpura,1540,3,2,10.0,12.2,True,79.98
+Vaishali Nagar,1569,3,2,5.0,8.3,False,114.7
+Malviya Nagar,931,2,2,3.0,4.6,True,75.15
+Sanganer,1480,3,2,4.0,17.3,True,67.48
+Malviya Nagar,518,1,1,9.0,5.2,False,40.09
+Sanganer,1031,2,2,,14.8,True,41.11
+Malviya Nagar,1497,3,2,3.0,6.2,True,109.75
+Mansarovar,933,2,2,14.0,10.4,False,44.1
+C-Scheme,1627,3,2,8.0,0.6,True,194.8
+Jagatpura,1166,2,2,4.0,13.2,True,58.71
+Malviya Nagar,1601,3,2,13.0,5.7,False,92.63
+Sanganer,1479,3,3,9.0,15.8,False,57.29
+C-Scheme,1295,3,2,11.0,3.0,True,144.49
+Mansarovar,1442,2,2,7.0,11.2,True,91.7
+Mansarovar,692,1,1,31.0,10.7,False,27.69
+Vaishali Nagar,1753,4,2,2.0,11.6,True,132.65
+Mansarovar,1380,3,3,4.0,9.6,True,93.59
+Vaishali Nagar,1421,3,1,21.0,9.1,True,70.45
+Jagatpura,1532,3,2,14.0,11.5,True,71.36
+Jagatpura,676,1,1,10.0,13.5,True,34.05
+Vaishali Nagar,1713,3,1,30.0,9.1,True,67.77
+Vaishali Nagar,1366,2,2,15.0,7.3,True,92.9
+Mansarovar,1529,3,2,7.0,9.6,True,95.88
+Jagatpura,1047,2,2,4.0,13.7,False,51.66
+Malviya Nagar,1847,4,2,3.0,5.1,True,162.78
+Vaishali Nagar,1396,2,1,40.0,8.6,True,72.01
+Mansarovar,1823,4,3,7.0,11.4,False,102.53
+Sanganer,1228,2,2,14.0,15.3,False,43.51
+Vaishali Nagar,998,2,2,22.0,9.3,True,47.96
+Mansarovar,1124,2,2,4.0,11.3,True,77.13
+Mansarovar,1581,3,2,5.0,11.6,True,93.3
+Vaishali Nagar,1691,3,3,45.0,11.1,True,83.76
+Vaishali Nagar,1032,2,2,13.0,8.2,True,69.92
+Mansarovar,733,2,2,21.0,11.6,True,38.5
+Jagatpura,1506,3,3,9.0,14.8,True,72.62
+Vaishali Nagar,1189,3,2,9.0,9.6,True,81.24
+Malviya Nagar,2451,5,3,6.0,6.0,False,177.75
+Sanganer,1053,2,1,20.0,15.5,True,36.01
+Vaishali Nagar,496,1,1,31.0,7.2,True,23.07
+Sanganer,1337,2,2,3.0,16.0,False,52.14
+Vaishali Nagar,1766,3,2,10.0,7.8,True,119.79
+Mansarovar,1985,4,3,3.0,11.5,True,146.6
+Vaishali Nagar,1154,2,2,5.0,6.3,True,79.91
+Vaishali Nagar,1401,3,2,4.0,6.5,True,119.49
+Vaishali Nagar,2591,5,4,2.0,9.6,True,196.72
+C-Scheme,1524,3,2,23.0,0.5,True,136.06
+Sanganer,2015,4,2,6.0,15.6,True,94.63
+Sanganer,1383,3,3,5.0,14.8,True,70.02
+Malviya Nagar,1551,3,3,30.0,5.5,False,78.79
+Sanganer,1333,2,2,20.0,15.7,True,50.01
+Sanganer,2132,4,3,,12.9,True,84.57
+Sanganer,842,1,1,4.0,15.8,True,34.03
+Mansarovar,1564,3,2,7.0,9.3,True,88.02
+Vaishali Nagar,887,1,1,14.0,8.0,True,56.06
+Sanganer,925,2,2,4.0,14.1,False,39.73
+Malviya Nagar,1600,3,3,3.0,5.8,True,125.08
+Malviya Nagar,1434,2,2,12.0,6.6,True,93.95
+C-Scheme,1301,3,3,7.0,1.0,True,179.76
+C-Scheme,1886,4,2,5.0,1.1,True,239.6
+Jagatpura,737,1,1,5.0,13.0,True,40.16
+Malviya Nagar,1378,3,3,12.0,6.1,True,103.0
+Jagatpura,1004,2,2,7.0,11.8,True,53.7
+Mansarovar,1853,4,2,6.0,10.6,True,104.53
+Mansarovar,1372,3,3,16.0,10.6,False,78.84
+Jagatpura,1773,3,2,2.0,15.2,True,88.35
+Vaishali Nagar,2260,4,2,26.0,8.0,True,128.35
+Mansarovar,1711,4,1,18.0,11.8,True,94.72
+Mansarovar,1424,3,3,11.0,9.5,False,77.3
+Mansarovar,2314,5,2,17.0,11.2,False,125.5
+Jagatpura,997,2,1,7.0,13.2,True,50.72
+Jagatpura,1443,3,3,2.0,13.0,False,74.31
+Mansarovar,1398,2,1,6.0,9.1,True,77.13
+Jagatpura,664,1,1,2.0,13.8,True,36.49
+Sanganer,605,2,1,2.0,14.5,True,27.24
+C-Scheme,1621,3,2,13.0,2.0,False,167.34
+Malviya Nagar,2002,4,3,9.0,5.6,True,142.54
+Vaishali Nagar,1068,2,2,2.0,7.8,False,84.46
+Malviya Nagar,879,2,2,3.0,6.6,False,73.11
+Mansarovar,1164,2,2,12.0,10.8,False,61.82
+C-Scheme,709,1,1,9.0,1.8,True,72.15
+Sanganer,2070,4,3,13.0,14.3,False,90.16
+Jagatpura,1621,3,1,7.0,14.7,True,82.4
+Mansarovar,803,1,1,18.0,8.9,True,41.76
+Jagatpura,592,1,1,12.0,13.3,True,23.13
+Mansarovar,778,1,1,3.0,11.6,True,45.0
+Mansarovar,1279,3,2,22.0,10.6,True,60.31
+Vaishali Nagar,724,1,1,6.0,9.7,True,49.7
+Jagatpura,1612,3,3,13.0,10.5,False,69.01
+Sanganer,1011,2,2,22.0,13.5,True,33.4
+Sanganer,1543,3,3,7.0,15.1,True,76.23
+Jagatpura,1719,4,3,2.0,10.7,True,96.25
+Jagatpura,2141,4,4,15.0,14.8,True,100.38
+Vaishali Nagar,1933,4,2,13.0,10.3,True,120.15
+Jagatpura,1001,2,2,10.0,15.1,True,49.98
+Sanganer,618,1,1,16.0,17.6,True,24.18
+Sanganer,934,2,2,10.0,14.7,True,36.85
+Jagatpura,2030,4,2,5.0,13.6,False,98.05
+Mansarovar,1325,3,1,4.0,11.4,True,83.65
+C-Scheme,1274,3,3,17.0,2.4,True,126.67
+C-Scheme,809,1,1,5.0,3.2,False,75.31
+Mansarovar,2288,5,2,11.0,7.0,True,127.48
+Jagatpura,1607,3,2,17.0,13.7,True,81.62
+Vaishali Nagar,1505,3,2,15.0,8.5,True,96.93
+Mansarovar,1392,2,2,5.0,10.7,False,89.82
+Vaishali Nagar,1293,2,1,7.0,5.3,False,80.4
+Jagatpura,1239,3,2,10.0,14.3,True,61.34
+Vaishali Nagar,635,1,1,18.0,10.5,False,32.06
+Sanganer,1862,4,2,9.0,15.5,True,77.97
+C-Scheme,1051,2,2,36.0,1.0,True,88.55
+Vaishali Nagar,1786,3,2,3.0,7.9,True,134.12
+Malviya Nagar,1128,2,2,7.0,7.6,False,78.34
+Vaishali Nagar,1375,3,2,5.0,9.9,False,92.19
+Malviya Nagar,1933,4,3,4.0,6.8,True,175.04
+Malviya Nagar,1604,3,3,13.0,4.7,True,124.3
+Sanganer,1173,2,1,30.0,12.9,False,36.04
+Vaishali Nagar,1507,3,3,7.0,8.8,True,111.0
+C-Scheme,758,1,1,6.0,1.2,True,78.18
+Vaishali Nagar,1156,2,2,4.0,7.3,True,94.42
+Jagatpura,1681,3,3,14.0,12.7,True,72.29
+Vaishali Nagar,2300,4,3,1.0,6.6,True,166.83
+Sanganer,1968,3,2,8.0,16.7,True,85.17
+Vaishali Nagar,1144,2,2,5.0,9.2,False,78.98
+Sanganer,2291,5,4,9.0,14.2,True,111.12
+C-Scheme,1636,3,2,10.0,0.5,False,169.07
+Jagatpura,1975,4,1,17.0,11.7,True,77.83
+Jagatpura,1411,3,1,7.0,12.7,True,65.87
+Malviya Nagar,1398,3,2,4.0,5.8,True,115.73
+Vaishali Nagar,1805,3,2,3.0,9.6,True,131.08
+Mansarovar,1194,3,2,15.0,11.5,False,58.57
+Mansarovar,1345,3,2,16.0,10.0,False,61.01
+Malviya Nagar,934,2,2,8.0,6.0,True,62.84
+Vaishali Nagar,1511,3,3,7.0,9.9,False,104.61
+Vaishali Nagar,1999,4,4,13.0,8.0,False,133.79
+Mansarovar,918,2,2,16.0,9.9,True,53.92
+Mansarovar,2145,4,2,15.0,10.1,True,132.22
+Malviya Nagar,1550,3,2,10.0,4.0,True,107.72
+Jagatpura,453,1,1,9.0,12.7,True,23.98
+Mansarovar,2136,5,3,15.0,9.9,False,110.77
+Jagatpura,650,1,1,10.0,12.6,False,25.19
+Malviya Nagar,1043,2,2,14.0,5.9,True,75.84
+Mansarovar,1579,3,2,2.0,10.8,True,117.3
+Malviya Nagar,1100,2,2,1.0,6.6,True,86.59
+Mansarovar,1968,4,2,12.0,10.1,True,120.6
+Sanganer,1345,3,3,12.0,16.4,True,65.17
+Vaishali Nagar,1317,3,2,8.0,8.3,True,89.87
+Malviya Nagar,1075,2,2,10.0,8.4,True,72.33
+Mansarovar,913,2,2,2.0,8.2,True,68.76
+Jagatpura,1290,3,1,6.0,12.0,True,69.14
+Mansarovar,1466,3,3,3.0,11.3,False,95.2
+C-Scheme,2136,5,2,4.0,3.3,True,241.37
+Mansarovar,688,1,1,10.0,12.8,True,37.44
+C-Scheme,1855,4,1,17.0,3.2,True,194.53
+Malviya Nagar,1158,3,2,15.0,6.0,True,90.04
+Mansarovar,1644,4,2,13.0,9.2,True,94.11
+Vaishali Nagar,1518,3,2,3.0,9.0,False,114.84
+Mansarovar,1150,3,3,6.0,10.1,True,69.8
+Malviya Nagar,1128,2,1,12.0,7.1,False,75.11
+Mansarovar,1770,3,2,4.0,9.8,False,120.8
+Vaishali Nagar,961,2,2,45.0,10.0,True,45.95
+Malviya Nagar,1285,3,2,7.0,4.2,True,105.82
+Jagatpura,1392,3,2,13.0,17.0,True,62.16
+Mansarovar,1059,2,1,4.0,11.1,True,57.91
+Vaishali Nagar,1677,3,1,8.0,7.7,True,107.28
+Sanganer,686,1,1,13.0,17.0,True,24.23
+Vaishali Nagar,1472,3,2,19.0,10.1,False,76.86
+Malviya Nagar,1917,4,1,7.0,4.9,True,146.85
+Vaishali Nagar,1872,3,2,2.0,11.0,True,128.73
+Jagatpura,2056,4,2,5.0,12.4,False,95.53
+Mansarovar,809,1,1,7.0,9.9,True,45.4
+Mansarovar,1349,3,3,8.0,10.2,False,85.06
+Sanganer,922,1,1,33.0,14.9,True,25.82
+Vaishali Nagar,1031,2,1,12.0,11.5,True,57.94
+Malviya Nagar,1187,3,3,14.0,6.1,True,90.21
+Mansarovar,1210,2,2,9.0,9.0,True,69.61
+Vaishali Nagar,1493,3,2,11.0,9.6,True,102.54
+Sanganer,1820,4,1,11.0,14.1,False,73.44
+C-Scheme,757,1,1,16.0,1.8,False,78.24
+Jagatpura,1370,3,2,4.0,15.8,True,68.55
+Mansarovar,901,2,2,4.0,9.3,True,52.45
+Jagatpura,981,2,2,3.0,13.7,False,47.19
+Mansarovar,1143,2,2,6.0,8.9,False,64.19
+Vaishali Nagar,2317,5,1,22.0,11.6,True,128.43
+Mansarovar,1245,2,2,14.0,8.2,True,77.79
+Sanganer,1953,4,4,20.0,13.5,False,76.28
+Sanganer,1681,3,3,5.0,14.6,True,73.08
+Vaishali Nagar,2522,5,3,5.0,10.6,True,181.75
+Vaishali Nagar,1755,3,1,3.0,10.5,True,130.45
+Vaishali Nagar,1813,4,4,5.0,9.4,False,135.63
+Mansarovar,1309,2,2,24.0,11.2,True,69.82
+Mansarovar,1368,3,2,37.0,8.1,True,55.31
+Mansarovar,2101,4,3,13.0,9.8,True,132.86
+Malviya Nagar,1104,2,2,4.0,5.3,True,85.41
+Malviya Nagar,1172,2,1,1.0,6.8,True,90.44
+Jagatpura,1523,3,2,7.0,12.0,False,66.37
+Vaishali Nagar,1079,2,2,6.0,9.9,True,69.96
+Jagatpura,1407,2,1,7.0,13.3,True,68.71
+Jagatpura,918,2,1,12.0,13.3,False,42.65
+Vaishali Nagar,1514,3,3,13.0,7.6,True,98.01
+Vaishali Nagar,1512,3,3,17.0,10.1,True,98.0
+Vaishali Nagar,556,1,1,4.0,9.6,False,38.04
+Vaishali Nagar,826,2,2,8.0,9.1,True,58.37
+Vaishali Nagar,1219,3,2,5.0,8.9,False,84.23
+Mansarovar,1260,2,2,2.0,8.8,True,90.74
+Malviya Nagar,947,2,1,4.0,4.6,False,63.88
+Sanganer,1519,3,3,15.0,15.2,True,58.37
+Mansarovar,1071,2,2,24.0,10.2,True,52.81
+Jagatpura,1453,3,3,12.0,11.9,True,74.16
+Mansarovar,1595,3,3,7.0,9.3,False,96.05
+Jagatpura,2172,4,2,8.0,14.6,True,103.43
+Malviya Nagar,1040,2,2,15.0,5.6,True,67.74
+Mansarovar,983,2,2,19.0,10.0,True,51.26
+C-Scheme,1335,3,3,14.0,2.6,True,150.2
+Mansarovar,792,1,1,14.0,11.3,True,44.34
+Vaishali Nagar,1353,3,1,9.0,8.3,True,96.93
+Vaishali Nagar,1710,3,2,11.0,7.8,True,120.24
+Mansarovar,1559,3,2,12.0,10.9,True,86.67
+Jagatpura,869,2,1,10.0,13.7,True,36.17
+Malviya Nagar,949,2,1,28.0,6.4,False,48.72
+Vaishali Nagar,2102,4,2,,7.7,True,158.49
+Sanganer,871,2,2,27.0,15.6,True,27.37
+Mansarovar,876,2,2,30.0,10.4,True,34.86
+Vaishali Nagar,1495,3,2,12.0,10.2,False,97.74
+Malviya Nagar,1351,2,2,4.0,5.2,True,124.69
+Sanganer,1528,3,3,,14.9,False,66.03
+Sanganer,1984,4,2,15.0,15.3,True,75.18
+Mansarovar,1035,2,2,4.0,11.2,True,66.78
+Vaishali Nagar,2433,5,3,6.0,8.4,False,188.95
+Vaishali Nagar,1207,2,2,2.0,8.5,False,80.77
+Sanganer,1464,3,3,11.0,14.5,False,50.13
+Mansarovar,1536,3,3,18.0,9.2,True,70.22
+Mansarovar,637,1,1,4.0,9.0,True,37.6
+Mansarovar,1389,3,2,,11.4,True,104.15
+Malviya Nagar,1317,3,1,6.0,5.0,False,105.8
+Jagatpura,2295,5,2,8.0,12.0,True,113.76
+C-Scheme,2460,5,3,6.0,0.5,True,303.13
+Jagatpura,710,1,1,5.0,12.5,False,29.07
+Jagatpura,1771,4,2,13.0,12.4,True,73.83
+Malviya Nagar,1494,3,3,28.0,6.1,False,80.94
+Jagatpura,1245,2,2,6.0,15.0,True,64.76
+Malviya Nagar,977,2,2,6.0,4.9,True,83.31
+Mansarovar,1545,4,3,5.0,10.3,False,91.38
+Sanganer,1450,3,2,13.0,13.8,False,59.29
+C-Scheme,785,1,1,28.0,1.9,False,55.54
+Vaishali Nagar,1821,4,1,8.0,9.4,True,118.24
+Vaishali Nagar,1140,2,2,13.0,10.0,True,77.34
+Mansarovar,1703,3,3,20.0,7.9,True,86.96
+Mansarovar,764,1,1,17.0,10.7,True,39.3
+Vaishali Nagar,1494,3,3,11.0,9.1,False,100.41
+C-Scheme,900,2,2,,1.2,False,89.72
+Malviya Nagar,1360,3,3,6.0,6.7,True,97.03
+Mansarovar,1069,2,2,19.0,10.0,True,58.27
+Jagatpura,1115,2,2,14.0,12.0,True,57.34
+Vaishali Nagar,1838,4,3,5.0,9.5,False,127.49
+Vaishali Nagar,1280,2,2,5.0,8.4,True,88.01
+Malviya Nagar,2127,4,3,3.0,2.2,True,180.24
+Jagatpura,741,2,2,3.0,13.0,False,31.71
+Malviya Nagar,1379,3,1,9.0,6.0,True,118.76
+Mansarovar,628,1,1,5.0,11.1,True,39.32
+Mansarovar,1481,3,3,3.0,9.1,True,101.3
+Mansarovar,1441,3,2,24.0,9.7,False,55.83
+Mansarovar,1749,3,2,8.0,9.1,True,123.59
+Mansarovar,1051,2,2,10.0,8.2,False,56.16
+Mansarovar,1880,4,1,10.0,8.7,True,120.4
+Malviya Nagar,1395,3,2,8.0,6.2,True,101.67
+Vaishali Nagar,905,1,1,13.0,7.0,False,51.13
+Vaishali Nagar,1685,3,3,9.0,10.3,True,127.64
+Jagatpura,1803,4,2,6.0,10.5,True,89.07
+Vaishali Nagar,1634,3,3,15.0,10.1,True,102.92
+C-Scheme,1453,3,3,7.0,1.5,False,163.49
+Mansarovar,1604,3,2,14.0,10.7,False,77.62
+Jagatpura,1160,2,2,15.0,12.9,True,54.8
+Vaishali Nagar,927,2,2,7.0,8.3,False,57.79
+Malviya Nagar,1800,4,4,1.0,6.3,True,154.8
+Sanganer,1407,3,3,10.0,15.4,True,63.88
+Jagatpura,533,1,1,6.0,12.5,True,25.74
+Jagatpura,1456,3,1,4.0,14.1,True,76.76
+Malviya Nagar,722,1,1,18.0,5.6,True,42.65
+Jagatpura,1940,4,3,7.0,12.5,True,91.48
+Jagatpura,1650,3,3,4.0,15.4,False,93.71
+Vaishali Nagar,854,1,1,2.0,7.4,True,63.79
+Vaishali Nagar,1024,2,2,3.0,8.9,True,70.61
+Mansarovar,1061,2,2,10.0,11.0,False,59.2
+Mansarovar,1891,4,2,8.0,7.4,True,126.99
+Vaishali Nagar,857,2,2,20.0,9.9,True,49.17
+Malviya Nagar,1039,2,2,6.0,4.8,True,84.33
+Vaishali Nagar,751,1,1,14.0,7.8,True,46.05
+Vaishali Nagar,1839,3,3,3.0,10.3,False,132.28
+Mansarovar,1002,2,2,13.0,9.2,False,58.21
+Mansarovar,1257,3,2,4.0,9.6,False,78.13
+Mansarovar,1762,3,2,19.0,9.0,True,95.72
+Malviya Nagar,748,1,1,10.0,6.1,False,46.69
+Malviya Nagar,1889,4,2,7.0,8.3,True,136.23
+Mansarovar,1261,2,2,2.0,10.5,False,74.14
+Malviya Nagar,934,2,2,3.0,5.1,False,65.16
+C-Scheme,1047,2,2,11.0,1.8,False,102.77
+C-Scheme,2107,4,1,19.0,1.8,True,210.95
+Vaishali Nagar,1852,4,2,13.0,10.9,False,98.72
+Vaishali Nagar,917,2,2,5.0,10.1,True,65.17
+Vaishali Nagar,1146,2,1,10.0,7.1,True,74.16
+Vaishali Nagar,1175,3,2,17.0,9.5,True,71.22
+Sanganer,1600,3,2,10.0,15.9,True,73.68
+Vaishali Nagar,863,1,1,4.0,10.7,True,59.58
+Mansarovar,1402,3,1,7.0,10.5,False,83.66
+Mansarovar,1465,3,2,12.0,10.8,True,95.15
+Mansarovar,1052,2,2,9.0,10.1,False,71.71
+Mansarovar,1029,2,2,18.0,8.0,True,49.42
+Mansarovar,1634,3,3,7.0,10.2,False,112.82
+Malviya Nagar,1591,3,2,13.0,7.4,True,128.87
+Mansarovar,891,2,2,6.0,10.4,False,48.99
+Sanganer,1710,3,2,28.0,15.5,False,48.26
+Malviya Nagar,848,2,2,16.0,6.3,False,54.26
+Malviya Nagar,1086,2,2,19.0,6.9,True,65.44
+Mansarovar,926,2,2,9.0,8.8,True,61.66
+C-Scheme,1413,3,3,,0.5,True,111.19
+Malviya Nagar,1568,3,3,7.0,5.6,True,128.75
+Malviya Nagar,1648,3,2,9.0,5.4,False,123.83
+Malviya Nagar,1664,3,1,10.0,4.6,True,126.09
+Sanganer,1076,2,2,32.0,14.9,False,32.66
+Malviya Nagar,1994,4,2,28.0,4.7,False,108.87
+Mansarovar,1573,3,3,11.0,9.3,False,85.87
+C-Scheme,743,1,1,11.0,1.7,True,77.14
+Malviya Nagar,2090,4,2,4.0,6.3,True,168.58
+Vaishali Nagar,1186,2,2,4.0,10.2,True,96.05
+C-Scheme,1576,3,3,11.0,1.7,False,168.65
+Mansarovar,1621,3,2,10.0,9.5,True,90.03
+Vaishali Nagar,1553,3,3,12.0,9.4,True,102.8
+Vaishali Nagar,1727,4,2,15.0,9.5,True,112.28
+Malviya Nagar,1725,4,3,34.0,6.5,False,97.95
+Jagatpura,1651,4,2,32.0,14.0,True,56.54
+Jagatpura,1222,2,2,22.0,12.0,False,39.42
+Vaishali Nagar,1305,3,2,19.0,6.9,True,76.94
+Vaishali Nagar,1910,4,4,33.0,8.9,False,91.67
+C-Scheme,1220,2,2,3.0,1.0,True,144.37
+C-Scheme,1021,2,2,8.0,2.9,True,124.88
+Mansarovar,1802,4,2,19.0,9.7,True,96.72
+Mansarovar,1359,3,3,21.0,9.8,True,66.11
+Mansarovar,2006,4,2,7.0,9.8,True,109.69
+Jagatpura,1407,3,2,35.0,11.9,False,45.05
+Vaishali Nagar,1118,2,2,,10.0,False,72.08
+Malviya Nagar,1133,2,2,3.0,4.1,False,85.6
+Malviya Nagar,1166,2,2,2.0,6.0,False,94.13
+Mansarovar,1400,3,2,16.0,11.3,False,70.66
+Vaishali Nagar,1500,3,2,,8.8,True,95.36
+Vaishali Nagar,845,2,2,4.0,8.6,False,58.69
+Sanganer,2437,5,2,3.0,13.9,True,116.04
+Malviya Nagar,1325,3,2,14.0,6.8,True,104.82
+Mansarovar,1043,2,2,12.0,9.5,True,68.25
+Sanganer,1573,3,3,15.0,15.2,True,67.99
+Mansarovar,1233,2,1,8.0,12.7,True,79.27
+Vaishali Nagar,1421,3,2,10.0,8.2,False,90.4
+Jagatpura,812,2,2,30.0,14.6,False,24.35
+Sanganer,1691,3,3,6.0,17.3,False,81.85
+Mansarovar,1140,2,2,14.0,11.8,False,58.46
+Malviya Nagar,1017,2,2,10.0,7.9,True,77.29
+Malviya Nagar,2465,5,1,5.0,7.1,True,200.35
+Mansarovar,1434,2,2,12.0,8.9,False,70.77
+Sanganer,1015,2,2,6.0,14.9,False,44.38
+Jagatpura,2070,4,2,28.0,13.2,True,72.81
+Malviya Nagar,1718,4,1,10.0,6.0,False,117.42
+C-Scheme,1488,3,2,6.0,0.5,True,169.81
+Mansarovar,599,1,1,2.0,9.5,True,39.35
+Mansarovar,2030,4,2,4.0,8.2,True,123.28
+Mansarovar,2457,5,2,6.0,9.7,True,129.43
+Malviya Nagar,703,2,2,19.0,8.5,True,44.12
+Jagatpura,1817,4,2,3.0,13.4,True,91.42
+Vaishali Nagar,1825,4,2,16.0,9.6,True,135.38
+Jagatpura,1539,3,3,10.0,14.8,True,65.85
+Jagatpura,1230,3,2,3.0,13.6,False,65.02
+C-Scheme,1831,3,1,10.0,3.4,True,189.39
+Vaishali Nagar,1717,4,2,5.0,8.6,True,127.16
+Sanganer,1885,4,3,5.0,15.5,True,92.92
+Sanganer,1343,3,2,10.0,14.1,True,60.81
+Sanganer,1584,3,1,20.0,16.1,False,51.42
+Vaishali Nagar,926,2,2,2.0,8.9,True,63.69
+Mansarovar,1332,3,3,5.0,9.7,True,83.92
+Vaishali Nagar,1505,3,2,6.0,10.6,True,107.95
+Mansarovar,1392,2,2,2.0,9.3,False,100.72
+Malviya Nagar,1304,2,2,9.0,6.6,True,103.05
+Malviya Nagar,1588,3,2,6.0,5.4,True,128.45
+Jagatpura,990,2,2,7.0,12.2,False,44.81
+Mansarovar,1254,2,2,17.0,11.0,True,55.79
+Malviya Nagar,1286,2,2,4.0,4.9,True,110.08
+Mansarovar,1460,3,2,10.0,11.9,True,85.59
+Vaishali Nagar,2213,4,1,10.0,10.3,True,141.2
+Vaishali Nagar,1550,3,3,20.0,9.1,True,94.55
+Mansarovar,728,1,1,13.0,8.2,True,37.43
+Malviya Nagar,1458,3,2,10.0,9.3,True,105.32
+Vaishali Nagar,1045,2,2,10.0,10.0,True,69.97
+Mansarovar,1270,3,2,9.0,10.4,False,68.25
+C-Scheme,1142,2,2,6.0,1.6,True,133.98
+C-Scheme,1852,3,2,13.0,0.9,True,210.47
+Jagatpura,1567,3,2,18.0,14.6,False,61.83
+Jagatpura,1508,2,1,5.0,12.7,True,75.28
+Vaishali Nagar,1479,3,2,7.0,9.0,True,92.79
+Mansarovar,928,2,2,10.0,10.2,False,53.04
+Mansarovar,1042,2,2,4.0,8.9,True,58.8
+Vaishali Nagar,1268,2,2,8.0,8.2,False,92.35
+Mansarovar,1420,3,3,5.0,10.5,False,89.16
+Malviya Nagar,945,2,2,3.0,6.7,True,71.44
+Vaishali Nagar,1304,2,2,2.0,8.7,False,80.86
+Mansarovar,1278,2,2,4.0,8.8,True,74.72
+Malviya Nagar,2533,5,3,22.0,3.7,False,138.84
+Mansarovar,1464,3,3,15.0,9.8,True,90.63
+Sanganer,1314,2,2,2.0,16.8,False,49.11
+Vaishali Nagar,669,1,1,10.0,9.5,True,42.3
+Vaishali Nagar,1573,3,2,26.0,7.3,True,84.57
+Sanganer,1601,3,3,5.0,15.4,True,76.5
+Vaishali Nagar,1526,3,2,5.0,6.5,True,105.08
+Malviya Nagar,1913,4,2,1.0,6.9,True,177.2
+Vaishali Nagar,1276,3,1,9.0,10.0,True,85.15
+Mansarovar,1635,3,3,9.0,9.2,False,96.97
+Vaishali Nagar,1168,2,2,5.0,6.8,True,93.27
+Mansarovar,2064,4,2,10.0,8.3,True,144.27
+Malviya Nagar,1062,2,2,1.0,4.4,True,81.71
+Jagatpura,770,2,2,7.0,13.9,True,39.44
+Malviya Nagar,2080,4,2,14.0,6.5,True,154.02
+Jagatpura,1869,4,1,14.0,11.1,False,82.38
+Jagatpura,1191,2,2,9.0,13.5,False,60.17
+Sanganer,1232,2,2,9.0,16.1,True,54.95
+Sanganer,1297,2,2,10.0,15.3,True,55.26
+Jagatpura,1286,2,2,19.0,11.4,True,44.39
+Sanganer,1633,3,1,5.0,14.6,False,69.44
+Vaishali Nagar,1400,3,3,9.0,9.8,True,101.17
+Vaishali Nagar,490,1,1,13.0,10.2,False,27.55
+Vaishali Nagar,1548,3,1,15.0,8.5,True,94.67
+Mansarovar,1290,3,1,15.0,10.0,False,63.78
+Sanganer,2476,5,4,8.0,15.8,True,107.13
+Malviya Nagar,1120,2,2,11.0,5.3,True,87.11
+Mansarovar,1002,2,2,12.0,9.1,False,55.23
+Sanganer,1934,4,2,11.0,14.3,True,83.96
+Mansarovar,1289,3,1,7.0,11.1,False,62.33
+Jagatpura,1640,3,2,7.0,11.6,False,74.99
+Vaishali Nagar,1604,3,2,13.0,10.1,True,103.24
+Mansarovar,1304,3,3,5.0,10.5,True,75.07
+Sanganer,1812,4,2,9.0,15.5,True,85.98
+Malviya Nagar,1656,3,2,6.0,4.3,False,126.89
+Vaishali Nagar,1300,2,1,16.0,9.9,False,76.11
+Mansarovar,1079,2,2,11.0,11.0,False,59.2
+C-Scheme,1020,2,2,15.0,1.9,True,114.47
+Mansarovar,1212,2,2,7.0,10.5,False,67.51
+Jagatpura,1248,3,1,7.0,12.8,True,65.88
+Jagatpura,1090,2,2,5.0,15.9,True,53.86
+Jagatpura,1430,3,2,9.0,13.3,True,75.33
+Malviya Nagar,1404,3,2,10.0,6.4,False,95.4
+Mansarovar,1433,3,1,8.0,11.3,False,84.42
+Vaishali Nagar,816,1,1,10.0,9.5,True,46.49
+Mansarovar,1158,2,1,10.0,10.2,True,63.33
+Vaishali Nagar,1027,2,2,11.0,9.9,True,65.45
+Malviya Nagar,1655,3,2,16.0,6.7,True,114.98
+Mansarovar,1552,3,2,18.0,10.4,True,72.93
+Jagatpura,1027,2,2,4.0,13.6,True,54.9
+Malviya Nagar,2009,4,3,18.0,5.9,True,148.54
+Vaishali Nagar,1059,2,2,4.0,10.4,False,79.69
+Mansarovar,1185,2,1,10.0,9.4,False,71.53
+Sanganer,1645,3,2,2.0,12.5,True,77.91
+Malviya Nagar,1221,2,2,7.0,6.5,True,103.6
+C-Scheme,1603,3,3,3.0,0.5,False,167.9
+Vaishali Nagar,1464,3,2,7.0,8.6,True,105.36
+Mansarovar,2128,4,2,6.0,9.2,False,111.01
+Mansarovar,1585,4,2,3.0,10.5,False,100.02
+Vaishali Nagar,1101,2,2,6.0,8.8,True,75.6
+Sanganer,1310,3,1,13.0,13.5,False,46.14
+Sanganer,1310,2,2,4.0,14.6,True,66.04
+Malviya Nagar,1918,4,3,6.0,8.5,True,155.67
+Malviya Nagar,1186,3,3,8.0,6.9,True,89.0
+Malviya Nagar,1316,3,2,8.0,5.4,True,94.81
+Mansarovar,1592,3,2,4.0,9.8,True,91.25
+Vaishali Nagar,1574,3,3,10.0,9.4,True,108.26
+Malviya Nagar,1054,2,2,8.0,6.0,True,70.23
+Malviya Nagar,1820,4,2,5.0,5.4,False,124.75
+Mansarovar,1626,3,2,12.0,9.4,False,78.55
+Malviya Nagar,1772,3,2,7.0,4.6,False,131.48
+Vaishali Nagar,899,2,1,5.0,6.5,True,59.6
+C-Scheme,1419,3,2,5.0,1.6,False,156.65
+Mansarovar,1246,2,2,2.0,10.6,True,71.36
+Jagatpura,1182,2,1,16.0,14.0,True,49.94
+Malviya Nagar,2128,4,3,8.0,7.0,False,152.26
+Vaishali Nagar,2428,5,2,14.0,9.4,False,159.54
+Jagatpura,621,1,1,13.0,16.8,True,28.83
+C-Scheme,1360,3,3,14.0,2.4,True,135.28
+Mansarovar,1417,3,2,20.0,9.6,False,72.12
+Mansarovar,2750,5,2,10.0,10.1,False,161.04
+Malviya Nagar,2493,5,3,12.0,7.7,True,188.15
+Vaishali Nagar,1159,2,2,16.0,9.1,True,80.28
+Malviya Nagar,1639,3,2,19.0,5.6,False,91.43
+Jagatpura,1046,2,1,3.0,13.2,True,60.24
+Vaishali Nagar,921,2,2,6.0,10.7,True,65.87
+Vaishali Nagar,1547,3,2,5.0,11.8,False,110.57
+Mansarovar,1119,2,2,,9.1,True,78.36
+C-Scheme,1700,3,2,11.0,0.5,True,198.13
+Vaishali Nagar,1946,4,3,24.0,9.9,True,102.58
+Vaishali Nagar,1131,2,2,7.0,9.6,True,85.36
+Mansarovar,1623,3,1,3.0,11.8,True,122.06
+Malviya Nagar,1165,2,1,8.0,6.6,True,79.68
+Vaishali Nagar,1372,3,3,2.0,7.0,True,120.07
+C-Scheme,1909,4,2,8.0,2.1,True,224.3
+Mansarovar,546,1,1,3.0,7.6,False,35.15
+Malviya Nagar,868,2,2,9.0,7.4,True,54.58
+Vaishali Nagar,1064,2,1,6.0,8.5,True,75.34
+Vaishali Nagar,1133,2,2,7.0,8.9,True,87.63
+Sanganer,1837,3,2,0.0,13.6,True,99.93
+Malviya Nagar,1873,4,1,9.0,5.7,True,120.35
+Jagatpura,1212,2,2,4.0,13.6,False,59.09
+Mansarovar,1655,3,2,15.0,11.1,True,92.08
+Mansarovar,1352,2,2,13.0,10.4,True,87.19
+Vaishali Nagar,1977,4,3,8.0,7.4,True,130.94
+Vaishali Nagar,1147,2,2,12.0,8.1,True,85.44
+Malviya Nagar,2007,4,3,27.0,6.3,True,115.8
+Mansarovar,1509,3,2,37.0,10.5,True,68.07
+Malviya Nagar,1012,2,2,10.0,9.0,True,68.0
+Jagatpura,987,2,1,3.0,12.7,True,48.08
+Malviya Nagar,983,2,2,2.0,5.3,False,79.18
+Vaishali Nagar,1276,2,1,4.0,8.9,False,95.22
+Malviya Nagar,969,2,2,,5.7,True,86.11
+Jagatpura,562,1,1,5.0,15.0,True,26.22
+Vaishali Nagar,2215,5,3,3.0,9.0,True,184.57
+Jagatpura,1334,3,2,10.0,13.9,False,60.0
+C-Scheme,1625,3,2,1.0,2.7,True,207.79
+Malviya Nagar,1408,2,2,9.0,5.3,True,104.33
+Mansarovar,1161,2,2,26.0,10.0,True,54.04
+Mansarovar,2254,4,2,9.0,9.4,True,123.97
+Jagatpura,1886,4,1,12.0,13.7,True,78.69
+Mansarovar,2134,4,2,13.0,13.6,True,116.9
+Jagatpura,1729,3,2,6.0,13.9,True,102.83
+Malviya Nagar,955,2,2,12.0,7.1,True,64.1
+Mansarovar,939,2,2,0.0,10.1,True,65.47
+Vaishali Nagar,2421,5,2,4.0,9.2,True,165.21
+Vaishali Nagar,1076,2,2,7.0,9.3,False,71.54
+Mansarovar,1798,3,2,19.0,10.8,True,92.97
+Malviya Nagar,1271,2,2,2.0,7.2,True,106.0
+Sanganer,1243,2,2,28.0,14.9,True,40.33
+Vaishali Nagar,1614,3,1,14.0,8.8,True,109.7
+Malviya Nagar,1268,2,2,4.0,7.2,True,96.24
+C-Scheme,951,1,1,16.0,0.6,True,94.65
+Mansarovar,1683,4,4,3.0,7.5,True,107.55
+Mansarovar,1384,3,2,17.0,11.6,False,64.26
+Mansarovar,2020,4,2,6.0,10.9,True,113.37
+Sanganer,1283,2,2,17.0,16.6,False,50.61
+Malviya Nagar,1232,2,2,3.0,5.7,False,96.26
+Jagatpura,1697,3,1,1.0,13.4,True,95.52
+Jagatpura,625,1,1,23.0,14.2,False,22.74
+Mansarovar,1739,4,2,13.0,9.6,False,95.01
+Mansarovar,1399,3,2,12.0,8.9,True,66.77
+Mansarovar,1116,2,2,9.0,10.0,False,63.1
+Mansarovar,1541,3,2,15.0,11.1,True,84.96
+Vaishali Nagar,1843,4,1,,9.1,True,119.3
+Vaishali Nagar,1266,2,2,10.0,11.0,True,78.91
+Mansarovar,1915,3,3,28.0,8.6,False,74.43
+Vaishali Nagar,1095,2,2,40.0,7.2,True,54.67
+Malviya Nagar,2058,4,1,5.0,5.1,True,161.0
+Jagatpura,1453,3,1,9.0,13.9,False,62.51
+Mansarovar,1183,2,2,14.0,8.8,True,67.3
+Jagatpura,1593,3,3,,13.6,True,66.56
+Vaishali Nagar,1090,2,1,15.0,8.2,True,65.61
+Malviya Nagar,1084,2,2,5.0,6.6,True,89.33
+Mansarovar,1596,3,2,11.0,11.3,False,80.59
+Mansarovar,1507,3,1,15.0,12.1,True,90.2
+Sanganer,1201,2,2,7.0,13.8,True,52.03
+Vaishali Nagar,1350,3,2,5.0,10.3,True,92.8
+C-Scheme,1908,4,2,24.0,0.5,True,164.5
+Mansarovar,1026,2,2,7.0,10.4,True,68.95
+Jagatpura,569,1,1,4.0,11.5,True,32.02
+Sanganer,1619,3,2,10.0,15.4,True,75.53
+Vaishali Nagar,1470,2,2,8.0,10.5,True,105.25
+Jagatpura,1365,3,2,21.0,13.2,True,58.33
+Mansarovar,1580,3,3,4.0,6.7,False,83.21
+Vaishali Nagar,1398,3,3,9.0,8.5,True,108.36
+Mansarovar,1503,3,2,5.0,11.9,True,95.86
+Jagatpura,1368,3,2,7.0,12.0,True,71.51
+Mansarovar,2526,5,2,13.0,9.3,False,146.1
+Vaishali Nagar,687,1,1,18.0,9.8,True,39.19
+Mansarovar,1396,3,2,24.0,11.0,True,70.62
+Vaishali Nagar,2034,4,3,1.0,8.8,True,144.88
+Vaishali Nagar,1603,3,3,13.0,10.4,True,116.21
+Mansarovar,2059,4,4,5.0,10.5,False,132.06
+Vaishali Nagar,1319,3,2,8.0,9.9,True,91.54
+Vaishali Nagar,1033,2,2,0.0,8.3,True,85.18
+C-Scheme,1711,4,2,10.0,0.5,False,161.43
+Vaishali Nagar,1783,3,2,7.0,9.7,True,127.48
+Jagatpura,1248,2,2,13.0,13.4,True,58.45
+Vaishali Nagar,1818,3,2,0.0,8.5,True,158.68
+Vaishali Nagar,1667,3,3,21.0,10.1,False,85.12
+Malviya Nagar,2001,4,2,2.0,5.4,False,157.62
+C-Scheme,916,2,2,12.0,0.5,False,75.72
+Vaishali Nagar,867,1,1,6.0,10.4,True,55.15
+Vaishali Nagar,1654,4,3,5.0,11.7,True,113.15
+Malviya Nagar,1614,3,2,5.0,6.1,True,139.36
+Sanganer,1232,2,2,8.0,13.7,False,46.92
+Vaishali Nagar,1433,3,2,2.0,11.7,False,95.14
+Vaishali Nagar,1196,2,1,15.0,8.1,False,73.29
+Jagatpura,386,1,1,5.0,13.1,True,17.3
+Mansarovar,956,2,2,4.0,11.7,True,61.02
+Mansarovar,2608,5,2,14.0,9.5,False,144.52
+Mansarovar,1367,3,2,7.0,10.2,True,94.2
+Jagatpura,1582,3,3,8.0,13.2,True,61.88
+Mansarovar,1567,3,3,2.0,10.6,True,95.83
+Mansarovar,1382,3,2,1.0,11.2,True,92.47
+Vaishali Nagar,983,2,2,6.0,7.9,True,76.2
+C-Scheme,968,2,1,36.0,2.0,True,74.87
+Malviya Nagar,1285,3,1,13.0,3.3,False,93.33
+Jagatpura,1060,2,1,5.0,14.4,True,50.11
+Malviya Nagar,926,2,2,3.0,3.4,False,70.06
+Sanganer,906,1,1,10.0,17.0,True,31.23
+Vaishali Nagar,1179,3,2,6.0,8.6,True,84.87
+Mansarovar,1761,4,3,23.0,10.7,True,85.25
+Mansarovar,1483,3,2,10.0,11.8,True,86.65
+Jagatpura,1465,3,3,27.0,12.7,True,52.41
+Malviya Nagar,1678,3,2,42.0,5.5,True,93.19
+C-Scheme,1063,2,2,13.0,0.5,True,109.38
+Vaishali Nagar,1308,2,1,3.0,9.3,True,93.85
+Mansarovar,1498,3,3,16.0,11.4,True,77.56
+Sanganer,1995,4,1,,16.4,True,75.89
+Malviya Nagar,1115,2,2,,8.0,False,71.3
+Sanganer,1254,3,2,5.0,17.5,True,64.13
+Sanganer,1023,2,2,18.0,12.4,False,38.96
+Mansarovar,1687,4,2,32.0,11.2,True,70.42
+Sanganer,1492,3,3,10.0,14.1,True,66.33
+Jagatpura,553,1,1,10.0,12.5,True,24.57
+Vaishali Nagar,949,2,2,,9.0,True,57.35
+Mansarovar,1740,3,2,21.0,9.5,True,91.8
+Vaishali Nagar,1496,3,2,10.0,8.7,True,119.7
+Vaishali Nagar,1470,3,3,,8.3,True,106.48
+Jagatpura,1245,2,2,9.0,12.4,True,70.86
+Malviya Nagar,2151,4,4,17.0,6.8,True,147.7
+Vaishali Nagar,1551,3,2,12.0,7.0,True,94.13
+Vaishali Nagar,1144,2,1,4.0,8.5,True,73.45
+Jagatpura,1396,3,1,3.0,13.5,True,72.26
+Vaishali Nagar,989,2,2,14.0,7.4,True,63.27
+Vaishali Nagar,1884,4,1,21.0,8.1,True,98.07
+Mansarovar,1092,2,2,8.0,9.5,True,60.62
+Jagatpura,1188,2,2,19.0,12.8,True,44.78
+Malviya Nagar,1018,2,2,12.0,4.8,True,80.92
+Malviya Nagar,951,1,1,2.0,5.5,True,64.98
+Vaishali Nagar,1589,3,3,4.0,8.4,False,111.79
+Vaishali Nagar,2111,4,3,25.0,8.9,False,104.49
+Mansarovar,1518,3,3,4.0,10.6,False,100.13
+C-Scheme,1140,2,2,8.0,0.5,True,110.29
+Mansarovar,1983,4,3,4.0,9.5,True,123.34
+Mansarovar,1431,3,3,6.0,10.0,True,89.6
+Mansarovar,1708,4,2,4.0,10.7,True,100.44
+Malviya Nagar,1678,3,3,8.0,5.0,False,121.26
+Sanganer,1188,2,2,14.0,17.0,True,42.52
+Mansarovar,1046,2,2,5.0,10.9,False,56.81
+Jagatpura,1620,3,3,19.0,12.5,True,63.25
+Mansarovar,1229,3,1,4.0,12.4,True,81.71
+Mansarovar,1518,3,2,,10.8,True,82.04
+Vaishali Nagar,631,1,1,3.0,10.0,True,40.31
+Jagatpura,1454,3,3,8.0,10.9,True,84.38
+Vaishali Nagar,1657,3,1,5.0,8.3,True,102.87
+Mansarovar,1221,2,2,14.0,8.8,True,70.43
+Sanganer,1068,2,2,8.0,14.2,True,45.07
+Mansarovar,1323,3,2,7.0,8.9,True,81.97
+Jagatpura,769,1,1,19.0,13.4,True,33.43
+Mansarovar,1382,3,2,3.0,9.7,False,81.51
+Malviya Nagar,1330,2,2,6.0,6.3,True,101.92
+Malviya Nagar,977,2,1,6.0,6.8,True,73.18
+Vaishali Nagar,1584,3,1,13.0,6.3,True,102.32
+Vaishali Nagar,932,2,1,29.0,9.4,True,42.08
+Mansarovar,2195,4,3,6.0,7.9,True,155.94
+Sanganer,1785,3,1,2.0,15.4,True,69.25
+Malviya Nagar,912,2,2,3.0,10.2,False,61.07
+Jagatpura,1615,3,2,1.0,11.5,True,89.5
+Mansarovar,1669,4,4,8.0,10.4,False,104.47
+Jagatpura,2307,5,1,3.0,12.7,False,115.29
+Malviya Nagar,1560,3,1,,8.4,True,118.24
+Vaishali Nagar,1974,4,3,23.0,8.1,False,96.95
+Mansarovar,1002,2,2,7.0,9.6,True,60.18
+Jagatpura,2272,5,1,6.0,11.8,True,105.7
+Mansarovar,1638,3,2,8.0,9.6,True,100.33
+Mansarovar,1695,4,2,9.0,10.4,True,103.88
+Jagatpura,1803,4,2,1.0,10.2,False,82.21
+Mansarovar,1214,2,2,4.0,9.9,True,69.55
+Sanganer,1037,2,1,9.0,14.2,True,40.68
+Vaishali Nagar,1311,3,3,4.0,10.0,True,106.39
+Malviya Nagar,871,2,2,11.0,5.5,True,64.83
+Mansarovar,2065,4,1,14.0,10.1,False,108.25
+Jagatpura,1378,3,2,2.0,14.1,True,79.42
+Mansarovar,660,1,1,11.0,10.3,False,30.67
+Sanganer,1050,2,2,6.0,15.9,False,46.31
+Sanganer,1149,2,2,12.0,14.7,True,45.19
+Mansarovar,1504,3,2,3.0,10.4,True,126.48
+Malviya Nagar,1667,3,2,6.0,7.5,True,146.12
+Malviya Nagar,1697,4,1,42.0,7.3,True,81.74
+Vaishali Nagar,2406,5,4,8.0,7.9,False,146.73
+Mansarovar,1539,3,3,29.0,9.6,True,65.77
+Jagatpura,1445,3,3,15.0,12.6,True,63.87
+Malviya Nagar,1447,2,1,7.0,7.0,True,116.51
+Jagatpura,2118,5,2,4.0,10.9,True,111.72
+Jagatpura,1494,3,2,6.0,13.4,True,77.23
+Malviya Nagar,1588,4,1,11.0,5.8,True,119.07
+Vaishali Nagar,1206,3,2,11.0,7.7,True,84.29
+Mansarovar,706,1,1,8.0,12.5,False,39.45
+Vaishali Nagar,916,2,2,3.0,8.4,False,58.81
+Vaishali Nagar,1087,2,2,12.0,9.1,True,72.46
+Mansarovar,2251,5,2,18.0,10.2,True,125.19
+Jagatpura,1300,2,2,,14.5,False,64.24
+Mansarovar,1159,2,1,8.0,8.8,True,66.28
+Mansarovar,1766,3,2,6.0,8.7,True,115.88
+Malviya Nagar,1105,2,2,15.0,8.6,True,67.29
+Mansarovar,657,1,1,5.0,9.6,True,36.0
+Jagatpura,1066,2,2,,14.2,False,49.18
+Mansarovar,456,1,1,16.0,10.4,True,21.73
+Mansarovar,930,2,2,24.0,9.3,False,43.42
+Jagatpura,1279,2,2,12.0,12.6,True,61.86
+Vaishali Nagar,1500,3,2,23.0,8.4,True,79.42
+C-Scheme,798,2,1,3.0,1.5,True,97.05
+Sanganer,1378,3,2,2.0,14.7,True,66.9
+Mansarovar,1282,3,1,4.0,10.8,True,76.22
+Vaishali Nagar,1921,4,2,6.0,8.1,False,119.74
+C-Scheme,1583,3,2,4.0,2.8,False,194.51
+Malviya Nagar,1571,3,3,8.0,5.4,True,137.83
+Vaishali Nagar,1729,4,3,7.0,9.0,False,116.2
+Mansarovar,1557,3,3,14.0,9.8,True,81.5
+Malviya Nagar,1494,3,2,16.0,6.1,False,88.11
+Mansarovar,1922,4,2,9.0,8.1,True,125.27
+Malviya Nagar,1593,3,3,2.0,5.7,False,138.82
+Vaishali Nagar,1733,3,2,9.0,8.8,False,112.2
+Mansarovar,1571,3,3,17.0,8.0,True,81.16
+Jagatpura,2121,4,2,10.0,12.7,True,106.98
+Jagatpura,1922,4,1,6.0,13.8,True,90.12
+Vaishali Nagar,1612,4,1,3.0,9.5,True,114.29
+Mansarovar,2068,4,3,10.0,9.8,False,126.78
+Jagatpura,1630,3,3,,12.6,False,81.85
+Mansarovar,1550,3,1,7.0,10.1,True,110.42
+Vaishali Nagar,2212,4,3,1.0,7.3,True,161.26
+Mansarovar,1178,3,3,25.0,10.3,True,52.24
+Malviya Nagar,2278,5,2,9.0,4.6,True,186.74
+Jagatpura,1437,3,3,14.0,13.3,True,69.95
+Jagatpura,2334,4,3,4.0,14.4,False,110.92
+Malviya Nagar,1171,2,1,8.0,4.7,True,89.33
+Jagatpura,1422,3,2,35.0,13.7,False,41.63
+Malviya Nagar,855,2,1,1.0,7.0,True,65.09
+C-Scheme,1962,4,2,18.0,1.5,True,193.01
+Vaishali Nagar,1658,3,3,10.0,9.4,True,113.29
+Jagatpura,1331,3,2,8.0,10.4,False,56.89
+Vaishali Nagar,1968,4,3,23.0,8.4,True,107.3
+Vaishali Nagar,1631,3,2,3.0,9.9,False,122.89
+Mansarovar,1960,4,2,4.0,8.7,True,109.01
+Mansarovar,908,2,2,3.0,10.2,True,47.28
+C-Scheme,1530,3,3,4.0,3.1,True,187.54
+Vaishali Nagar,1648,3,2,4.0,8.5,True,112.84
+Vaishali Nagar,1561,3,2,10.0,9.0,False,102.13
+Sanganer,1311,3,2,,13.3,False,53.11
+Vaishali Nagar,1443,3,3,8.0,5.9,True,97.64
+Jagatpura,1026,2,2,18.0,11.9,True,43.05
+Sanganer,1131,2,2,6.0,14.9,True,50.34
+Malviya Nagar,1422,3,2,8.0,4.1,True,107.06
+Sanganer,1199,2,2,10.0,17.1,True,49.76
+Mansarovar,2427,5,1,13.0,9.4,True,137.04
+Malviya Nagar,902,2,2,3.0,7.3,True,68.21
+Mansarovar,1385,2,1,4.0,9.9,True,85.32
+C-Scheme,1318,3,1,3.0,1.7,False,144.49
+Jagatpura,1174,2,1,10.0,11.2,False,44.8
+Mansarovar,2098,4,2,6.0,10.3,True,129.05
+C-Scheme,967,2,2,4.0,0.8,True,114.77
+Mansarovar,2105,5,2,5.0,9.1,True,128.71
+Mansarovar,1436,3,2,5.0,9.7,True,94.65
+Malviya Nagar,1335,3,2,9.0,7.5,True,98.87
+Sanganer,1707,3,3,11.0,14.5,False,73.82
+Sanganer,1527,3,2,11.0,16.2,False,55.59
+Mansarovar,1864,4,1,16.0,8.6,True,100.57
+Malviya Nagar,1053,2,2,7.0,6.9,True,85.24
+Vaishali Nagar,1844,3,2,5.0,9.9,False,127.22
+Vaishali Nagar,1123,1,1,10.0,10.2,True,70.91
+Vaishali Nagar,1090,2,2,14.0,9.3,True,70.44
+Jagatpura,2282,5,2,10.0,14.0,False,94.33
+Mansarovar,1728,3,2,3.0,9.3,False,115.11
+C-Scheme,1660,3,3,18.0,3.3,True,170.25
+Malviya Nagar,1639,3,1,15.0,5.1,True,97.3
+Sanganer,1146,3,3,20.0,15.6,False,44.43
+C-Scheme,1759,4,4,5.0,2.8,True,223.88
+Mansarovar,1399,3,2,11.0,9.9,True,72.61
+Malviya Nagar,1365,3,3,7.0,5.6,True,108.74
+Jagatpura,1508,3,2,5.0,13.4,True,87.87
+Vaishali Nagar,1656,3,1,21.0,10.5,True,97.13
+Mansarovar,1153,2,2,7.0,10.5,True,76.23
+Jagatpura,1431,3,2,3.0,12.4,False,68.1
+Mansarovar,1203,2,2,16.0,10.1,True,64.64
+Jagatpura,882,2,2,3.0,13.6,True,37.74
+Sanganer,1970,4,2,13.0,15.1,True,77.92
+Sanganer,1306,2,2,23.0,14.9,True,42.59
+Vaishali Nagar,1064,2,2,14.0,9.0,True,79.08
+Sanganer,1613,3,3,3.0,15.2,False,69.84
+Jagatpura,1322,3,2,9.0,13.9,False,61.97
+Vaishali Nagar,469,1,1,3.0,8.7,True,32.74
+Malviya Nagar,1648,3,3,10.0,6.0,True,132.24
+Vaishali Nagar,1152,2,2,,6.0,False,73.45
+C-Scheme,1472,3,1,9.0,1.2,True,173.92
+Malviya Nagar,1064,2,2,18.0,7.0,True,74.68
+Mansarovar,1035,2,1,4.0,8.7,True,66.76
+Sanganer,929,2,2,6.0,14.2,False,37.38
+Mansarovar,1538,3,3,19.0,8.2,False,79.37
+Vaishali Nagar,1913,4,2,5.0,9.8,True,132.42
+Malviya Nagar,1599,3,1,11.0,6.2,True,128.94
+Malviya Nagar,1765,4,2,11.0,6.9,True,124.98
+Vaishali Nagar,1970,4,3,20.0,9.5,True,104.4
+Mansarovar,455,1,1,9.0,9.9,False,26.27
+Mansarovar,1913,4,2,23.0,9.8,True,94.01
+Sanganer,1479,3,3,6.0,14.5,False,67.86
+Jagatpura,651,1,1,9.0,13.3,False,26.42
+Mansarovar,2285,4,1,6.0,9.2,False,124.13
+Jagatpura,846,2,2,6.0,14.0,True,39.41
+Vaishali Nagar,1021,2,2,6.0,12.0,True,76.49
+C-Scheme,1258,2,1,24.0,1.5,False,109.78
+C-Scheme,2004,4,3,12.0,2.5,True,209.05
+Jagatpura,952,2,2,25.0,13.8,False,29.5
+C-Scheme,744,2,2,15.0,2.8,True,76.88
+Malviya Nagar,1077,2,2,8.0,8.0,True,66.06
+Vaishali Nagar,1622,3,3,2.0,8.7,True,112.68
+Mansarovar,2240,5,2,4.0,9.1,True,129.3
+Mansarovar,1425,3,2,12.0,13.0,True,85.41
+Vaishali Nagar,1308,3,3,8.0,8.6,True,86.32
+Mansarovar,1451,3,1,7.0,10.0,True,88.93
+Mansarovar,1283,2,2,6.0,9.5,False,74.61
+Malviya Nagar,1938,5,2,1.0,6.0,True,174.43
+Mansarovar,1091,2,2,6.0,7.6,False,68.64
+Jagatpura,1627,3,2,12.0,12.9,True,78.4
+Jagatpura,1157,2,2,14.0,14.8,True,45.88
+Malviya Nagar,482,1,1,11.0,5.7,False,33.3
+C-Scheme,601,2,2,8.0,0.5,True,61.31
+Mansarovar,1610,3,3,16.0,10.7,True,94.01
+Mansarovar,1193,2,2,11.0,9.5,False,66.45
+Jagatpura,2038,4,1,9.0,11.7,True,94.64
+Mansarovar,2256,4,3,2.0,9.8,True,144.42
+Malviya Nagar,1602,3,2,24.0,6.3,True,91.46
+Mansarovar,682,1,1,10.0,10.7,True,41.7
+Mansarovar,2092,4,2,18.0,8.6,False,107.26
+Jagatpura,1542,3,3,6.0,12.1,False,73.33
+Vaishali Nagar,1560,3,2,29.0,9.4,True,72.56
+C-Scheme,1024,2,2,6.0,2.3,False,112.23
+Mansarovar,1167,2,2,10.0,8.6,False,69.64
+Mansarovar,2485,5,3,13.0,7.9,True,146.08
+Jagatpura,1651,3,2,8.0,11.8,True,89.58
+Mansarovar,1654,3,3,3.0,9.8,True,109.45
+Vaishali Nagar,1411,2,2,23.0,8.7,False,86.5
+Vaishali Nagar,2391,5,2,10.0,8.8,True,185.67
+Jagatpura,1526,3,3,3.0,12.4,False,72.84
+Mansarovar,935,2,2,9.0,9.0,True,56.95
+C-Scheme,1179,2,2,3.0,0.7,True,138.88
+Jagatpura,1429,3,3,14.0,13.5,False,74.11
+Jagatpura,1118,2,2,9.0,11.8,True,55.18
+Vaishali Nagar,1187,2,1,10.0,10.3,True,81.12
+Mansarovar,1549,3,1,8.0,10.8,True,95.27
+Vaishali Nagar,1975,4,2,17.0,7.4,False,115.39
+Mansarovar,918,2,2,8.0,10.3,True,54.19
+Mansarovar,1896,4,2,6.0,9.0,False,115.02
+Malviya Nagar,1355,2,1,10.0,6.3,False,93.5
+Vaishali Nagar,1557,3,2,6.0,7.4,False,108.44
+Mansarovar,1439,3,2,1.0,10.0,True,89.95
+Vaishali Nagar,2195,4,1,5.0,9.1,False,153.8
+Mansarovar,2487,5,3,14.0,9.4,True,132.75
+Vaishali Nagar,1687,3,1,4.0,10.0,True,113.9
+Vaishali Nagar,1147,2,2,5.0,9.6,False,84.46
+Sanganer,1840,4,2,14.0,16.7,True,77.96
+Sanganer,1231,2,2,4.0,13.2,False,48.62
+Jagatpura,2358,5,3,3.0,14.8,True,131.75
+Mansarovar,1501,3,3,,11.0,True,87.08
+Malviya Nagar,1539,3,3,1.0,7.7,True,128.52
+Vaishali Nagar,997,2,1,9.0,11.5,False,63.91
+Jagatpura,1246,2,2,4.0,11.4,False,61.0
+Malviya Nagar,1477,3,2,11.0,6.9,True,129.39
+Jagatpura,840,2,1,7.0,15.6,True,41.24
+Vaishali Nagar,1383,3,2,2.0,8.3,True,110.14
+Jagatpura,963,2,2,19.0,15.7,True,39.27
+Malviya Nagar,2193,5,3,18.0,4.0,True,150.56
+Vaishali Nagar,1629,3,2,4.0,9.7,True,120.68
+Mansarovar,1175,2,2,3.0,10.6,True,74.34
+Vaishali Nagar,1614,3,1,7.0,9.2,False,92.85
+Vaishali Nagar,2385,5,2,23.0,9.0,True,134.45
+Vaishali Nagar,1335,3,3,5.0,8.6,True,87.86
+Jagatpura,1691,3,1,7.0,11.7,True,78.07
+Malviya Nagar,1374,3,2,10.0,5.0,True,109.51
+Malviya Nagar,1580,3,3,5.0,7.2,False,127.83
+Malviya Nagar,1459,3,2,4.0,4.3,True,111.43
+Mansarovar,1173,2,2,10.0,9.7,True,65.98
+Mansarovar,941,2,1,6.0,10.6,True,52.18
+Mansarovar,1421,2,2,3.0,10.5,False,80.05
+Mansarovar,2233,4,3,2.0,8.4,False,160.35
+Jagatpura,1774,4,1,18.0,12.4,True,63.63
+C-Scheme,1313,2,1,12.0,0.9,True,137.67
+Vaishali Nagar,929,1,1,6.0,10.6,True,56.72
+Vaishali Nagar,2044,4,4,4.0,6.9,True,206.34
+Vaishali Nagar,1416,3,3,10.0,11.4,False,91.63
+Mansarovar,1578,3,2,10.0,10.0,False,85.74
+Vaishali Nagar,1424,3,3,6.0,10.6,False,102.41
+Jagatpura,1578,3,2,11.0,14.2,False,75.83
+Vaishali Nagar,1644,4,2,3.0,8.6,True,133.66
+C-Scheme,2165,4,1,14.0,0.5,False,241.83
+Malviya Nagar,2161,4,2,9.0,5.2,False,127.48
+Vaishali Nagar,1407,3,2,3.0,8.4,False,101.29
+Mansarovar,713,1,1,25.0,12.5,False,32.68
+Vaishali Nagar,1659,3,3,19.0,8.0,False,98.47
+Vaishali Nagar,635,1,1,4.0,11.1,True,48.51
+Mansarovar,1442,3,2,2.0,9.8,True,98.0
+Vaishali Nagar,1976,4,3,4.0,9.3,True,133.63
+Jagatpura,1143,2,2,7.0,12.4,True,58.38
+Mansarovar,1593,3,2,11.0,10.1,True,89.67
+Malviya Nagar,1085,2,2,5.0,7.6,True,78.38
+C-Scheme,492,1,1,36.0,2.4,True,41.21
+Vaishali Nagar,1538,3,2,10.0,8.4,True,107.94
+Malviya Nagar,1974,4,4,8.0,6.2,True,148.31
+Jagatpura,2392,5,3,5.0,14.6,False,127.44
+Jagatpura,1605,3,3,3.0,14.0,True,90.32
+Vaishali Nagar,624,1,1,10.0,7.9,True,39.39
+Jagatpura,1135,2,2,9.0,10.4,False,53.98
+Vaishali Nagar,1542,3,3,3.0,8.5,True,111.93
+Mansarovar,2151,4,2,5.0,12.8,True,130.79
+Vaishali Nagar,1625,3,3,3.0,6.8,False,112.28
+Sanganer,1158,2,2,8.0,15.4,False,49.19
+Malviya Nagar,890,2,2,16.0,7.0,True,52.1
+Jagatpura,1420,3,3,7.0,14.1,True,73.18
+C-Scheme,1107,2,1,19.0,1.7,True,93.73
+Vaishali Nagar,1644,3,2,6.0,9.2,True,102.71
+Vaishali Nagar,1570,3,2,25.0,9.0,True,94.44
+Sanganer,1736,3,2,7.0,15.2,False,75.86
+Vaishali Nagar,1654,3,2,18.0,6.0,True,97.66
+Vaishali Nagar,1451,3,2,8.0,7.9,True,98.89
+Malviya Nagar,984,2,2,6.0,5.7,True,78.59
+Jagatpura,1673,3,2,31.0,11.0,True,48.81
+Malviya Nagar,1103,2,2,5.0,4.6,False,88.07
+Malviya Nagar,973,1,1,12.0,8.0,True,58.65
+Mansarovar,1752,3,2,11.0,9.7,True,100.67
+Vaishali Nagar,1053,2,2,31.0,8.3,False,50.44
+Mansarovar,1306,2,2,12.0,10.5,False,72.07
+Malviya Nagar,1433,3,2,,6.7,True,121.0
+Mansarovar,1899,4,3,16.0,9.0,True,106.8
+Mansarovar,1943,4,2,2.0,11.0,False,102.18
+C-Scheme,1611,3,2,23.0,2.2,True,156.11
+Mansarovar,1098,2,2,12.0,12.3,False,53.42
+Mansarovar,1834,4,2,7.0,9.4,False,116.56
+Mansarovar,1546,3,2,6.0,10.3,True,94.17
+C-Scheme,861,2,2,4.0,1.2,False,95.76
+Malviya Nagar,1907,4,3,3.0,4.5,False,132.53
+Mansarovar,1694,3,2,17.0,9.8,True,107.42
+Mansarovar,1422,2,2,33.0,9.2,False,59.83
+Mansarovar,1090,2,1,8.0,9.4,True,66.18
+Mansarovar,1483,3,2,14.0,10.7,True,78.15
+Sanganer,2098,4,2,16.0,13.6,True,68.22
+Mansarovar,2081,4,2,15.0,11.6,True,125.64
+Jagatpura,930,2,2,2.0,13.1,True,48.8
+Malviya Nagar,1461,3,2,19.0,6.6,True,88.47
+Sanganer,1531,3,1,7.0,14.1,False,56.79
+C-Scheme,1437,3,1,2.0,0.7,True,162.86
+Mansarovar,986,2,2,4.0,10.4,True,60.6
+Malviya Nagar,1433,3,1,,4.3,False,109.92
+Malviya Nagar,2289,5,2,2.0,3.1,True,172.32
+Jagatpura,618,2,2,12.0,12.7,True,26.63
+Jagatpura,981,2,2,11.0,12.3,True,50.48
+Jagatpura,2471,5,4,6.0,12.3,True,128.77
+Jagatpura,536,1,1,9.0,10.1,True,25.59
+Vaishali Nagar,2029,4,2,9.0,9.5,True,131.67
+Malviya Nagar,680,1,1,9.0,5.3,True,47.91
+Malviya Nagar,1344,3,1,12.0,5.0,True,94.71
+Vaishali Nagar,1993,4,1,14.0,7.6,True,122.75
+Mansarovar,1829,4,3,4.0,9.8,True,121.83
+Jagatpura,1167,2,2,4.0,13.0,False,59.56
+Mansarovar,2230,5,3,9.0,9.5,True,141.94
+Mansarovar,1360,3,3,8.0,10.2,True,82.98
+C-Scheme,1526,3,1,35.0,3.9,True,115.74
+Malviya Nagar,1589,3,3,12.0,5.8,True,119.06
+Vaishali Nagar,1390,3,2,11.0,7.7,True,92.86
+Malviya Nagar,1774,4,3,42.0,5.6,True,105.02
+Sanganer,1131,2,2,17.0,16.9,True,40.19
+C-Scheme,1799,4,3,38.0,0.5,True,166.9
+Malviya Nagar,1585,4,3,3.0,5.7,True,111.65
+Sanganer,815,2,2,13.0,13.3,True,29.02
+Vaishali Nagar,1518,2,2,18.0,11.1,True,98.23
+Vaishali Nagar,1700,4,2,10.0,11.4,True,121.91
+Mansarovar,1645,3,3,8.0,10.0,True,108.03
+Mansarovar,914,1,1,22.0,12.6,True,46.0
+Malviya Nagar,1553,3,3,7.0,6.3,True,126.1
+Mansarovar,1178,2,2,8.0,11.3,True,77.19
+Mansarovar,1471,3,3,17.0,12.6,True,73.4
+Vaishali Nagar,1845,4,3,7.0,8.1,True,137.23
+Mansarovar,1160,2,2,16.0,9.0,False,54.95
+Mansarovar,1317,3,2,14.0,11.3,True,71.37
+Malviya Nagar,906,2,2,12.0,5.2,True,62.6
+Mansarovar,2318,5,4,7.0,9.1,True,140.27
+Vaishali Nagar,1226,2,1,3.0,9.7,False,80.95
+Malviya Nagar,1659,3,1,2.0,7.2,True,132.27
+Mansarovar,1193,2,1,11.0,10.7,True,56.4
+Malviya Nagar,1415,2,2,3.0,4.9,False,108.89
+Vaishali Nagar,1168,3,2,3.0,8.1,True,90.38
+Mansarovar,1711,3,3,3.0,8.9,True,97.91
+Mansarovar,1596,3,2,3.0,8.8,False,100.22
+Vaishali Nagar,2105,4,1,6.0,10.9,True,147.21
+Sanganer,1444,3,1,2.0,14.9,True,62.7
+C-Scheme,1955,4,2,6.0,2.1,True,245.51
+Vaishali Nagar,1247,3,2,10.0,10.1,True,76.96
+Jagatpura,1239,2,1,16.0,12.1,True,49.25
+C-Scheme,1865,3,2,7.0,2.3,True,208.48
+C-Scheme,1012,2,2,10.0,3.5,False,93.91
+Mansarovar,1095,2,2,10.0,11.7,True,67.11
+Vaishali Nagar,1054,2,2,9.0,7.0,False,60.55
+Malviya Nagar,1118,2,2,6.0,8.0,False,72.38
+Mansarovar,2035,4,2,1.0,9.4,True,115.91
+Mansarovar,1999,4,1,,8.5,True,99.68
+Jagatpura,1284,2,2,8.0,12.4,True,57.79
+Sanganer,1486,3,1,7.0,16.2,True,64.99
+Mansarovar,2493,5,1,14.0,9.4,False,105.91
+Jagatpura,563,1,1,1.0,13.5,False,23.11
+Malviya Nagar,1407,3,2,8.0,8.1,True,103.44
+Vaishali Nagar,902,2,2,13.0,9.7,True,55.55
+Malviya Nagar,1450,3,2,6.0,4.7,True,142.22
+Jagatpura,1073,2,2,9.0,13.3,True,48.35
+Mansarovar,1876,3,2,3.0,10.3,True,134.38
+Mansarovar,1951,4,4,16.0,13.0,True,121.22
+C-Scheme,1092,2,2,17.0,1.2,False,109.93
+Malviya Nagar,1384,2,2,5.0,5.0,True,106.65
+Mansarovar,1515,3,3,7.0,7.2,True,96.95
+Mansarovar,1117,2,1,8.0,8.9,True,59.78
+Sanganer,1263,3,2,3.0,14.3,True,58.95
+Mansarovar,2481,4,3,7.0,9.6,True,150.06
+Mansarovar,1228,2,1,22.0,10.2,True,59.44
+Mansarovar,2066,4,4,12.0,11.1,True,125.75
+Malviya Nagar,1166,3,2,32.0,4.3,True,59.43
+Jagatpura,1686,3,2,20.0,11.7,False,60.32
+Malviya Nagar,1629,4,3,8.0,4.9,False,121.05
+Mansarovar,1280,3,1,12.0,10.3,True,72.71
+Jagatpura,1234,2,2,10.0,13.0,False,55.78
+Malviya Nagar,2180,4,2,9.0,6.4,True,169.72
+Mansarovar,1785,3,1,4.0,10.4,True,94.85
+Sanganer,1370,3,3,30.0,14.5,False,43.86
+Mansarovar,1110,2,2,16.0,11.2,False,50.18
+Mansarovar,1659,3,3,2.0,11.6,True,125.5
+Mansarovar,1075,2,2,8.0,12.1,True,57.77
+Malviya Nagar,1638,4,3,2.0,7.1,True,128.29
+Jagatpura,1620,3,2,13.0,13.5,True,78.33
+Mansarovar,534,1,1,4.0,8.1,False,37.93
+Jagatpura,1086,2,2,16.0,12.6,True,48.08
+Jagatpura,1572,3,1,21.0,12.4,True,61.53
+Vaishali Nagar,1548,3,2,6.0,9.0,True,99.37
+Vaishali Nagar,843,2,2,7.0,8.4,True,56.48
+Jagatpura,1523,3,3,8.0,13.1,True,82.49
+Malviya Nagar,1560,3,1,9.0,6.6,True,110.74
+Malviya Nagar,1537,3,2,1.0,5.6,True,123.92
+Mansarovar,1906,4,2,23.0,9.7,True,88.96
+Mansarovar,715,2,2,12.0,11.4,True,43.68
+Jagatpura,1816,4,3,21.0,11.9,False,76.53
+Jagatpura,1959,4,2,22.0,13.2,False,71.04
+Jagatpura,1239,3,1,8.0,18.1,True,57.41
+Mansarovar,1148,2,2,5.0,10.3,True,74.73
+Mansarovar,1134,2,2,12.0,9.9,False,66.02
+Mansarovar,1211,2,2,12.0,8.0,True,77.1
+Vaishali Nagar,1030,2,2,7.0,11.0,True,75.91
+Vaishali Nagar,1173,2,2,12.0,6.4,True,69.66
+Jagatpura,1275,2,2,5.0,12.4,True,60.83
+Jagatpura,1674,3,2,8.0,10.7,True,85.46
+Mansarovar,1947,4,1,22.0,9.6,True,102.02
+Mansarovar,1360,2,2,16.0,10.7,True,69.1
+Mansarovar,1859,4,1,8.0,10.0,True,106.11
+C-Scheme,1570,3,3,13.0,3.3,True,164.0
+Vaishali Nagar,1295,3,2,,8.7,True,78.91
+Jagatpura,1724,4,2,2.0,12.7,True,103.35
+Vaishali Nagar,1958,4,1,7.0,8.1,True,157.43
+Vaishali Nagar,1242,3,1,16.0,10.6,True,72.26
+Mansarovar,1001,2,2,1.0,9.9,False,67.25
+Mansarovar,524,1,1,4.0,9.0,True,38.33
+Sanganer,1320,2,1,9.0,14.8,True,51.67
+Jagatpura,1014,2,2,8.0,13.2,True,51.74
+Sanganer,2203,5,1,12.0,15.2,True,77.73
+Vaishali Nagar,1644,3,3,19.0,9.3,True,96.34
+Jagatpura,1144,2,1,6.0,12.2,True,59.84
+Malviya Nagar,914,2,2,3.0,6.7,True,59.95
+Vaishali Nagar,1525,3,1,18.0,9.4,True,101.93
+Jagatpura,2506,5,1,,12.3,False,132.08
+Mansarovar,1286,2,2,6.0,7.7,True,76.59
+Vaishali Nagar,916,2,1,16.0,7.9,True,55.28
+C-Scheme,1624,3,2,11.0,4.5,False,145.39
+Mansarovar,1643,3,2,13.0,7.5,False,89.3
+Malviya Nagar,1646,3,1,17.0,4.2,True,104.16
+Jagatpura,1069,2,2,7.0,12.5,True,58.54
+C-Scheme,2125,4,2,6.0,0.5,True,260.95
+Malviya Nagar,967,2,2,23.0,6.7,True,50.67
+Malviya Nagar,1432,3,1,26.0,4.9,True,79.89
+Mansarovar,1063,2,2,16.0,8.3,True,57.07
+Vaishali Nagar,1548,3,2,8.0,8.4,True,106.71
+Vaishali Nagar,1576,3,1,11.0,8.6,True,119.02
+Mansarovar,1182,3,2,8.0,7.5,False,66.26
+Mansarovar,1222,2,2,13.0,10.3,True,67.78
+Malviya Nagar,1217,3,2,31.0,5.1,False,59.9
+Malviya Nagar,2042,4,1,12.0,6.7,True,144.06
+C-Scheme,1141,2,2,9.0,0.5,True,122.23
+Malviya Nagar,1727,3,2,5.0,7.8,True,134.63
+Jagatpura,1251,3,1,25.0,14.1,True,44.06
+C-Scheme,1449,3,1,13.0,1.0,True,134.85
+Mansarovar,1061,2,1,6.0,12.2,True,62.03
+Mansarovar,2486,5,3,9.0,8.5,True,134.35
+Mansarovar,2268,5,2,30.0,10.2,False,94.28
+Mansarovar,815,2,2,8.0,10.9,True,54.53
+Jagatpura,1550,4,3,5.0,13.7,False,77.97
+Mansarovar,1732,3,3,7.0,11.7,True,102.85
+Malviya Nagar,1032,2,2,10.0,5.5,True,90.57
+Vaishali Nagar,1351,3,1,7.0,11.9,False,78.4
+Vaishali Nagar,695,1,1,8.0,8.6,True,46.56
+Mansarovar,893,2,2,8.0,10.5,True,53.71
+Malviya Nagar,1287,2,2,3.0,7.0,True,106.08
+Mansarovar,1645,3,1,16.0,8.9,False,81.98
+Vaishali Nagar,2258,5,2,17.0,8.2,False,137.85
+Vaishali Nagar,1068,2,2,6.0,9.4,True,71.74
+Mansarovar,2607,5,2,7.0,10.6,True,162.44
+Sanganer,1530,3,3,,14.3,True,61.64
+Sanganer,1726,3,2,27.0,14.7,False,57.81
+Malviya Nagar,1240,2,1,5.0,7.8,True,96.75
+Sanganer,1363,3,2,8.0,17.2,True,50.43
+C-Scheme,1366,3,3,11.0,1.3,True,130.01
+Mansarovar,917,2,2,20.0,11.1,False,48.15
+Vaishali Nagar,930,1,1,3.0,11.5,True,70.9
+Jagatpura,1399,3,2,12.0,14.4,True,63.08
+Vaishali Nagar,551,1,1,8.0,7.8,True,37.13
+Malviya Nagar,1048,2,1,3.0,7.6,True,78.58
+Malviya Nagar,1245,2,1,2.0,6.1,True,94.51
+Jagatpura,1793,3,2,9.0,13.9,False,73.3
+Sanganer,1337,2,2,,15.3,True,37.88
+Sanganer,1541,3,2,10.0,14.8,True,59.53
+Jagatpura,1244,3,2,6.0,14.6,True,70.62
+Jagatpura,1456,2,2,27.0,12.7,False,46.8
+Mansarovar,1952,4,2,10.0,11.4,False,103.1
+Vaishali Nagar,1479,3,2,12.0,8.1,True,113.59
+C-Scheme,2346,5,1,5.0,0.5,True,275.89
+Sanganer,1059,2,2,15.0,13.8,True,44.27
+Jagatpura,1578,3,2,7.0,13.8,True,75.11
+Jagatpura,889,1,1,13.0,13.8,False,35.93
+Mansarovar,1170,2,2,13.0,10.5,True,70.77
+Mansarovar,2084,4,1,4.0,8.0,False,137.55
+Vaishali Nagar,828,2,1,4.0,9.5,True,64.6
+Mansarovar,2099,4,3,6.0,9.9,True,153.21
+Mansarovar,890,2,2,11.0,10.5,False,50.14
+Vaishali Nagar,619,1,1,5.0,8.8,True,41.66
+Vaishali Nagar,1136,2,2,6.0,7.3,True,76.06
+Jagatpura,1347,3,2,7.0,12.3,False,62.36
+Mansarovar,2355,5,3,4.0,11.0,True,141.85
+Malviya Nagar,617,1,1,9.0,4.9,False,43.58
+Mansarovar,1716,3,3,6.0,10.4,False,120.51
+Jagatpura,1925,4,2,1.0,14.6,True,119.51
+C-Scheme,930,1,1,9.0,1.9,True,108.37
+Mansarovar,2520,5,3,12.0,9.6,False,131.98
+Vaishali Nagar,1620,3,3,20.0,9.9,True,86.14
+Vaishali Nagar,1341,3,3,22.0,8.5,True,78.57
+Mansarovar,1937,4,2,3.0,9.4,False,104.56
+Malviya Nagar,972,2,1,11.0,6.2,False,66.94
+Mansarovar,1059,2,2,9.0,10.8,True,68.74
+Malviya Nagar,1179,2,1,11.0,6.4,False,67.7
+Malviya Nagar,746,2,1,5.0,6.6,False,53.71
+Mansarovar,1419,3,3,7.0,10.6,True,87.38
+Vaishali Nagar,1417,3,1,15.0,6.6,True,89.46
+Vaishali Nagar,1466,3,2,5.0,11.0,False,113.39
+C-Scheme,1411,3,2,8.0,1.5,True,143.97
+Malviya Nagar,963,2,2,7.0,6.9,True,76.55
+Mansarovar,920,2,2,11.0,10.1,True,54.83
+Jagatpura,977,2,2,5.0,13.7,True,50.21
+Mansarovar,1577,3,3,14.0,9.1,False,79.84
+Mansarovar,1043,2,2,9.0,10.4,True,64.4
+Vaishali Nagar,1336,2,2,3.0,7.4,False,97.33
+Mansarovar,805,2,2,8.0,9.3,True,49.75
+Vaishali Nagar,1325,2,2,11.0,11.6,True,74.52
+Sanganer,2011,4,4,9.0,14.6,True,83.91
+Sanganer,2038,4,2,18.0,12.9,False,73.73
+Mansarovar,1877,4,4,19.0,11.8,False,109.59
+Malviya Nagar,1896,4,3,13.0,8.6,False,142.75
+Jagatpura,1466,3,2,21.0,14.0,True,70.67
+Jagatpura,2028,4,3,24.0,13.3,True,86.83
+Vaishali Nagar,1520,3,3,2.0,10.7,True,118.39
+Vaishali Nagar,753,2,2,9.0,8.3,False,50.14
+C-Scheme,1520,3,1,7.0,0.5,True,146.92
+Malviya Nagar,829,2,2,4.0,6.4,True,65.83
+Sanganer,906,2,2,18.0,16.6,True,34.31
+Malviya Nagar,2407,5,3,4.0,6.6,True,211.79
+Sanganer,1808,4,4,7.0,14.9,False,76.36
+C-Scheme,1936,3,3,12.0,3.7,True,214.31
+Mansarovar,1132,2,1,17.0,12.3,True,60.08
+Sanganer,1094,2,2,18.0,14.8,False,38.48
+Vaishali Nagar,1820,4,1,5.0,10.9,True,132.41
+Mansarovar,1597,3,3,9.0,11.2,True,102.19
+Jagatpura,1455,3,2,9.0,14.0,True,66.67
+Malviya Nagar,1892,4,2,5.0,8.6,False,130.73
+Vaishali Nagar,686,1,1,17.0,8.0,True,41.48
+Mansarovar,1233,2,2,10.0,8.4,True,70.27
+Malviya Nagar,1155,2,1,4.0,6.4,True,96.16
+Malviya Nagar,1730,3,2,21.0,5.9,True,110.04
+Malviya Nagar,1561,3,2,11.0,6.9,True,123.52
+Vaishali Nagar,2348,5,2,2.0,8.6,True,156.88
+Vaishali Nagar,1213,2,2,12.0,10.1,False,78.52
+Mansarovar,1056,2,1,6.0,10.7,True,59.26
+Jagatpura,1198,2,2,15.0,12.9,False,60.49
+Jagatpura,920,1,1,2.0,11.5,True,44.28
+C-Scheme,1920,4,3,2.0,0.5,True,274.15
+Vaishali Nagar,1096,2,1,9.0,11.2,False,64.4
+Malviya Nagar,466,1,1,21.0,5.5,False,26.2
+C-Scheme,1247,2,2,3.0,1.7,False,144.64
+Mansarovar,1391,2,1,6.0,10.7,True,75.93
+Jagatpura,1195,2,1,7.0,14.0,False,56.03
+Malviya Nagar,1501,3,2,7.0,5.7,True,120.0
+Mansarovar,939,2,2,8.0,9.3,False,56.37
+Mansarovar,935,2,2,15.0,12.0,True,55.48
+Mansarovar,1548,3,2,9.0,8.7,True,96.47
+Mansarovar,1587,4,3,1.0,8.8,False,112.14
+Malviya Nagar,1423,3,2,6.0,7.2,True,122.52
+Malviya Nagar,2124,5,2,6.0,7.0,True,175.49
+Jagatpura,484,1,1,10.0,11.9,True,23.6
+Sanganer,1256,2,2,13.0,14.8,False,43.11
+Vaishali Nagar,1976,4,2,26.0,7.2,True,100.27
+Mansarovar,890,2,2,14.0,9.2,False,48.46
+Sanganer,1533,3,2,4.0,16.7,False,75.34
+Jagatpura,1220,2,2,11.0,14.2,True,52.24
+Vaishali Nagar,643,1,1,7.0,8.8,True,38.04
+Vaishali Nagar,917,2,2,13.0,10.5,True,53.29
+Malviya Nagar,1540,2,2,11.0,5.0,False,103.66
+C-Scheme,1056,2,1,2.0,0.7,True,136.23
+Malviya Nagar,1650,3,1,17.0,4.8,True,98.27
+Malviya Nagar,1525,3,1,20.0,5.4,True,99.4
+Jagatpura,1027,2,2,1.0,11.6,True,59.55
+Mansarovar,1650,3,2,19.0,9.7,True,79.8
+Mansarovar,1114,2,2,23.0,9.3,True,53.76
+Jagatpura,1538,3,2,8.0,12.2,True,83.1
+Malviya Nagar,1039,2,2,6.0,4.8,True,73.89
+Mansarovar,1272,3,2,5.0,9.4,False,73.24
+Malviya Nagar,1565,3,3,19.0,7.6,True,117.14
+Jagatpura,1349,3,3,20.0,11.7,True,56.76
+Jagatpura,1446,3,2,6.0,12.3,True,77.79
+Jagatpura,2348,5,1,9.0,11.9,True,125.04
+Jagatpura,1400,3,2,26.0,11.6,True,54.52
+Malviya Nagar,1392,3,1,1.0,6.7,False,93.63
+Mansarovar,1186,2,2,10.0,10.5,False,66.41
+Malviya Nagar,2401,5,1,14.0,5.3,True,155.46
+Malviya Nagar,1340,2,1,3.0,5.9,False,92.27
+Mansarovar,1962,4,3,8.0,9.8,True,122.08
+Malviya Nagar,1991,4,2,8.0,7.0,True,147.38
+Vaishali Nagar,1257,3,1,10.0,10.3,True,78.17
+Jagatpura,769,1,1,3.0,12.7,True,44.77
+Vaishali Nagar,1734,3,1,10.0,8.1,True,133.97
+Vaishali Nagar,1474,3,2,,8.9,True,77.09
+Sanganer,1343,3,2,1.0,14.3,True,68.48
+Mansarovar,1846,4,3,11.0,9.3,True,109.2
+Malviya Nagar,998,2,2,6.0,4.5,False,74.08
+Malviya Nagar,1473,3,2,4.0,6.4,True,104.68
+Vaishali Nagar,1621,3,2,8.0,6.7,True,120.27
+Malviya Nagar,1447,3,2,4.0,5.2,True,124.96
+Malviya Nagar,628,1,1,11.0,7.1,True,44.79
+Sanganer,1517,3,2,10.0,16.0,True,57.89
+Vaishali Nagar,1503,3,2,2.0,9.6,False,112.05
+Vaishali Nagar,1150,3,3,10.0,8.3,True,83.95
+Sanganer,1242,2,2,2.0,14.8,True,61.48
+Mansarovar,1903,4,2,15.0,9.0,False,89.94
+Jagatpura,1095,2,2,6.0,12.5,False,52.63
+C-Scheme,1497,3,2,25.0,3.3,True,124.56
+Jagatpura,1483,3,2,22.0,12.7,False,57.18
+Jagatpura,2006,4,1,4.0,14.2,False,93.68
+Jagatpura,591,1,1,16.0,11.5,False,22.37
+Mansarovar,802,1,1,8.0,9.6,False,44.8
+Mansarovar,671,1,1,10.0,12.7,True,41.48
+Jagatpura,1522,3,3,15.0,12.8,True,73.85
+Jagatpura,1636,3,2,23.0,11.6,False,69.25
+Vaishali Nagar,2134,5,1,8.0,9.3,False,126.74
+Vaishali Nagar,1246,2,1,1.0,10.3,True,77.44
+C-Scheme,1170,2,2,5.0,0.5,False,117.12
+Vaishali Nagar,410,1,1,8.0,8.3,True,29.75
+C-Scheme,1519,3,3,3.0,0.6,True,202.33
+Mansarovar,1187,2,1,21.0,11.7,False,51.31
+Malviya Nagar,1552,3,2,2.0,6.4,True,129.19
+Vaishali Nagar,874,2,2,8.0,7.6,True,59.07
+Malviya Nagar,1610,3,2,25.0,7.5,False,91.38
+Jagatpura,1333,2,2,,12.7,False,68.96
+Malviya Nagar,1159,2,1,15.0,5.8,False,66.76
+Vaishali Nagar,1231,2,2,4.0,10.3,True,79.26
+Mansarovar,1469,3,3,2.0,9.8,False,98.22
+Vaishali Nagar,1026,2,2,5.0,9.6,False,75.56
+Vaishali Nagar,1040,2,2,7.0,10.1,True,87.09
+Sanganer,1611,3,2,16.0,12.8,True,55.08

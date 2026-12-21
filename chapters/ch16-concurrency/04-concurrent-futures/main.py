@@ -30,9 +30,8 @@ def first_finished(words: list[str]) -> list[str]:
         futures: dict[Future[tuple[str, int]], str] = {
             pool.submit(slow_lookup, w): w for w in words
         }
-        return [
-            future.result()[0] for future in as_completed(futures)
-        ]  # completion order
+        # completion order
+        return [future.result()[0] for future in as_completed(futures)]
 
 
 def checksums(chunks: list[bytes], workers: int | None = None) -> list[str]:

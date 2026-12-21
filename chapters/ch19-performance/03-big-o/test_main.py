@@ -28,9 +28,8 @@ def test_duplicates() -> None:
 def test_step_counts_by_hand() -> None:
     items = list(range(8))
     assert steps(linear_search, items, -1) == 8  # looks at every item
-    assert (
-        steps(binary_search, items, -1) == 4
-    )  # range of 8 -> 4 -> 2 -> 1 -> 0: log2(8) + 1
+    # range of 8 -> 4 -> 2 -> 1 -> 0: log2(8) + 1
+    assert steps(binary_search, items, -1) == 4
     assert steps(has_duplicates_pairs, items) == 28  # 8 x 7 / 2 pairs
     assert steps(has_duplicates_set, items) == 8
 
@@ -42,6 +41,5 @@ def test_growth_rates() -> None:
     assert lin2 == 2 * lin1  # O(n): double n, double the work
     assert set2 == 2 * set1
     assert bin2 == bin1 + 1  # O(log n): double n, one more step
-    assert pairs2 / pairs1 == pytest.approx(
-        4, rel=0.01
-    )  # O(n²): double n, four times the work
+    # O(n²): double n, four times the work
+    assert pairs2 / pairs1 == pytest.approx(4, rel=0.01)

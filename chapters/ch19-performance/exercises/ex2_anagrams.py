@@ -19,6 +19,5 @@ def groups_fast(words: list[str]) -> list[list[str]]:
     by_key: dict[str, list[str]] = {}
     for word in words:
         by_key.setdefault("".join(sorted(word)), []).append(word)
-    return list(
-        by_key.values()
-    )  # dicts keep insertion order, so the result matches groups_slow
+    # dicts keep insertion order, so the result matches groups_slow
+    return list(by_key.values())

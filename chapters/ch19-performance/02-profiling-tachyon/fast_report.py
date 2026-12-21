@@ -14,9 +14,8 @@ LINE = re.compile(r'^(\S+) .*?"GET (\S+) HTTP/1\.1" (\d{3}) (\d+)$')  # compiled
 
 
 def build_report(lines: list[str]) -> str:
-    unique_ips: set[str] = (
-        set()
-    )  # a set: membership checks take the same time however big it gets
+    # a set: membership checks take the same time however big it gets
+    unique_ips: set[str] = set()
     errors = 0
     total_bytes = 0
     hits: Counter[str] = Counter()

@@ -65,9 +65,8 @@ class RateCache:
             "rate": str(q.rate),
             "date": q.date,
         }
-        self.data = {
-            day: self.data[day] for day in sorted(self.data)[-7:]
-        }  # keep a week
+        # keep a week
+        self.data = {day: self.data[day] for day in sorted(self.data)[-7:]}
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, indent=2), encoding="utf-8")
 

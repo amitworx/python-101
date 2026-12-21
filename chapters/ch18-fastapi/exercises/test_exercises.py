@@ -77,6 +77,5 @@ def test_ex5_dockerfile() -> None:
     assert "uv sync --locked --no-dev" in text
     assert "\nUSER app" in text
     assert "NOTES_DB_PATH=/data/notes.db" in text
-    assert (
-        "NOTES_API_KEY" not in text.split("ENV", 1)[1].split("\n")[0]
-    )  # the key is given at run time
+    # the key is given at run time
+    assert "NOTES_API_KEY" not in text.split("ENV", 1)[1].split("\n")[0]

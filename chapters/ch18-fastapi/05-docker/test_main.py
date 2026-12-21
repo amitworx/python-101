@@ -24,14 +24,14 @@ def test_health() -> None:
 def test_dockerfile_follows_good_practice() -> None:
     dockerfile = (HERE / "Dockerfile").read_text()
     assert "uv sync --locked --no-dev" in dockerfile
+    # cache-friendly order
     assert dockerfile.index("COPY pyproject.toml uv.lock") < dockerfile.index(
         "COPY main.py"
-    )  # cache-friendly order
+    )
     assert "\nUSER app" in dockerfile  # never run as root
     assert "HEALTHCHECK" in dockerfile
-    assert (
-        "ENV API_KEY" not in dockerfile and "ARG API_KEY" not in dockerfile
-    )  # secrets at run time, not build time
+    # secrets at run time, not build time
+    assert "ENV API_KEY" not in dockerfile and "ARG API_KEY" not in dockerfile
 
 
 def test_dockerignore_keeps_secrets_and_junk_out() -> None:

@@ -12,9 +12,8 @@ import numpy as np
 def basics() -> None:
     temps = np.array([31.5, 33.0, 29.8, 35.2, 36.1, 34.4, 30.0])  # a week in Jaipur
     print(temps.dtype, temps.shape, temps.ndim)
-    print(
-        temps.mean().round(2), temps.max(), temps.argmax()
-    )  # argmax: index of the max
+    # argmax: index of the max
+    print(temps.mean().round(2), temps.max(), temps.argmax())
     print((temps * 9 / 5 + 32).round(1))  # whole-array arithmetic, no loop
     print(temps[temps > 33])  # boolean mask
     print(np.where(temps > 33, "hot", "ok"))
@@ -25,9 +24,8 @@ def two_d() -> None:
     sales = np.array([[12, 15, 14, 20], [8, 9, 11, 10], [20, 18, 25, 30]])
     print(sales.shape, sales.sum(), sales.sum(axis=0), sales.sum(axis=1))
     print(sales[2, 3], sales[:, 0], sales[1])
-    growth = (
-        sales / sales[:, :1] - 1
-    )  # broadcasting: each row divided by its first column
+    # broadcasting: each row divided by its first column
+    growth = sales / sales[:, :1] - 1
     print((growth * 100).round(0))
 
 
@@ -47,17 +45,15 @@ def speed(n: int = 1_000_000) -> tuple[float, float]:
 
 def linear_algebra() -> np.ndarray:
     """A tiny 'model': predicted price = features @ weights (Chapter 20 builds on this)."""
-    features = np.array(
-        [[1200, 2, 5], [800, 1, 10], [1500, 3, 2]]
-    )  # sq ft, bedrooms, age
+    # sq ft, bedrooms, age
+    features = np.array([[1200, 2, 5], [800, 1, 10], [1500, 3, 2]])
     weights = np.array([4_000, 250_000, -30_000])
     return features @ weights
 
 
 def random_numbers(seed: int = 42) -> np.ndarray:
-    rng = np.random.default_rng(
-        seed
-    )  # always use a seeded Generator for repeatable results
+    # always use a seeded Generator for repeatable results
+    rng = np.random.default_rng(seed)
     return rng.normal(loc=170, scale=8, size=5).round(1)
 
 
