@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch21-calling-llms/01-how-llm-apis-work/main.py
+uv run pytest chapters/ch21-calling-llms
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch21-calling-llms/01-how-llm-apis-work/main.py
 | 21.4 Prompt templates | [`04-prompt-templates/`](04-prompt-templates/) |
 | 21.5 Errors retries costs | [`05-errors-retries-costs/`](05-errors-retries-costs/) |
 | 21.6 Project study assistant | [`06-project-study-assistant/`](06-project-study-assistant/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._
