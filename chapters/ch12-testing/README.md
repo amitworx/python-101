@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch12-testing/01-why-test/main.py
+uv run pytest chapters/ch12-testing
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch12-testing/01-why-test/main.py
 | 12.4 Mocking | [`04-mocking/`](04-mocking/) |
 | 12.5 Coverage | [`05-coverage/`](05-coverage/) |
 | 12.6 Project shopping cart tdd | [`06-project-shopping-cart-tdd/`](06-project-shopping-cart-tdd/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._

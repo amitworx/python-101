@@ -13,7 +13,9 @@ import sys
 def pytest_pycollect_makemodule(module_path, parent):
     folder = str(module_path.parent)
     for sibling in module_path.parent.glob("*.py"):
-        sys.modules.pop(sibling.stem, None)
+        loaded = sys.modules.get(sibling.stem)
+        if loaded is not None and getattr(loaded, "__file__", None) != str(sibling):
+            sys.modules.pop(sibling.stem)
     if folder in sys.path:
         sys.path.remove(folder)
     sys.path.insert(0, folder)
