@@ -1,0 +1,17 @@
+# A GitHub Actions workflow for a typical project: lint, type-check and test.
+# Copy to .github/workflows/ci.yml in your own repo. (Chapter 14 explains each part.)
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy src
+      - run: uv run pytest
