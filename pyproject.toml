@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 license = "MIT"
 dependencies = [
+    "pydantic[email]>=2.14.4",
     "rich>=15.0.0",
     "tzdata>=2026.6",
 ]

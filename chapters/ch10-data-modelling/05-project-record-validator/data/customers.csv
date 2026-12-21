@@ -1,0 +1,7 @@
+id,name,email,phone,signup_date,plan,monthly_spend
+1,  asha rao ,ASHA@example.com,+91 98290 12345,2026-03-01,pro,1499
+2,Ravi Kumar,ravi.kumar@example.in,9876543210,01/04/2026,Free,0
+3,M,meera@,12345,2026-13-01,gold,abc
+4,Kabir Singh,kabir@example.com,98765-43210,2026-05-20,PRO,
+5,Zoya Khan,zoya@example.com,9123456789,2026-06-15,free,-50
+6,Arjun Mehta,arjun@example.org,08123456789,2026-07-04,pro,2999.5
