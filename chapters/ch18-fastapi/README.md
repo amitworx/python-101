@@ -4,6 +4,7 @@ Code for this chapter, one folder per topic. Run any example from the repo root,
 
 ```bash
 uv run chapters/ch18-fastapi/01-routes-and-params/main.py
+uv run pytest chapters/ch18-fastapi
 ```
 
 | Topic | Folder |
@@ -14,5 +15,6 @@ uv run chapters/ch18-fastapi/01-routes-and-params/main.py
 | 18.4 Testing apis | [`04-testing-apis/`](04-testing-apis/) |
 | 18.5 Docker | [`05-docker/`](05-docker/) |
 | 18.6 Project notes api | [`06-project-notes-api/`](06-project-notes-api/) |
+| Exercise solutions | [`exercises/`](exercises/) |
 
-_Status: examples are added as the chapter is written._
+_Status: complete. All examples tested on Python 3.14 and 3.15._

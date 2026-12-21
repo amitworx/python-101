@@ -1,0 +1,9 @@
+# docker compose up --build    then open http://localhost:8000/docs
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      GREETING: Namaste
+    restart: unless-stopped
