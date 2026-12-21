@@ -5,7 +5,10 @@ description = "Runnable examples for the book Python 101 (2027 edition)"
 readme = "README.md"
 requires-python = ">=3.14"
 license = "MIT"
-dependencies = []
+dependencies = [
+    "rich>=15.0.0",
+    "tzdata>=2026.6",
+]
 
 [dependency-groups]
 dev = [
