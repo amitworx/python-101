@@ -9,7 +9,7 @@ def rough_tokens(text: str) -> int:
 
 
 def exact_tokens(
-    client: anthropic.Anthropic, text: str, model: str = "claude-opus-5-5"
+    client: anthropic.Anthropic, text: str, model: str = "claude-opus-5-6"
 ) -> int:
     """Ask the API (free of charge) how many input tokens a request would use."""
     result = client.messages.count_tokens(

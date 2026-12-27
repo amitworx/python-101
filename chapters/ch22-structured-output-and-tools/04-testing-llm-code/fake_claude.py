@@ -18,7 +18,7 @@ def message(
         "id": "msg_test",
         "type": "message",
         "role": "assistant",
-        "model": "claude-opus-5-5",
+        "model": "claude-opus-5-6",
         "content": content,
         "stop_reason": stop_reason,
         "stop_sequence": None,

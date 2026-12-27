@@ -78,7 +78,7 @@ def test_claude_model_caches_the_notes() -> None:
                         "id": "m",
                         "type": "message",
                         "role": "assistant",
-                        "model": "claude-opus-5-5",
+                        "model": "claude-opus-5-6",
                         "content": [],
                         "stop_reason": None,
                         "stop_sequence": None,

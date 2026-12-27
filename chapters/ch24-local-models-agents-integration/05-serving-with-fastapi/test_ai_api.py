@@ -150,7 +150,7 @@ async def test_claude_model_complete() -> None:
                 "id": "m",
                 "type": "message",
                 "role": "assistant",
-                "model": "claude-opus-5-5",
+                "model": "claude-opus-5-6",
                 "content": [{"type": "text", "text": " Done. "}],
                 "stop_reason": "end_turn",
                 "stop_sequence": None,

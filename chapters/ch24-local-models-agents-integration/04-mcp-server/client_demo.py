@@ -14,7 +14,7 @@ from typing import Any
 import anthropic
 from mcp import Client, StdioServerParameters
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 SERVER = StdioServerParameters(
     command=sys.executable, args=[str(Path(__file__).parent / "notes_server.py")]
 )

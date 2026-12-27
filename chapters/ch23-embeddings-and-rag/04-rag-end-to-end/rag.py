@@ -17,7 +17,7 @@ import anthropic
 sys.path.insert(0, str(Path(__file__).parent.parent / "03-vector-search"))
 from vector_store import HANDBOOK, HashingEmbedder, Hit, VectorStore, load_folder  # noqa: E402
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 NOT_FOUND = "I couldn't find that in the sources."
 
 SYSTEM = f"""You answer students' questions about the Asha Learning Centre using only the

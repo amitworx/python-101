@@ -3,7 +3,7 @@
 import anthropic
 from pydantic import BaseModel, ValidationError
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 
 def ask_for_model[T: BaseModel](

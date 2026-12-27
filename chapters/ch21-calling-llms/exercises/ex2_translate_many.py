@@ -10,7 +10,7 @@ async def translate(
 ) -> str:
     async with gate:
         response = await client.messages.create(
-            model="claude-opus-5-5",
+            model="claude-opus-5-6",
             max_tokens=1024,
             system=f"Translate the user's text into {language}. Reply with the translation only.",
             messages=[{"role": "user", "content": text}],

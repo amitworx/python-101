@@ -103,7 +103,7 @@ def test_judge_parses_a_verdict(store: VectorStore) -> None:
             "id": "m",
             "type": "message",
             "role": "assistant",
-            "model": "claude-opus-5-5",
+            "model": "claude-opus-5-6",
             "content": [{"type": "text", "text": json.dumps(verdict)}],
             "stop_reason": "end_turn",
             "stop_sequence": None,

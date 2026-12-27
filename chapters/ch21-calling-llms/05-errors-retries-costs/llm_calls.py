@@ -13,17 +13,17 @@ from typing import Any
 
 import anthropic
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 # US dollars per million tokens, from Anthropic's pricing page in December 2026.
 # Prices change: check https://www.anthropic.com/pricing before relying on them.
 PRICES: dict[str, dict[str, Decimal]] = {
-    "claude-opus-5-5": {
+    "claude-opus-5-6": {
         "input": Decimal("4.00"),
         "output": Decimal("20.00"),
         "cache_read": Decimal("0.20"),
     },
-    "claude-sonnet-5-5": {
+    "claude-sonnet-5-6": {
         "input": Decimal("2.00"),
         "output": Decimal("10.00"),
         "cache_read": Decimal("0.10"),
@@ -173,15 +173,15 @@ def main() -> None:
         Answer("", 2_000, 800, 48_000, False),
     ]
     print(
-        f"{'input':>8} {'output':>7} {'cached':>7} {'Opus 5.5':>10} {'Sonnet 5.5':>11}"
+        f"{'input':>8} {'output':>7} {'cached':>7} {'Opus 5.6':>10} {'Sonnet 5.6':>11}"
     )
     for a in examples:
         print(
-            f"{a.input_tokens:>8,} {a.output_tokens:>7,} {a.cache_read_tokens:>7,} {cost(a):>10.4f} {cost(a, 'claude-sonnet-5-5'):>11.4f}"
+            f"{a.input_tokens:>8,} {a.output_tokens:>7,} {a.cache_read_tokens:>7,} {cost(a):>10.4f} {cost(a, 'claude-sonnet-5-6'):>11.4f}"
         )
     daily = cost(examples[0]) * 500 * 30
     print(
-        f"\na chatbot answering 500 short questions a day on Opus 5.5: about ${daily:.2f} a month"
+        f"\na chatbot answering 500 short questions a day on Opus 5.6: about ${daily:.2f} a month"
     )
 
 

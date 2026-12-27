@@ -17,7 +17,7 @@ from typing import Protocol
 
 import anthropic
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 PRICE_PER_MILLION = {
     "input": Decimal("4.00"),
     "output": Decimal("20.00"),

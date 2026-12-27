@@ -25,7 +25,7 @@ from rag import (  # noqa: E402
     offline_generate,
 )
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 # --- 1. Retrieval: did search find the section that holds the answer? ---------------
 

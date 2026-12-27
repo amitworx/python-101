@@ -13,7 +13,7 @@ from collections.abc import Callable, Iterator
 import anthropic
 import openai
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 
 def stream_claude(
@@ -48,7 +48,7 @@ def stream_openai(
     client: openai.OpenAI,
     prompt: str,
     on_text: Callable[[str], None],
-    model: str = "gpt-6.2-sol",
+    model: str = "gpt-6.3-astra",
 ) -> str:
     pieces = []
     for event in client.responses.create(model=model, input=prompt, stream=True):

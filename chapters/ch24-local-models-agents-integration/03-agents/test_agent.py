@@ -14,7 +14,7 @@ def message(content: list[dict], stop_reason: str, tokens: int = 100) -> dict:
         "id": "msg_1",
         "type": "message",
         "role": "assistant",
-        "model": "claude-opus-5-5",
+        "model": "claude-opus-5-6",
         "content": content,
         "stop_reason": stop_reason,
         "stop_sequence": None,

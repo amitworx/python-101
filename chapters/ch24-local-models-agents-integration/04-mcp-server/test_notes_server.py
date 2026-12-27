@@ -98,7 +98,7 @@ async def test_claude_uses_mcp_tools(notes: Path) -> None:
             "id": "m",
             "type": "message",
             "role": "assistant",
-            "model": "claude-opus-5-5",
+            "model": "claude-opus-5-6",
             "stop_sequence": None,
             "usage": {"input_tokens": 10, "output_tokens": 10},
         } | replies[len(requests) - 1]

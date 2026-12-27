@@ -23,7 +23,7 @@ def message(text: str, stop_reason: str = "end_turn", blocks: bool = True) -> di
         "id": "msg_1",
         "type": "message",
         "role": "assistant",
-        "model": "claude-opus-5-5",
+        "model": "claude-opus-5-6",
         "content": [{"type": "text", "text": text}] if blocks else [],
         "stop_reason": stop_reason,
         "stop_sequence": None,

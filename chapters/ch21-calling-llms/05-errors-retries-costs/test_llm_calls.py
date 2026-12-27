@@ -17,7 +17,7 @@ def message(
         "id": "msg_1",
         "type": "message",
         "role": "assistant",
-        "model": "claude-opus-5-5",
+        "model": "claude-opus-5-6",
         "content": [{"type": "text", "text": text}],
         "stop_reason": stop_reason,
         "stop_sequence": None,
@@ -130,7 +130,7 @@ def test_cost_by_hand() -> None:
     # 1,000 input x $4 + 500 output x $20 + 10,000 cached x $0.20, per million
     answer = Answer("", 1_000, 500, 10_000, False)
     assert cost(answer) == Decimal("0.016")
-    assert cost(answer, "claude-sonnet-5-5") == Decimal("0.008")
+    assert cost(answer, "claude-sonnet-5-6") == Decimal("0.008")
 
 
 def test_budget() -> None:

@@ -5,7 +5,7 @@ from decimal import Decimal
 import anthropic
 from pydantic import BaseModel, Field
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 
 class Ingredient(BaseModel):

@@ -102,7 +102,7 @@ def test_claude_extractor_sends_the_invoice_and_schema() -> None:
             "id": "msg_1",
             "type": "message",
             "role": "assistant",
-            "model": "claude-opus-5-5",
+            "model": "claude-opus-5-6",
             "content": [
                 {"type": "text", "text": json.dumps(recorded("inv-cloudnest"))}
             ],

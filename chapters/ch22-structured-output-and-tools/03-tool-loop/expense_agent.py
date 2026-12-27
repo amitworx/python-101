@@ -17,7 +17,7 @@ import anthropic
 from anthropic import beta_tool
 from anthropic.lib.tools import BetaFunctionTool
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 Category = Literal["food", "travel", "books", "bills", "other"]
 
 

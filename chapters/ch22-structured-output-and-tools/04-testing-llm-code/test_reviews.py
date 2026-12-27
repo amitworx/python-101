@@ -45,7 +45,7 @@ def test_summarise_sends_the_right_request_and_parses_the_reply() -> None:
 
     assert summary.sentiment == "mixed" and summary.issues == ["strap broke"]
     request = fake.last
-    assert request["model"] == "claude-opus-5-5"
+    assert request["model"] == "claude-opus-5-6"
     assert "faithful" in request["system"]
     assert "<review>" in request["messages"][0]["content"]
     assert request["output_config"]["format"]["type"] == "json_schema"

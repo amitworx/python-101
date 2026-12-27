@@ -5,7 +5,7 @@ from typing import Any
 
 import anthropic
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 
 class BudgetExceeded(Exception):

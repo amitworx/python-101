@@ -34,7 +34,7 @@ class ClaudeChat:
     def __init__(
         self,
         client: anthropic.Anthropic | None = None,
-        model: str = "claude-opus-5-5",
+        model: str = "claude-opus-5-6",
         max_tokens: int = 4096,
     ) -> None:
         # finds ANTHROPIC_API_KEY (or an `ant auth login` profile)
@@ -63,7 +63,7 @@ class OpenAIChat:
     """OpenAI's Responses API through the official `openai` SDK."""
 
     def __init__(
-        self, client: openai.OpenAI | None = None, model: str = "gpt-6.2-sol"
+        self, client: openai.OpenAI | None = None, model: str = "gpt-6.3-astra"
     ) -> None:
         self.client = client or openai.OpenAI()  # finds OPENAI_API_KEY
         self.model = model

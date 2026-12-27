@@ -93,7 +93,7 @@ def test_ex5_rerank_ignores_invented_numbers() -> None:
             "id": "m",
             "type": "message",
             "role": "assistant",
-            "model": "claude-opus-5-5",
+            "model": "claude-opus-5-6",
             "content": [
                 {"type": "text", "text": json.dumps({"best": [3, 9, 1, 3, 2]})}
             ],

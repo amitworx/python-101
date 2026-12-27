@@ -16,7 +16,7 @@ import httpx
 
 API_URL = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2026-10-21"  # the API version the request is written for
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 
 def build_request(

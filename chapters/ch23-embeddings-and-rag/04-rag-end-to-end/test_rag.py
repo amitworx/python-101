@@ -83,7 +83,7 @@ def test_claude_generate_sends_system_and_prompt() -> None:
                 "id": "m",
                 "type": "message",
                 "role": "assistant",
-                "model": "claude-opus-5-5",
+                "model": "claude-opus-5-6",
                 "content": [{"type": "text", "text": " Half the fees [1]. "}],
                 "stop_reason": "end_turn",
                 "stop_sequence": None,

@@ -16,7 +16,7 @@ import anthropic
 from invoice_models import Invoice
 from pydantic import ValidationError
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 HERE = Path(__file__).parent
 
 SYSTEM = """You extract data from invoices for an accounts team.

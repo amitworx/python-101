@@ -10,7 +10,7 @@ from typing import Literal
 import anthropic
 from pydantic import BaseModel, Field, ValidationError
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 Sentiment = Literal["positive", "negative", "mixed"]
 
 

@@ -13,7 +13,7 @@ from typing import Any
 import anthropic
 from anthropic import beta_tool
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 # Rupees per unit of each currency. A real app would fetch these (Chapter 15).
 RATES_IN_INR = {

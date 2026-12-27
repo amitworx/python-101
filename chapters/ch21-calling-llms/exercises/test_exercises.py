@@ -27,7 +27,7 @@ def reply(text: str) -> dict:
         "id": "m",
         "type": "message",
         "role": "assistant",
-        "model": "claude-opus-5-5",
+        "model": "claude-opus-5-6",
         "content": [{"type": "text", "text": text}],
         "stop_reason": "end_turn",
         "stop_sequence": None,
@@ -98,7 +98,7 @@ def test_ex3_classifier_checks_and_retries() -> None:
 def test_ex4_save_and_load(tmp_path: Path) -> None:
     ex4 = load("ex4_save_conversation")
     conv = ex4.SavedConversation(
-        "claude-opus-5-5",
+        "claude-opus-5-6",
         "Be kind.",
         [
             {"role": "user", "content": "नमस्ते"},

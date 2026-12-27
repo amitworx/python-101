@@ -20,7 +20,7 @@ from fastapi.responses import StreamingResponse
 from fastapi.security import APIKeyHeader
 from pydantic import BaseModel, Field
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 log = logging.getLogger("ai_api")
 
 

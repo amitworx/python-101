@@ -47,7 +47,7 @@ def test_claude_request_and_reply() -> None:
                 "id": "msg_1",
                 "type": "message",
                 "role": "assistant",
-                "model": "claude-opus-5-5",
+                "model": "claude-opus-5-6",
                 "content": [
                     {"type": "text", "text": "Hello, "},
                     {"type": "text", "text": "Asha!"},
@@ -68,7 +68,7 @@ def test_claude_request_and_reply() -> None:
         "end_turn",
     )
     assert seen["system"] == "Be warm."
-    assert seen["model"] == "claude-opus-5-5"
+    assert seen["model"] == "claude-opus-5-6"
     assert FAKE_ANTHROPIC_KEY in seen["auth"]  # sent as a header, never in the body
 
 
@@ -83,7 +83,7 @@ def test_claude_without_system_sends_none() -> None:
                 "id": "m",
                 "type": "message",
                 "role": "assistant",
-                "model": "claude-opus-5-5",
+                "model": "claude-opus-5-6",
                 "content": [],
                 "stop_reason": "end_turn",
                 "stop_sequence": None,
@@ -106,7 +106,7 @@ def test_openai_request_and_reply() -> None:
                 "id": "resp_1",
                 "object": "response",
                 "created_at": 0,
-                "model": "gpt-6.2-sol",
+                "model": "gpt-6.3-astra",
                 "status": "completed",
                 "output": [
                     {
