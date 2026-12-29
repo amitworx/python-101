@@ -22,6 +22,8 @@ class BankAccount:
         self.history.append(f"+{amount:,.2f}")
 
     def withdraw(self, amount: float) -> None:
+        if amount <= 0:
+            raise ValueError("withdrawal must be positive")
         if amount > self.balance:
             raise ValueError("insufficient funds")
         self.balance -= amount

@@ -28,7 +28,11 @@ def require_key(
     ],
 ) -> None:
     expected = os.environ.get("DOCS_API_KEY", "")
-    if not expected or not key or not secrets.compare_digest(key, expected):
+    if (
+        not expected
+        or not key
+        or not secrets.compare_digest(key.encode(), expected.encode())
+    ):
         raise HTTPException(401, "Missing or wrong X-API-Key")
 
 

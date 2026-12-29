@@ -33,7 +33,7 @@ class BookIn(BaseModel):
 class BookUpdate(BaseModel):
     """Every field optional: send only what changes (for PATCH)."""
 
-    model_config = ConfigDict(extra="forbid")
+    model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
 
     title: Annotated[str | None, Field(min_length=1, max_length=200)] = None
     author: Annotated[str | None, Field(min_length=1, max_length=100)] = None
@@ -90,7 +90,7 @@ def get_book(book_id: int) -> BookOut:
 def update_book(book_id: int, changes: BookUpdate) -> BookOut:
     if book_id not in BOOKS:
         raise HTTPException(status.HTTP_404_NOT_FOUND, f"Book {book_id} not found")
-    data = changes.model_dump(exclude_unset=True)  # only the fields the client sent
+    data = changes.model_dump(exclude_unset=True, exclude_none=True)  # only real values
     if "tags" in data:
         data["tags"] = BookIn.tidy_tags(data["tags"])
     BOOKS[book_id] = BOOKS[book_id].model_copy(update=data)

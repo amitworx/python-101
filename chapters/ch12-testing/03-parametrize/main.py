@@ -6,7 +6,7 @@ Run it:
 
 import string
 
-COMMON = {"password", "123456", "qwerty", "letmein", "iloveyou"}
+COMMON = {"password", "qwerty", "letmein", "iloveyou"}
 
 
 def password_problems(password: str) -> list[str]:

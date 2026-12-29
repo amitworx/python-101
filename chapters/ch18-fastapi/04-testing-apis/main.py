@@ -8,6 +8,7 @@ Run it:
 """
 
 from decimal import ROUND_HALF_UP, Decimal
+from functools import lru_cache
 from typing import Annotated, Protocol
 
 import httpx
@@ -33,6 +34,7 @@ class FrankfurterRates:
         return Decimal(str(response.json()["rate"]))
 
 
+@lru_cache  # one client, reused for every request
 def get_rates() -> RateProvider:
     return FrankfurterRates()
 

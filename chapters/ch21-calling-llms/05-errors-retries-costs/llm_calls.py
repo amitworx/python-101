@@ -68,6 +68,8 @@ def ask(
         raise LLMError(
             "The API key is missing or wrong. Set ANTHROPIC_API_KEY or run `ant auth login`."
         ) from exc
+    except anthropic.NotFoundError as exc:
+        raise LLMError(f"No such model: {MODEL}. Check the name.") from exc
     except anthropic.BadRequestError as exc:
         raise LLMError(f"The request was rejected: {exc.message}") from exc
     except anthropic.RateLimitError as exc:

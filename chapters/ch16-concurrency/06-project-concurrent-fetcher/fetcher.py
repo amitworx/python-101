@@ -62,8 +62,8 @@ class Fetcher:
             result.attempts = attempt
             try:
                 async with (
-                    self._global,
                     self._hosts[host],
+                    self._global,
                     asyncio.timeout(self.timeout),
                 ):
                     response = await self.client.get(url)

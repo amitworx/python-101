@@ -8,7 +8,7 @@ import json
 import re
 import sys
 
-SUPPORTED = ["3.12", "3.13", "3.14", "3.15"]  # versions still receiving updates
+SUPPORTED = ["3.12", "3.13", "3.14", "3.15"]  # the versions we choose to test
 
 
 def versions_for(requires_python: str, supported: list[str] = SUPPORTED) -> list[str]:

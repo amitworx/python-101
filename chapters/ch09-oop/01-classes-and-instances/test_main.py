@@ -21,6 +21,9 @@ def test_rules():
         acc.deposit(0)
     with pytest.raises(ValueError):
         acc.withdraw(11)
+    with pytest.raises(ValueError):
+        acc.withdraw(-5)
+    assert acc.balance == 10
 
 
 def test_instances_are_independent_but_share_class_attribute():

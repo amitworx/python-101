@@ -78,3 +78,11 @@ def test_patch_tidies_tags() -> None:
         "a",
         "b",
     ]
+
+
+def test_patch_ignores_null_and_rejects_blank_title():
+    book = {"title": "Godaan", "author": "Premchand", "price": 299, "tags": ["hindi"]}
+    url = f"/books/{client.post('/books', json=book).json()['id']}"
+    body = client.patch(url, json={"price": None, "tags": None}).json()
+    assert (body["price"], body["tags"]) == (299, ["hindi"])
+    assert client.patch(url, json={"title": "   "}).status_code == 422

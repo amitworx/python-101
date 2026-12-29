@@ -91,7 +91,11 @@ api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False)
 
 def require_key(key: Annotated[str | None, Security(api_key_header)]) -> None:
     expected = os.environ.get("AI_API_KEY", "")
-    if not expected or not key or not secrets.compare_digest(key, expected):
+    if (
+        not expected
+        or not key
+        or not secrets.compare_digest(key.encode(), expected.encode())
+    ):
         raise HTTPException(401, "Missing or wrong X-API-Key")
 
 
@@ -130,7 +134,7 @@ async def summarise(body: SummariseIn, model: Model, request: Request) -> Summar
     try:
         async with request.app.state.slots:  # wait for a free slot
             result = await model.complete(
-                SUMMARY_SYSTEM, prompt, max_tokens=body.words * 3
+                SUMMARY_SYSTEM, prompt, max_tokens=2048 + body.words * 3
             )
     except anthropic.RateLimitError:
         raise HTTPException(

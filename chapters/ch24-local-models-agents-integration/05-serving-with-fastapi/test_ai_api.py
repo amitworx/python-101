@@ -73,7 +73,7 @@ def test_summarise(client: TestClient) -> None:
         "output_tokens": 8,
     }
     system, prompt, max_tokens = model.calls[0]
-    assert "at most 30 words" in prompt and "<text>" in prompt and max_tokens == 90
+    assert "at most 30 words" in prompt and "<text>" in prompt and max_tokens == 2138
 
 
 @pytest.mark.parametrize(
