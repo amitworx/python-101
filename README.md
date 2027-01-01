@@ -4,6 +4,8 @@ Runnable examples for **Python 101 (2027 edition)** by Amit Sharma, a beginner-t
 
 Every chapter has its own folder under [`chapters/`](chapters/), and every topic inside a chapter has its own numbered subfolder, so the code matches the book section by section. See [TOC.md](TOC.md) for the full list.
 
+The code from the YouTube series that follows the book is in [`videos/`](videos/), one folder per video.
+
 ## Requirements
 
 - Python 3.14 or newer (examples are tested on 3.15; features that need 3.15 are marked in the code)
