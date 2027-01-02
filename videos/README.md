@@ -28,3 +28,4 @@ You need [VS Code](https://code.visualstudio.com) and [Docker Desktop](https://w
 | Video | Folder | Chapter in the book |
 |---|---|---|
 | 1. Your first Python program | [lesson01](lesson01) | [1: Setting up a modern workspace](../chapters/ch01-workspace-setup) |
+| 2. Numbers, and why 0.1 + 0.2 looks wrong | [lesson02](lesson02) | [2: Values, variables and types](../chapters/ch02-values-and-types) |
